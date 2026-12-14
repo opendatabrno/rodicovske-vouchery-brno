@@ -1,0 +1,2754 @@
+{
+ "t1_rocniky": [
+  {
+   "rocnik": 2024,
+   "deti_s_voucherem": 4849,
+   "deti_vyuzily": 3964,
+   "podil_vyuzilo": 0.8175
+  },
+  {
+   "rocnik": 2025,
+   "deti_s_voucherem": 7474,
+   "deti_vyuzily": 6534,
+   "podil_vyuzilo": 0.8742
+  },
+  {
+   "rocnik": 2026,
+   "deti_s_voucherem": 8322,
+   "deti_vyuzily": 7315,
+   "podil_vyuzilo": 0.879
+  }
+ ],
+ "t1_uzemi": [
+  {
+   "cast": "Líšeň",
+   "vouchery_2025": 723,
+   "vouchery_2026": 792,
+   "vyuzily_2025": 646,
+   "vyuzily_2026": 703,
+   "podil_vyuzilo_2026": 0.8876,
+   "podil_vyuzilo_2025": 0.8935
+  },
+  {
+   "cast": "Židenice",
+   "vouchery_2025": 638,
+   "vouchery_2026": 721,
+   "vyuzily_2025": 549,
+   "vyuzily_2026": 620,
+   "podil_vyuzilo_2026": 0.8599,
+   "podil_vyuzilo_2025": 0.8605
+  },
+  {
+   "cast": "Žabovřesky",
+   "vouchery_2025": 513,
+   "vouchery_2026": 545,
+   "vyuzily_2025": 461,
+   "vyuzily_2026": 499,
+   "podil_vyuzilo_2026": 0.9156,
+   "podil_vyuzilo_2025": 0.8986
+  },
+  {
+   "cast": "Bystrc",
+   "vouchery_2025": 416,
+   "vouchery_2026": 477,
+   "vyuzily_2025": 354,
+   "vyuzily_2026": 418,
+   "podil_vyuzilo_2026": 0.8763,
+   "podil_vyuzilo_2025": 0.851
+  },
+  {
+   "cast": "Veveří",
+   "vouchery_2025": 417,
+   "vouchery_2026": 461,
+   "vyuzily_2025": 367,
+   "vyuzily_2026": 416,
+   "podil_vyuzilo_2026": 0.9024,
+   "podil_vyuzilo_2025": 0.8801
+  },
+  {
+   "cast": "Černá Pole",
+   "vouchery_2025": 382,
+   "vouchery_2026": 435,
+   "vyuzily_2025": 335,
+   "vyuzily_2026": 380,
+   "podil_vyuzilo_2026": 0.8736,
+   "podil_vyuzilo_2025": 0.877
+  },
+  {
+   "cast": "Královo Pole",
+   "vouchery_2025": 378,
+   "vouchery_2026": 422,
+   "vyuzily_2025": 330,
+   "vyuzily_2026": 366,
+   "podil_vyuzilo_2026": 0.8673,
+   "podil_vyuzilo_2025": 0.873
+  },
+  {
+   "cast": "Lesná",
+   "vouchery_2025": 276,
+   "vouchery_2026": 328,
+   "vyuzily_2025": 238,
+   "vyuzily_2026": 290,
+   "podil_vyuzilo_2026": 0.8841,
+   "podil_vyuzilo_2025": 0.8623
+  },
+  {
+   "cast": "Kohoutovice",
+   "vouchery_2025": 335,
+   "vouchery_2026": 331,
+   "vyuzily_2025": 285,
+   "vyuzily_2026": 282,
+   "podil_vyuzilo_2026": 0.852,
+   "podil_vyuzilo_2025": 0.8507
+  },
+  {
+   "cast": "Řečkovice",
+   "vouchery_2025": 232,
+   "vouchery_2026": 259,
+   "vyuzily_2025": 197,
+   "vyuzily_2026": 231,
+   "podil_vyuzilo_2026": 0.8919,
+   "podil_vyuzilo_2025": 0.8491
+  },
+  {
+   "cast": "Bohunice",
+   "vouchery_2025": 209,
+   "vouchery_2026": 244,
+   "vyuzily_2025": 181,
+   "vyuzily_2026": 220,
+   "podil_vyuzilo_2026": 0.9016,
+   "podil_vyuzilo_2025": 0.866
+  },
+  {
+   "cast": "Starý Lískovec",
+   "vouchery_2025": 232,
+   "vouchery_2026": 242,
+   "vyuzily_2025": 203,
+   "vyuzily_2026": 210,
+   "podil_vyuzilo_2026": 0.8678,
+   "podil_vyuzilo_2025": 0.875
+  },
+  {
+   "cast": "Staré Brno",
+   "vouchery_2025": 192,
+   "vouchery_2026": 243,
+   "vyuzily_2025": 167,
+   "vyuzily_2026": 208,
+   "podil_vyuzilo_2026": 0.856,
+   "podil_vyuzilo_2025": 0.8698
+  },
+  {
+   "cast": "Nový Lískovec",
+   "vouchery_2025": 198,
+   "vouchery_2026": 216,
+   "vyuzily_2025": 181,
+   "vyuzily_2026": 198,
+   "podil_vyuzilo_2026": 0.9167,
+   "podil_vyuzilo_2025": 0.9141
+  },
+  {
+   "cast": "Slatina",
+   "vouchery_2025": 195,
+   "vouchery_2026": 211,
+   "vyuzily_2025": 160,
+   "vyuzily_2026": 180,
+   "podil_vyuzilo_2026": 0.8531,
+   "podil_vyuzilo_2025": 0.8205
+  },
+  {
+   "cast": "Černovice",
+   "vouchery_2025": 185,
+   "vouchery_2026": 193,
+   "vyuzily_2025": 168,
+   "vyuzily_2026": 169,
+   "podil_vyuzilo_2026": 0.8756,
+   "podil_vyuzilo_2025": 0.9081
+  },
+  {
+   "cast": "Štýřice",
+   "vouchery_2025": 155,
+   "vouchery_2026": 186,
+   "vyuzily_2025": 143,
+   "vyuzily_2026": 153,
+   "podil_vyuzilo_2026": 0.8226,
+   "podil_vyuzilo_2025": 0.9226
+  },
+  {
+   "cast": "Komín",
+   "vouchery_2025": 106,
+   "vouchery_2026": 159,
+   "vyuzily_2025": 92,
+   "vyuzily_2026": 145,
+   "podil_vyuzilo_2026": 0.9119,
+   "podil_vyuzilo_2025": 0.8679
+  },
+  {
+   "cast": "Žebětín",
+   "vouchery_2025": 133,
+   "vouchery_2026": 159,
+   "vyuzily_2025": 113,
+   "vyuzily_2026": 134,
+   "podil_vyuzilo_2026": 0.8428,
+   "podil_vyuzilo_2025": 0.8496
+  },
+  {
+   "cast": "Zábrdovice",
+   "vouchery_2025": 158,
+   "vouchery_2026": 154,
+   "vyuzily_2025": 126,
+   "vyuzily_2026": 130,
+   "podil_vyuzilo_2026": 0.8442,
+   "podil_vyuzilo_2025": 0.7975
+  },
+  {
+   "cast": "Medlánky",
+   "vouchery_2025": 142,
+   "vouchery_2026": 148,
+   "vyuzily_2025": 127,
+   "vyuzily_2026": 123,
+   "podil_vyuzilo_2026": 0.8311,
+   "podil_vyuzilo_2025": 0.8944
+  },
+  {
+   "cast": "Husovice",
+   "vouchery_2025": 120,
+   "vouchery_2026": 139,
+   "vyuzily_2025": 99,
+   "vyuzily_2026": 122,
+   "podil_vyuzilo_2026": 0.8777,
+   "podil_vyuzilo_2025": 0.825
+  },
+  {
+   "cast": "Ponava",
+   "vouchery_2025": 126,
+   "vouchery_2026": 133,
+   "vyuzily_2025": 119,
+   "vyuzily_2026": 119,
+   "podil_vyuzilo_2026": 0.8947,
+   "podil_vyuzilo_2025": 0.9444
+  },
+  {
+   "cast": "Stránice",
+   "vouchery_2025": 112,
+   "vouchery_2026": 115,
+   "vyuzily_2025": 95,
+   "vyuzily_2026": 105,
+   "podil_vyuzilo_2026": 0.913,
+   "podil_vyuzilo_2025": 0.8482
+  },
+  {
+   "cast": "Brno-město",
+   "vouchery_2025": 102,
+   "vouchery_2026": 117,
+   "vyuzily_2025": 90,
+   "vyuzily_2026": 101,
+   "podil_vyuzilo_2026": 0.8632,
+   "podil_vyuzilo_2025": 0.8824
+  },
+  {
+   "cast": "Komárov",
+   "vouchery_2025": 89,
+   "vouchery_2026": 103,
+   "vyuzily_2025": 79,
+   "vyuzily_2026": 95,
+   "podil_vyuzilo_2026": 0.9223,
+   "podil_vyuzilo_2025": 0.8876
+  },
+  {
+   "cast": "Jundrov",
+   "vouchery_2025": 64,
+   "vouchery_2026": 95,
+   "vyuzily_2025": 47,
+   "vyuzily_2026": 85,
+   "podil_vyuzilo_2026": 0.8947,
+   "podil_vyuzilo_2025": 0.7344
+  },
+  {
+   "cast": "Chrlice",
+   "vouchery_2025": 71,
+   "vouchery_2026": 79,
+   "vyuzily_2025": 65,
+   "vyuzily_2026": 69,
+   "podil_vyuzilo_2026": 0.8734,
+   "podil_vyuzilo_2025": 0.9155
+  },
+  {
+   "cast": "Obřany",
+   "vouchery_2025": 64,
+   "vouchery_2026": 67,
+   "vyuzily_2025": 58,
+   "vyuzily_2026": 59,
+   "podil_vyuzilo_2026": 0.8806,
+   "podil_vyuzilo_2025": 0.9062
+  },
+  {
+   "cast": "Bosonohy",
+   "vouchery_2025": 59,
+   "vouchery_2026": 61,
+   "vyuzily_2025": 51,
+   "vyuzily_2026": 54,
+   "podil_vyuzilo_2026": 0.8852,
+   "podil_vyuzilo_2025": 0.8644
+  },
+  {
+   "cast": "Maloměřice",
+   "vouchery_2025": 57,
+   "vouchery_2026": 54,
+   "vyuzily_2025": 53,
+   "vyuzily_2026": 53,
+   "podil_vyuzilo_2026": 0.9815,
+   "podil_vyuzilo_2025": 0.9298
+  },
+  {
+   "cast": "Trnitá",
+   "vouchery_2025": 53,
+   "vouchery_2026": 51,
+   "vyuzily_2025": 44,
+   "vyuzily_2026": 43,
+   "podil_vyuzilo_2026": 0.8431,
+   "podil_vyuzilo_2025": 0.8302
+  },
+  {
+   "cast": "Pisárky",
+   "vouchery_2025": 42,
+   "vouchery_2026": 44,
+   "vyuzily_2025": 39,
+   "vyuzily_2026": 41,
+   "podil_vyuzilo_2026": 0.9318,
+   "podil_vyuzilo_2025": 0.9286
+  },
+  {
+   "cast": "Sadová",
+   "vouchery_2025": 30,
+   "vouchery_2026": 42,
+   "vyuzily_2025": 28,
+   "vyuzily_2026": 37,
+   "podil_vyuzilo_2026": 0.881,
+   "podil_vyuzilo_2025": 0.9333
+  },
+  {
+   "cast": "Soběšice",
+   "vouchery_2025": 38,
+   "vouchery_2026": 35,
+   "vyuzily_2025": 32,
+   "vyuzily_2026": 31,
+   "podil_vyuzilo_2026": 0.8857,
+   "podil_vyuzilo_2025": 0.8421
+  },
+  {
+   "cast": "Ivanovice",
+   "vouchery_2025": 26,
+   "vouchery_2026": 32,
+   "vyuzily_2025": 22,
+   "vyuzily_2026": 30,
+   "podil_vyuzilo_2026": 0.9375,
+   "podil_vyuzilo_2025": 0.8462
+  },
+  {
+   "cast": "Tuřany",
+   "vouchery_2025": 31,
+   "vouchery_2026": 32,
+   "vyuzily_2025": 30,
+   "vyuzily_2026": 28,
+   "podil_vyuzilo_2026": 0.875,
+   "podil_vyuzilo_2025": 0.9677
+  },
+  {
+   "cast": "Holásky",
+   "vouchery_2025": 24,
+   "vouchery_2026": 30,
+   "vyuzily_2025": 20,
+   "vyuzily_2026": 24,
+   "podil_vyuzilo_2026": 0.8,
+   "podil_vyuzilo_2025": 0.8333
+  },
+  {
+   "cast": "Horní Heršpice",
+   "vouchery_2025": 11,
+   "vouchery_2026": 24,
+   "vyuzily_2025": 11,
+   "vyuzily_2026": 22,
+   "podil_vyuzilo_2026": 0.9167,
+   "podil_vyuzilo_2025": 1.0
+  },
+  {
+   "cast": "Dolní Heršpice",
+   "vouchery_2025": 18,
+   "vouchery_2026": 19,
+   "vyuzily_2025": 16,
+   "vyuzily_2026": 17,
+   "podil_vyuzilo_2026": 0.8947,
+   "podil_vyuzilo_2025": 0.8889
+  },
+  {
+   "cast": "Přízřenice",
+   "vouchery_2025": 19,
+   "vouchery_2026": 19,
+   "vyuzily_2025": 17,
+   "vyuzily_2026": 16,
+   "podil_vyuzilo_2026": 0.8421,
+   "podil_vyuzilo_2025": 0.8947
+  },
+  {
+   "cast": "Jehnice",
+   "vouchery_2025": 16,
+   "vouchery_2026": 17,
+   "vyuzily_2025": 15,
+   "vyuzily_2026": 16,
+   "podil_vyuzilo_2026": 0.9412,
+   "podil_vyuzilo_2025": 0.9375
+  },
+  {
+   "cast": "Ořešín",
+   "vouchery_2025": 8,
+   "vouchery_2026": 14,
+   "vyuzily_2025": 6,
+   "vyuzily_2026": 14,
+   "podil_vyuzilo_2026": 1.0,
+   "podil_vyuzilo_2025": 0.75
+  },
+  {
+   "cast": "Brněnské Ivanovice",
+   "vouchery_2025": 11,
+   "vouchery_2026": 14,
+   "vyuzily_2025": 10,
+   "vyuzily_2026": 13,
+   "podil_vyuzilo_2026": 0.9286,
+   "podil_vyuzilo_2025": 0.9091
+  },
+  {
+   "cast": "Mokrá Hora",
+   "vouchery_2025": 19,
+   "vouchery_2026": 18,
+   "vyuzily_2025": 19,
+   "vyuzily_2026": 13,
+   "podil_vyuzilo_2026": 0.7222,
+   "podil_vyuzilo_2025": 1.0
+  },
+  {
+   "cast": "Útěchov",
+   "vouchery_2025": 16,
+   "vouchery_2026": 13,
+   "vyuzily_2025": 14,
+   "vyuzily_2026": 11,
+   "podil_vyuzilo_2026": 0.8462,
+   "podil_vyuzilo_2025": 0.875
+  },
+  {
+   "cast": "Kníničky",
+   "vouchery_2025": 12,
+   "vouchery_2026": 15,
+   "vyuzily_2025": 12,
+   "vyuzily_2026": 10,
+   "podil_vyuzilo_2026": 0.6667,
+   "podil_vyuzilo_2025": 1.0
+  },
+  {
+   "cast": "Dvorska",
+   "vouchery_2025": 7,
+   "vouchery_2026": 11,
+   "vyuzily_2025": 6,
+   "vyuzily_2026": 9,
+   "podil_vyuzilo_2026": 0.8182,
+   "podil_vyuzilo_2025": 0.8571
+  },
+  {
+   "cast": "(mimo Brno)",
+   "vouchery_2025": 13,
+   "vouchery_2026": 3,
+   "vyuzily_2025": 13,
+   "vyuzily_2026": 3,
+   "podil_vyuzilo_2026": 1.0,
+   "podil_vyuzilo_2025": 1.0
+  },
+  {
+   "cast": "(neuvedeno)",
+   "vouchery_2025": 1,
+   "vouchery_2026": 0,
+   "vyuzily_2025": 1,
+   "vyuzily_2026": 0,
+   "podil_vyuzilo_2026": null,
+   "podil_vyuzilo_2025": 1.0
+  }
+ ],
+ "t1_vek": [
+  {
+   "rocnik": 2024,
+   "vek": 0,
+   "vouchery": 64,
+   "vyuzily": 34,
+   "podil_vyuzilo": 0.5312
+  },
+  {
+   "rocnik": 2024,
+   "vek": 1,
+   "vouchery": 121,
+   "vyuzily": 81,
+   "podil_vyuzilo": 0.6694
+  },
+  {
+   "rocnik": 2024,
+   "vek": 2,
+   "vouchery": 165,
+   "vyuzily": 106,
+   "podil_vyuzilo": 0.6424
+  },
+  {
+   "rocnik": 2024,
+   "vek": 3,
+   "vouchery": 140,
+   "vyuzily": 94,
+   "podil_vyuzilo": 0.6714
+  },
+  {
+   "rocnik": 2024,
+   "vek": 4,
+   "vouchery": 169,
+   "vyuzily": 127,
+   "podil_vyuzilo": 0.7515
+  },
+  {
+   "rocnik": 2024,
+   "vek": 5,
+   "vouchery": 169,
+   "vyuzily": 129,
+   "podil_vyuzilo": 0.7633
+  },
+  {
+   "rocnik": 2024,
+   "vek": 6,
+   "vouchery": 517,
+   "vyuzily": 445,
+   "podil_vyuzilo": 0.8607
+  },
+  {
+   "rocnik": 2024,
+   "vek": 7,
+   "vouchery": 476,
+   "vyuzily": 421,
+   "podil_vyuzilo": 0.8845
+  },
+  {
+   "rocnik": 2024,
+   "vek": 8,
+   "vouchery": 454,
+   "vyuzily": 400,
+   "podil_vyuzilo": 0.8811
+  },
+  {
+   "rocnik": 2024,
+   "vek": 9,
+   "vouchery": 400,
+   "vyuzily": 359,
+   "podil_vyuzilo": 0.8975
+  },
+  {
+   "rocnik": 2024,
+   "vek": 10,
+   "vouchery": 427,
+   "vyuzily": 381,
+   "podil_vyuzilo": 0.8923
+  },
+  {
+   "rocnik": 2024,
+   "vek": 11,
+   "vouchery": 372,
+   "vyuzily": 312,
+   "podil_vyuzilo": 0.8387
+  },
+  {
+   "rocnik": 2024,
+   "vek": 12,
+   "vouchery": 341,
+   "vyuzily": 294,
+   "podil_vyuzilo": 0.8622
+  },
+  {
+   "rocnik": 2024,
+   "vek": 13,
+   "vouchery": 322,
+   "vyuzily": 257,
+   "podil_vyuzilo": 0.7981
+  },
+  {
+   "rocnik": 2024,
+   "vek": 14,
+   "vouchery": 249,
+   "vyuzily": 195,
+   "podil_vyuzilo": 0.7831
+  },
+  {
+   "rocnik": 2024,
+   "vek": 15,
+   "vouchery": 182,
+   "vyuzily": 132,
+   "podil_vyuzilo": 0.7253
+  },
+  {
+   "rocnik": 2024,
+   "vek": 16,
+   "vouchery": 179,
+   "vyuzily": 128,
+   "podil_vyuzilo": 0.7151
+  },
+  {
+   "rocnik": 2024,
+   "vek": 17,
+   "vouchery": 97,
+   "vyuzily": 64,
+   "podil_vyuzilo": 0.6598
+  },
+  {
+   "rocnik": 2025,
+   "vek": 0,
+   "vouchery": 205,
+   "vyuzily": 157,
+   "podil_vyuzilo": 0.7659
+  },
+  {
+   "rocnik": 2025,
+   "vek": 1,
+   "vouchery": 346,
+   "vyuzily": 286,
+   "podil_vyuzilo": 0.8266
+  },
+  {
+   "rocnik": 2025,
+   "vek": 2,
+   "vouchery": 419,
+   "vyuzily": 344,
+   "podil_vyuzilo": 0.821
+  },
+  {
+   "rocnik": 2025,
+   "vek": 3,
+   "vouchery": 418,
+   "vyuzily": 352,
+   "podil_vyuzilo": 0.8421
+  },
+  {
+   "rocnik": 2025,
+   "vek": 4,
+   "vouchery": 497,
+   "vyuzily": 414,
+   "podil_vyuzilo": 0.833
+  },
+  {
+   "rocnik": 2025,
+   "vek": 5,
+   "vouchery": 459,
+   "vyuzily": 406,
+   "podil_vyuzilo": 0.8845
+  },
+  {
+   "rocnik": 2025,
+   "vek": 6,
+   "vouchery": 558,
+   "vyuzily": 509,
+   "podil_vyuzilo": 0.9122
+  },
+  {
+   "rocnik": 2025,
+   "vek": 7,
+   "vouchery": 622,
+   "vyuzily": 572,
+   "podil_vyuzilo": 0.9196
+  },
+  {
+   "rocnik": 2025,
+   "vek": 8,
+   "vouchery": 596,
+   "vyuzily": 549,
+   "podil_vyuzilo": 0.9211
+  },
+  {
+   "rocnik": 2025,
+   "vek": 9,
+   "vouchery": 591,
+   "vyuzily": 551,
+   "podil_vyuzilo": 0.9323
+  },
+  {
+   "rocnik": 2025,
+   "vek": 10,
+   "vouchery": 569,
+   "vyuzily": 520,
+   "podil_vyuzilo": 0.9139
+  },
+  {
+   "rocnik": 2025,
+   "vek": 11,
+   "vouchery": 461,
+   "vyuzily": 425,
+   "podil_vyuzilo": 0.9219
+  },
+  {
+   "rocnik": 2025,
+   "vek": 12,
+   "vouchery": 422,
+   "vyuzily": 380,
+   "podil_vyuzilo": 0.9005
+  },
+  {
+   "rocnik": 2025,
+   "vek": 13,
+   "vouchery": 395,
+   "vyuzily": 336,
+   "podil_vyuzilo": 0.8506
+  },
+  {
+   "rocnik": 2025,
+   "vek": 14,
+   "vouchery": 322,
+   "vyuzily": 276,
+   "podil_vyuzilo": 0.8571
+  },
+  {
+   "rocnik": 2025,
+   "vek": 15,
+   "vouchery": 260,
+   "vyuzily": 206,
+   "podil_vyuzilo": 0.7923
+  },
+  {
+   "rocnik": 2025,
+   "vek": 16,
+   "vouchery": 190,
+   "vyuzily": 150,
+   "podil_vyuzilo": 0.7895
+  },
+  {
+   "rocnik": 2025,
+   "vek": 17,
+   "vouchery": 141,
+   "vyuzily": 98,
+   "podil_vyuzilo": 0.695
+  },
+  {
+   "rocnik": 2026,
+   "vek": 0,
+   "vouchery": 250,
+   "vyuzily": 201,
+   "podil_vyuzilo": 0.804
+  },
+  {
+   "rocnik": 2026,
+   "vek": 1,
+   "vouchery": 404,
+   "vyuzily": 344,
+   "podil_vyuzilo": 0.8515
+  },
+  {
+   "rocnik": 2026,
+   "vek": 2,
+   "vouchery": 448,
+   "vyuzily": 373,
+   "podil_vyuzilo": 0.8326
+  },
+  {
+   "rocnik": 2026,
+   "vek": 3,
+   "vouchery": 485,
+   "vyuzily": 392,
+   "podil_vyuzilo": 0.8082
+  },
+  {
+   "rocnik": 2026,
+   "vek": 4,
+   "vouchery": 632,
+   "vyuzily": 541,
+   "podil_vyuzilo": 0.856
+  },
+  {
+   "rocnik": 2026,
+   "vek": 5,
+   "vouchery": 593,
+   "vyuzily": 535,
+   "podil_vyuzilo": 0.9022
+  },
+  {
+   "rocnik": 2026,
+   "vek": 6,
+   "vouchery": 603,
+   "vyuzily": 547,
+   "podil_vyuzilo": 0.9071
+  },
+  {
+   "rocnik": 2026,
+   "vek": 7,
+   "vouchery": 642,
+   "vyuzily": 595,
+   "podil_vyuzilo": 0.9268
+  },
+  {
+   "rocnik": 2026,
+   "vek": 8,
+   "vouchery": 637,
+   "vyuzily": 590,
+   "podil_vyuzilo": 0.9262
+  },
+  {
+   "rocnik": 2026,
+   "vek": 9,
+   "vouchery": 622,
+   "vyuzily": 566,
+   "podil_vyuzilo": 0.91
+  },
+  {
+   "rocnik": 2026,
+   "vek": 10,
+   "vouchery": 616,
+   "vyuzily": 570,
+   "podil_vyuzilo": 0.9253
+  },
+  {
+   "rocnik": 2026,
+   "vek": 11,
+   "vouchery": 535,
+   "vyuzily": 486,
+   "podil_vyuzilo": 0.9084
+  },
+  {
+   "rocnik": 2026,
+   "vek": 12,
+   "vouchery": 443,
+   "vyuzily": 403,
+   "podil_vyuzilo": 0.9097
+  },
+  {
+   "rocnik": 2026,
+   "vek": 13,
+   "vouchery": 414,
+   "vyuzily": 365,
+   "podil_vyuzilo": 0.8816
+  },
+  {
+   "rocnik": 2026,
+   "vek": 14,
+   "vouchery": 327,
+   "vyuzily": 284,
+   "podil_vyuzilo": 0.8685
+  },
+  {
+   "rocnik": 2026,
+   "vek": 15,
+   "vouchery": 306,
+   "vyuzily": 242,
+   "podil_vyuzilo": 0.7908
+  },
+  {
+   "rocnik": 2026,
+   "vek": 16,
+   "vouchery": 208,
+   "vyuzily": 165,
+   "podil_vyuzilo": 0.7933
+  },
+  {
+   "rocnik": 2026,
+   "vek": 17,
+   "vouchery": 155,
+   "vyuzily": 114,
+   "podil_vyuzilo": 0.7355
+  }
+ ],
+ "t1_vek_skupiny": [
+  {
+   "rocnik": 2024,
+   "skupina": "0–2",
+   "vouchery": 350,
+   "vyuzily": 221,
+   "podil_vyuzilo": 0.6314
+  },
+  {
+   "rocnik": 2024,
+   "skupina": "3–5",
+   "vouchery": 478,
+   "vyuzily": 350,
+   "podil_vyuzilo": 0.7322
+  },
+  {
+   "rocnik": 2024,
+   "skupina": "6–10",
+   "vouchery": 2274,
+   "vyuzily": 2006,
+   "podil_vyuzilo": 0.8821
+  },
+  {
+   "rocnik": 2024,
+   "skupina": "11–14",
+   "vouchery": 1284,
+   "vyuzily": 1058,
+   "podil_vyuzilo": 0.824
+  },
+  {
+   "rocnik": 2024,
+   "skupina": "15–17",
+   "vouchery": 458,
+   "vyuzily": 324,
+   "podil_vyuzilo": 0.7074
+  },
+  {
+   "rocnik": 2025,
+   "skupina": "0–2",
+   "vouchery": 970,
+   "vyuzily": 787,
+   "podil_vyuzilo": 0.8113
+  },
+  {
+   "rocnik": 2025,
+   "skupina": "3–5",
+   "vouchery": 1374,
+   "vyuzily": 1172,
+   "podil_vyuzilo": 0.853
+  },
+  {
+   "rocnik": 2025,
+   "skupina": "6–10",
+   "vouchery": 2936,
+   "vyuzily": 2701,
+   "podil_vyuzilo": 0.92
+  },
+  {
+   "rocnik": 2025,
+   "skupina": "11–14",
+   "vouchery": 1600,
+   "vyuzily": 1417,
+   "podil_vyuzilo": 0.8856
+  },
+  {
+   "rocnik": 2025,
+   "skupina": "15–17",
+   "vouchery": 591,
+   "vyuzily": 454,
+   "podil_vyuzilo": 0.7682
+  },
+  {
+   "rocnik": 2026,
+   "skupina": "0–2",
+   "vouchery": 1102,
+   "vyuzily": 918,
+   "podil_vyuzilo": 0.833
+  },
+  {
+   "rocnik": 2026,
+   "skupina": "3–5",
+   "vouchery": 1710,
+   "vyuzily": 1468,
+   "podil_vyuzilo": 0.8585
+  },
+  {
+   "rocnik": 2026,
+   "skupina": "6–10",
+   "vouchery": 3120,
+   "vyuzily": 2868,
+   "podil_vyuzilo": 0.9192
+  },
+  {
+   "rocnik": 2026,
+   "skupina": "11–14",
+   "vouchery": 1719,
+   "vyuzily": 1538,
+   "podil_vyuzilo": 0.8947
+  },
+  {
+   "rocnik": 2026,
+   "skupina": "15–17",
+   "vouchery": 669,
+   "vyuzily": 521,
+   "podil_vyuzilo": 0.7788
+  }
+ ],
+ "t2_rocniky": [
+  {
+   "rocnik": 2024,
+   "prideleno": 19396960,
+   "vyuzito": 12522641,
+   "nevyuzito": 6878095,
+   "podil_nevyuzito": 0.3546,
+   "nevyuzito_deti_bez_cerpani": 3540000,
+   "nevyuzito_zbytky": 3338095,
+   "zbytky_pod_300": 40503,
+   "deti_zbytek_pod_300": 292,
+   "deti_bez_cerpani": 885
+  },
+  {
+   "rocnik": 2025,
+   "prideleno": 29897540,
+   "vyuzito": 21608484,
+   "nevyuzito": 8289056,
+   "podil_nevyuzito": 0.2772,
+   "nevyuzito_deti_bez_cerpani": 3760000,
+   "nevyuzito_zbytky": 4529056,
+   "zbytky_pod_300": 59237,
+   "deti_zbytek_pod_300": 457,
+   "deti_bez_cerpani": 940
+  },
+  {
+   "rocnik": 2026,
+   "prideleno": 33290000,
+   "vyuzito": 24446001,
+   "nevyuzito": 8843999,
+   "podil_nevyuzito": 0.2657,
+   "nevyuzito_deti_bez_cerpani": 4028000,
+   "nevyuzito_zbytky": 4815999,
+   "zbytky_pod_300": 56691,
+   "deti_zbytek_pod_300": 461,
+   "deti_bez_cerpani": 1007
+  }
+ ],
+ "t3_nabidky": [
+  {
+   "rocnik": 2024,
+   "vysledek": "Proplaceno",
+   "nabidek": 6502,
+   "kredity": 12529201,
+   "podil": 0.7933,
+   "poradi": 0
+  },
+  {
+   "rocnik": 2024,
+   "vysledek": "Nevyřízená nabídka",
+   "nabidek": 263,
+   "kredity": 477805,
+   "podil": 0.0321,
+   "poradi": 2
+  },
+  {
+   "rocnik": 2024,
+   "vysledek": "Odmítnuto organizací",
+   "nabidek": 295,
+   "kredity": 489028,
+   "podil": 0.036,
+   "poradi": 3
+  },
+  {
+   "rocnik": 2024,
+   "vysledek": "Propadlo – organizace nereagovala",
+   "nabidek": 978,
+   "kredity": 1741978,
+   "podil": 0.1193,
+   "poradi": 4
+  },
+  {
+   "rocnik": 2024,
+   "vysledek": "Vráceno po dohodě",
+   "nabidek": 158,
+   "kredity": 292154,
+   "podil": 0.0193,
+   "poradi": 5
+  },
+  {
+   "rocnik": 2025,
+   "vysledek": "Proplaceno",
+   "nabidek": 11494,
+   "kredity": 21609849,
+   "podil": 0.8727,
+   "poradi": 0
+  },
+  {
+   "rocnik": 2025,
+   "vysledek": "Nevyřízená nabídka",
+   "nabidek": 301,
+   "kredity": 530678,
+   "podil": 0.0229,
+   "poradi": 2
+  },
+  {
+   "rocnik": 2025,
+   "vysledek": "Odmítnuto organizací",
+   "nabidek": 459,
+   "kredity": 829299,
+   "podil": 0.0348,
+   "poradi": 3
+  },
+  {
+   "rocnik": 2025,
+   "vysledek": "Propadlo – organizace nereagovala",
+   "nabidek": 713,
+   "kredity": 1185302,
+   "podil": 0.0541,
+   "poradi": 4
+  },
+  {
+   "rocnik": 2025,
+   "vysledek": "Vráceno po dohodě",
+   "nabidek": 203,
+   "kredity": 340441,
+   "podil": 0.0154,
+   "poradi": 5
+  },
+  {
+   "rocnik": 2025,
+   "vysledek": "Propadlo – VOID",
+   "nabidek": 1,
+   "kredity": 2600,
+   "podil": 0.0001,
+   "poradi": 6
+  },
+  {
+   "rocnik": 2026,
+   "vysledek": "Proplaceno",
+   "nabidek": 11950,
+   "kredity": 23236468,
+   "podil": 0.8476,
+   "poradi": 0
+  },
+  {
+   "rocnik": 2026,
+   "vysledek": "Přijato, čeká na proplacení",
+   "nabidek": 691,
+   "kredity": 1209533,
+   "podil": 0.049,
+   "poradi": 1
+  },
+  {
+   "rocnik": 2026,
+   "vysledek": "Nevyřízená nabídka",
+   "nabidek": 270,
+   "kredity": 470263,
+   "podil": 0.0192,
+   "poradi": 2
+  },
+  {
+   "rocnik": 2026,
+   "vysledek": "Odmítnuto organizací",
+   "nabidek": 462,
+   "kredity": 927882,
+   "podil": 0.0328,
+   "poradi": 3
+  },
+  {
+   "rocnik": 2026,
+   "vysledek": "Propadlo – organizace nereagovala",
+   "nabidek": 515,
+   "kredity": 873281,
+   "podil": 0.0365,
+   "poradi": 4
+  },
+  {
+   "rocnik": 2026,
+   "vysledek": "Vráceno po dohodě",
+   "nabidek": 211,
+   "kredity": 385651,
+   "podil": 0.015,
+   "poradi": 5
+  }
+ ],
+ "t3_bez_cerpani": [
+  {
+   "rocnik": 2024,
+   "deti_bez_cerpani": 885,
+   "z_toho_s_neuspesnou_nabidkou": 115,
+   "z_toho_bez_jakekoli_nabidky": 770
+  },
+  {
+   "rocnik": 2025,
+   "deti_bez_cerpani": 940,
+   "z_toho_s_neuspesnou_nabidkou": 119,
+   "z_toho_bez_jakekoli_nabidky": 821
+  },
+  {
+   "rocnik": 2026,
+   "deti_bez_cerpani": 1007,
+   "z_toho_s_neuspesnou_nabidkou": 92,
+   "z_toho_bez_jakekoli_nabidky": 915
+  }
+ ],
+ "t3_mesic_zadosti": [
+  {
+   "rocnik": 2025,
+   "mesic": 1,
+   "deti": 3293,
+   "bez_cerpani": 219,
+   "podil_bez_cerpani": 0.0665,
+   "mira_cerpani": 0.8125
+  },
+  {
+   "rocnik": 2025,
+   "mesic": 2,
+   "deti": 862,
+   "bez_cerpani": 89,
+   "podil_bez_cerpani": 0.1032,
+   "mira_cerpani": 0.7632
+  },
+  {
+   "rocnik": 2025,
+   "mesic": 3,
+   "deti": 520,
+   "bez_cerpani": 72,
+   "podil_bez_cerpani": 0.1385,
+   "mira_cerpani": 0.7248
+  },
+  {
+   "rocnik": 2025,
+   "mesic": 4,
+   "deti": 319,
+   "bez_cerpani": 40,
+   "podil_bez_cerpani": 0.1254,
+   "mira_cerpani": 0.7197
+  },
+  {
+   "rocnik": 2025,
+   "mesic": 5,
+   "deti": 325,
+   "bez_cerpani": 56,
+   "podil_bez_cerpani": 0.1723,
+   "mira_cerpani": 0.6919
+  },
+  {
+   "rocnik": 2025,
+   "mesic": 6,
+   "deti": 416,
+   "bez_cerpani": 41,
+   "podil_bez_cerpani": 0.0986,
+   "mira_cerpani": 0.711
+  },
+  {
+   "rocnik": 2025,
+   "mesic": 7,
+   "deti": 212,
+   "bez_cerpani": 29,
+   "podil_bez_cerpani": 0.1368,
+   "mira_cerpani": 0.6884
+  },
+  {
+   "rocnik": 2025,
+   "mesic": 8,
+   "deti": 318,
+   "bez_cerpani": 64,
+   "podil_bez_cerpani": 0.2013,
+   "mira_cerpani": 0.5735
+  },
+  {
+   "rocnik": 2025,
+   "mesic": 9,
+   "deti": 751,
+   "bez_cerpani": 175,
+   "podil_bez_cerpani": 0.233,
+   "mira_cerpani": 0.5341
+  },
+  {
+   "rocnik": 2025,
+   "mesic": 10,
+   "deti": 268,
+   "bez_cerpani": 73,
+   "podil_bez_cerpani": 0.2724,
+   "mira_cerpani": 0.4964
+  },
+  {
+   "rocnik": 2025,
+   "mesic": 11,
+   "deti": 177,
+   "bez_cerpani": 78,
+   "podil_bez_cerpani": 0.4407,
+   "mira_cerpani": 0.4056
+  },
+  {
+   "rocnik": 2025,
+   "mesic": 12,
+   "deti": 13,
+   "bez_cerpani": 4,
+   "podil_bez_cerpani": 0.3077,
+   "mira_cerpani": 0.549
+  },
+  {
+   "rocnik": 2026,
+   "mesic": 1,
+   "deti": 4107,
+   "bez_cerpani": 275,
+   "podil_bez_cerpani": 0.067,
+   "mira_cerpani": 0.8149
+  },
+  {
+   "rocnik": 2026,
+   "mesic": 2,
+   "deti": 943,
+   "bez_cerpani": 90,
+   "podil_bez_cerpani": 0.0954,
+   "mira_cerpani": 0.7686
+  },
+  {
+   "rocnik": 2026,
+   "mesic": 3,
+   "deti": 554,
+   "bez_cerpani": 71,
+   "podil_bez_cerpani": 0.1282,
+   "mira_cerpani": 0.7415
+  },
+  {
+   "rocnik": 2026,
+   "mesic": 4,
+   "deti": 322,
+   "bez_cerpani": 40,
+   "podil_bez_cerpani": 0.1242,
+   "mira_cerpani": 0.736
+  },
+  {
+   "rocnik": 2026,
+   "mesic": 5,
+   "deti": 320,
+   "bez_cerpani": 56,
+   "podil_bez_cerpani": 0.175,
+   "mira_cerpani": 0.6977
+  },
+  {
+   "rocnik": 2026,
+   "mesic": 6,
+   "deti": 449,
+   "bez_cerpani": 70,
+   "podil_bez_cerpani": 0.1559,
+   "mira_cerpani": 0.6657
+  },
+  {
+   "rocnik": 2026,
+   "mesic": 7,
+   "deti": 267,
+   "bez_cerpani": 43,
+   "podil_bez_cerpani": 0.161,
+   "mira_cerpani": 0.6534
+  },
+  {
+   "rocnik": 2026,
+   "mesic": 8,
+   "deti": 344,
+   "bez_cerpani": 57,
+   "podil_bez_cerpani": 0.1657,
+   "mira_cerpani": 0.586
+  },
+  {
+   "rocnik": 2026,
+   "mesic": 9,
+   "deti": 614,
+   "bez_cerpani": 153,
+   "podil_bez_cerpani": 0.2492,
+   "mira_cerpani": 0.5151
+  },
+  {
+   "rocnik": 2026,
+   "mesic": 10,
+   "deti": 246,
+   "bez_cerpani": 88,
+   "podil_bez_cerpani": 0.3577,
+   "mira_cerpani": 0.4647
+  },
+  {
+   "rocnik": 2026,
+   "mesic": 11,
+   "deti": 155,
+   "bez_cerpani": 63,
+   "podil_bez_cerpani": 0.4065,
+   "mira_cerpani": 0.4065
+  },
+  {
+   "rocnik": 2026,
+   "mesic": 12,
+   "deti": 1,
+   "bez_cerpani": 1,
+   "podil_bez_cerpani": 1.0,
+   "mira_cerpani": 0.0
+  }
+ ],
+ "t4": [
+  {
+   "rocnik": 2025,
+   "deti_cerpajici": 6535,
+   "poprve_cerpali": 3427,
+   "uz_drive_cerpali": 3108,
+   "z_nich_nova_organizace": 1325,
+   "z_nich_jen_stejne_organizace": 1783
+  },
+  {
+   "rocnik": 2026,
+   "deti_cerpajici": 7315,
+   "poprve_cerpali": 2206,
+   "uz_drive_cerpali": 5109,
+   "z_nich_nova_organizace": 1925,
+   "z_nich_jen_stejne_organizace": 3184
+  }
+ ],
+ "t5_obdobi": [
+  {
+   "obdobi": "2024 · 1. pololetí (leden–červen)",
+   "aktivit": 1047,
+   "pokracuje_stejna_org": 379,
+   "pokracuje_jakakoli": 610,
+   "podil_stejna_org": 0.362,
+   "podil_jakakoli": 0.5826
+  },
+  {
+   "obdobi": "2024 · 2. pololetí (červenec–prosinec)",
+   "aktivit": 3970,
+   "pokracuje_stejna_org": 1683,
+   "pokracuje_jakakoli": 2348,
+   "podil_stejna_org": 0.4239,
+   "podil_jakakoli": 0.5914
+  },
+  {
+   "obdobi": "2025 · 1. pololetí (leden–červen)",
+   "aktivit": 3788,
+   "pokracuje_stejna_org": 1269,
+   "pokracuje_jakakoli": 2174,
+   "podil_stejna_org": 0.335,
+   "podil_jakakoli": 0.5739
+  },
+  {
+   "obdobi": "2025 · 2. pololetí (červenec–prosinec)",
+   "aktivit": 5218,
+   "pokracuje_stejna_org": 2163,
+   "pokracuje_jakakoli": 2881,
+   "podil_stejna_org": 0.4145,
+   "podil_jakakoli": 0.5521
+  },
+  {
+   "obdobi": "2026 · 1. pololetí (leden–červen)",
+   "aktivit": 4536,
+   "pokracuje_stejna_org": 1479,
+   "pokracuje_jakakoli": 2496,
+   "podil_stejna_org": 0.3261,
+   "podil_jakakoli": 0.5503
+  }
+ ],
+ "t5_kategorie": [
+  {
+   "kategorie": "Hudba",
+   "aktivit": 2229,
+   "pokracuje": 1093,
+   "podil": 0.4904
+  },
+  {
+   "kategorie": "Výtvarné, keramika, divadlo",
+   "aktivit": 1807,
+   "pokracuje": 791,
+   "podil": 0.4377
+  },
+  {
+   "kategorie": "Ostatní / nezařazeno",
+   "aktivit": 2772,
+   "pokracuje": 1049,
+   "podil": 0.3784
+  },
+  {
+   "kategorie": "Tanec",
+   "aktivit": 1744,
+   "pokracuje": 649,
+   "podil": 0.3721
+  },
+  {
+   "kategorie": "Věda, technika, šachy",
+   "aktivit": 511,
+   "pokracuje": 188,
+   "podil": 0.3679
+  },
+  {
+   "kategorie": "Jazyky a vzdělávání",
+   "aktivit": 596,
+   "pokracuje": 216,
+   "podil": 0.3624
+  },
+  {
+   "kategorie": "Sport",
+   "aktivit": 6360,
+   "pokracuje": 2295,
+   "podil": 0.3608
+  },
+  {
+   "kategorie": "Skauti a oddíly",
+   "aktivit": 524,
+   "pokracuje": 173,
+   "podil": 0.3302
+  },
+  {
+   "kategorie": "Členské příspěvky",
+   "aktivit": 356,
+   "pokracuje": 117,
+   "podil": 0.3287
+  },
+  {
+   "kategorie": "Plavání",
+   "aktivit": 1633,
+   "pokracuje": 391,
+   "podil": 0.2394
+  }
+ ],
+ "t5_celkem": {
+  "aktivit": 18559,
+  "pokracuje_stejna_org": 6973,
+  "podil_stejna_org": 0.3757,
+  "pokracuje_jakakoli": 10509,
+  "podil_jakakoli": 0.5662
+ },
+ "t6_doplatky": [
+  {
+   "rocnik": 2024,
+   "aktivit": 6499,
+   "cena_celkem": 21144527,
+   "kredity": 12517201,
+   "doplatky": 8627326,
+   "podil_doplatku": 0.408,
+   "prum_doplatek": 1327,
+   "median_doplatek": 860.0,
+   "prum_cena": 3254,
+   "median_cena": 2800.0
+  },
+  {
+   "rocnik": 2025,
+   "aktivit": 11489,
+   "cena_celkem": 37395438,
+   "kredity": 21589849,
+   "doplatky": 15805589,
+   "podil_doplatku": 0.4227,
+   "prum_doplatek": 1376,
+   "median_doplatek": 900.0,
+   "prum_cena": 3255,
+   "median_cena": 2900.0
+  },
+  {
+   "rocnik": 2026,
+   "aktivit": 12629,
+   "cena_celkem": 42537571,
+   "kredity": 24400641,
+   "doplatky": 18136930,
+   "podil_doplatku": 0.4264,
+   "prum_doplatek": 1436,
+   "median_doplatek": 940.0,
+   "prum_cena": 3368,
+   "median_cena": 3000.0
+  }
+ ],
+ "t6_kategorie": [
+  {
+   "kategorie": "Plavání",
+   "aktivit": 992,
+   "prum_cena": 4879.0,
+   "prum_kredity": 2585.0,
+   "prum_doplatek": 2294.0
+  },
+  {
+   "kategorie": "Členské příspěvky",
+   "aktivit": 154,
+   "prum_cena": 4268.0,
+   "prum_kredity": 2122.0,
+   "prum_doplatek": 2146.0
+  },
+  {
+   "kategorie": "Tábory",
+   "aktivit": 2000,
+   "prum_cena": 4353.0,
+   "prum_kredity": 2483.0,
+   "prum_doplatek": 1870.0
+  },
+  {
+   "kategorie": "Škola v přírodě a výlety",
+   "aktivit": 573,
+   "prum_cena": 4193.0,
+   "prum_kredity": 2476.0,
+   "prum_doplatek": 1717.0
+  },
+  {
+   "kategorie": "Sport",
+   "aktivit": 3528,
+   "prum_cena": 3509.0,
+   "prum_kredity": 2011.0,
+   "prum_doplatek": 1498.0
+  },
+  {
+   "kategorie": "Tanec",
+   "aktivit": 917,
+   "prum_cena": 2960.0,
+   "prum_kredity": 1807.0,
+   "prum_doplatek": 1154.0
+  },
+  {
+   "kategorie": "Hudba",
+   "aktivit": 1167,
+   "prum_cena": 2573.0,
+   "prum_kredity": 1428.0,
+   "prum_doplatek": 1145.0
+  },
+  {
+   "kategorie": "Ostatní / nezařazeno",
+   "aktivit": 1545,
+   "prum_cena": 2497.0,
+   "prum_kredity": 1458.0,
+   "prum_doplatek": 1039.0
+  },
+  {
+   "kategorie": "Skauti a oddíly",
+   "aktivit": 253,
+   "prum_cena": 2330.0,
+   "prum_kredity": 1403.0,
+   "prum_doplatek": 927.0
+  },
+  {
+   "kategorie": "Jazyky a vzdělávání",
+   "aktivit": 284,
+   "prum_cena": 2426.0,
+   "prum_kredity": 1543.0,
+   "prum_doplatek": 883.0
+  },
+  {
+   "kategorie": "Věda, technika, šachy",
+   "aktivit": 262,
+   "prum_cena": 2238.0,
+   "prum_kredity": 1366.0,
+   "prum_doplatek": 872.0
+  },
+  {
+   "kategorie": "Výtvarné, keramika, divadlo",
+   "aktivit": 935,
+   "prum_cena": 2226.0,
+   "prum_kredity": 1374.0,
+   "prum_doplatek": 852.0
+  }
+ ],
+ "t6_doby": [
+  {
+   "krok": "Od zadání nabídky po proplacení organizaci",
+   "pripadu": 29946,
+   "median_dni": 44.7,
+   "ctvrtina_do": 29.6,
+   "tri_ctvrtiny_do": 75.5
+  },
+  {
+   "krok": "Od zadání nabídky po začátek aktivity",
+   "pripadu": 29946,
+   "median_dni": 14.7,
+   "ctvrtina_do": 4.6,
+   "tri_ctvrtiny_do": 51.5
+  },
+  {
+   "krok": "Od zadání nabídky po odmítnutí organizací",
+   "pripadu": 1216,
+   "median_dni": 1.7,
+   "ctvrtina_do": 0.7,
+   "tri_ctvrtiny_do": 5.7
+  },
+  {
+   "krok": "Od zadání nabídky po přijetí organizací (prosinec 2026)",
+   "pripadu": 250,
+   "median_dni": 0.6,
+   "ctvrtina_do": 0.1,
+   "tri_ctvrtiny_do": 1.1
+  }
+ ],
+ "t7_kategorie": [
+  {
+   "rocnik": 2024,
+   "kategorie": "Družina a školní klub",
+   "aktivit": 9,
+   "deti": 9,
+   "kredity": 6400,
+   "podil_kreditu": 0.0005
+  },
+  {
+   "rocnik": 2024,
+   "kategorie": "Hudba",
+   "aktivit": 502,
+   "deti": 436,
+   "kredity": 739878,
+   "podil_kreditu": 0.0591
+  },
+  {
+   "rocnik": 2024,
+   "kategorie": "Jazyky a vzdělávání",
+   "aktivit": 136,
+   "deti": 130,
+   "kredity": 202684,
+   "podil_kreditu": 0.0162
+  },
+  {
+   "rocnik": 2024,
+   "kategorie": "Ostatní / nezařazeno",
+   "aktivit": 787,
+   "deti": 633,
+   "kredity": 1064023,
+   "podil_kreditu": 0.0849
+  },
+  {
+   "rocnik": 2024,
+   "kategorie": "Plavání",
+   "aktivit": 279,
+   "deti": 261,
+   "kredity": 795155,
+   "podil_kreditu": 0.0635
+  },
+  {
+   "rocnik": 2024,
+   "kategorie": "Skauti a oddíly",
+   "aktivit": 161,
+   "deti": 156,
+   "kredity": 269853,
+   "podil_kreditu": 0.0215
+  },
+  {
+   "rocnik": 2024,
+   "kategorie": "Sport",
+   "aktivit": 1853,
+   "deti": 1552,
+   "kredity": 3867908,
+   "podil_kreditu": 0.3087
+  },
+  {
+   "rocnik": 2024,
+   "kategorie": "Tanec",
+   "aktivit": 484,
+   "deti": 441,
+   "kredity": 911027,
+   "podil_kreditu": 0.0727
+  },
+  {
+   "rocnik": 2024,
+   "kategorie": "Tábory",
+   "aktivit": 1148,
+   "deti": 1010,
+   "kredity": 2695820,
+   "podil_kreditu": 0.2152
+  },
+  {
+   "rocnik": 2024,
+   "kategorie": "Výtvarné, keramika, divadlo",
+   "aktivit": 521,
+   "deti": 457,
+   "kredity": 706310,
+   "podil_kreditu": 0.0564
+  },
+  {
+   "rocnik": 2024,
+   "kategorie": "Věda, technika, šachy",
+   "aktivit": 168,
+   "deti": 148,
+   "kredity": 211498,
+   "podil_kreditu": 0.0169
+  },
+  {
+   "rocnik": 2024,
+   "kategorie": "Členské příspěvky",
+   "aktivit": 117,
+   "deti": 104,
+   "kredity": 245016,
+   "podil_kreditu": 0.0196
+  },
+  {
+   "rocnik": 2024,
+   "kategorie": "Škola v přírodě a výlety",
+   "aktivit": 337,
+   "deti": 311,
+   "kredity": 813629,
+   "podil_kreditu": 0.0649
+  },
+  {
+   "rocnik": 2025,
+   "kategorie": "Družina a školní klub",
+   "aktivit": 13,
+   "deti": 13,
+   "kredity": 13860,
+   "podil_kreditu": 0.0006
+  },
+  {
+   "rocnik": 2025,
+   "kategorie": "Hudba",
+   "aktivit": 1083,
+   "deti": 806,
+   "kredity": 1505259,
+   "podil_kreditu": 0.0697
+  },
+  {
+   "rocnik": 2025,
+   "kategorie": "Jazyky a vzdělávání",
+   "aktivit": 321,
+   "deti": 297,
+   "kredity": 534257,
+   "podil_kreditu": 0.0247
+  },
+  {
+   "rocnik": 2025,
+   "kategorie": "Ostatní / nezařazeno",
+   "aktivit": 1457,
+   "deti": 1153,
+   "kredity": 2012138,
+   "podil_kreditu": 0.0931
+  },
+  {
+   "rocnik": 2025,
+   "kategorie": "Plavání",
+   "aktivit": 844,
+   "deti": 726,
+   "kredity": 2129679,
+   "podil_kreditu": 0.0986
+  },
+  {
+   "rocnik": 2025,
+   "kategorie": "Skauti a oddíly",
+   "aktivit": 231,
+   "deti": 207,
+   "kredity": 334167,
+   "podil_kreditu": 0.0155
+  },
+  {
+   "rocnik": 2025,
+   "kategorie": "Sport",
+   "aktivit": 2946,
+   "deti": 2375,
+   "kredity": 5895658,
+   "podil_kreditu": 0.2728
+  },
+  {
+   "rocnik": 2025,
+   "kategorie": "Tanec",
+   "aktivit": 844,
+   "deti": 692,
+   "kredity": 1453602,
+   "podil_kreditu": 0.0673
+  },
+  {
+   "rocnik": 2025,
+   "kategorie": "Tábory",
+   "aktivit": 1865,
+   "deti": 1626,
+   "kredity": 4486100,
+   "podil_kreditu": 0.2076
+  },
+  {
+   "rocnik": 2025,
+   "kategorie": "Výtvarné, keramika, divadlo",
+   "aktivit": 883,
+   "deti": 738,
+   "kredity": 1181581,
+   "podil_kreditu": 0.0547
+  },
+  {
+   "rocnik": 2025,
+   "kategorie": "Věda, technika, šachy",
+   "aktivit": 246,
+   "deti": 218,
+   "kredity": 311832,
+   "podil_kreditu": 0.0144
+  },
+  {
+   "rocnik": 2025,
+   "kategorie": "Členské příspěvky",
+   "aktivit": 138,
+   "deti": 123,
+   "kredity": 285256,
+   "podil_kreditu": 0.0132
+  },
+  {
+   "rocnik": 2025,
+   "kategorie": "Škola v přírodě a výlety",
+   "aktivit": 623,
+   "deti": 563,
+   "kredity": 1466460,
+   "podil_kreditu": 0.0679
+  },
+  {
+   "rocnik": 2026,
+   "kategorie": "Družina a školní klub",
+   "aktivit": 19,
+   "deti": 18,
+   "kredity": 20545,
+   "podil_kreditu": 0.0008
+  },
+  {
+   "rocnik": 2026,
+   "kategorie": "Hudba",
+   "aktivit": 1167,
+   "deti": 843,
+   "kredity": 1666578,
+   "podil_kreditu": 0.0682
+  },
+  {
+   "rocnik": 2026,
+   "kategorie": "Jazyky a vzdělávání",
+   "aktivit": 284,
+   "deti": 258,
+   "kredity": 438181,
+   "podil_kreditu": 0.0179
+  },
+  {
+   "rocnik": 2026,
+   "kategorie": "Ostatní / nezařazeno",
+   "aktivit": 1546,
+   "deti": 1207,
+   "kredity": 2256048,
+   "podil_kreditu": 0.0923
+  },
+  {
+   "rocnik": 2026,
+   "kategorie": "Plavání",
+   "aktivit": 993,
+   "deti": 833,
+   "kredity": 2567866,
+   "podil_kreditu": 0.105
+  },
+  {
+   "rocnik": 2026,
+   "kategorie": "Skauti a oddíly",
+   "aktivit": 253,
+   "deti": 230,
+   "kredity": 355036,
+   "podil_kreditu": 0.0145
+  },
+  {
+   "rocnik": 2026,
+   "kategorie": "Sport",
+   "aktivit": 3537,
+   "deti": 2803,
+   "kredity": 7127231,
+   "podil_kreditu": 0.2915
+  },
+  {
+   "rocnik": 2026,
+   "kategorie": "Tanec",
+   "aktivit": 917,
+   "deti": 776,
+   "kredity": 1656635,
+   "podil_kreditu": 0.0678
+  },
+  {
+   "rocnik": 2026,
+   "kategorie": "Tábory",
+   "aktivit": 2001,
+   "deti": 1769,
+   "kredity": 4969776,
+   "podil_kreditu": 0.2033
+  },
+  {
+   "rocnik": 2026,
+   "kategorie": "Výtvarné, keramika, divadlo",
+   "aktivit": 935,
+   "deti": 798,
+   "kredity": 1284629,
+   "podil_kreditu": 0.0525
+  },
+  {
+   "rocnik": 2026,
+   "kategorie": "Věda, technika, šachy",
+   "aktivit": 262,
+   "deti": 225,
+   "kredity": 357769,
+   "podil_kreditu": 0.0146
+  },
+  {
+   "rocnik": 2026,
+   "kategorie": "Členské příspěvky",
+   "aktivit": 154,
+   "deti": 143,
+   "kredity": 326776,
+   "podil_kreditu": 0.0134
+  },
+  {
+   "rocnik": 2026,
+   "kategorie": "Škola v přírodě a výlety",
+   "aktivit": 573,
+   "deti": 535,
+   "kredity": 1418931,
+   "podil_kreditu": 0.058
+  }
+ ],
+ "t7_sporty": [
+  {
+   "rocnik": 2024,
+   "sport": "Atletika",
+   "aktivit": 77,
+   "deti": 68,
+   "kredity": 150945
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Badminton",
+   "aktivit": 30,
+   "deti": 29,
+   "kredity": 73555
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Baseball a softball",
+   "aktivit": 60,
+   "deti": 55,
+   "kredity": 166727
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Basketbal",
+   "aktivit": 43,
+   "deti": 43,
+   "kredity": 135225
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Bojová umění a sebeobrana",
+   "aktivit": 123,
+   "deti": 102,
+   "kredity": 221836
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Bruslení a hokej",
+   "aktivit": 68,
+   "deti": 66,
+   "kredity": 143445
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Cyklistika",
+   "aktivit": 15,
+   "deti": 15,
+   "kredity": 45396
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Florbal",
+   "aktivit": 191,
+   "deti": 172,
+   "kredity": 379555
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Fotbal a futsal",
+   "aktivit": 236,
+   "deti": 210,
+   "kredity": 571495
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Gymnastika",
+   "aktivit": 128,
+   "deti": 120,
+   "kredity": 294975
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Házená",
+   "aktivit": 41,
+   "deti": 33,
+   "kredity": 76860
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Jezdectví",
+   "aktivit": 6,
+   "deti": 6,
+   "kredity": 8700
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Lezení",
+   "aktivit": 28,
+   "deti": 28,
+   "kredity": 83530
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Lyžování",
+   "aktivit": 5,
+   "deti": 5,
+   "kredity": 13600
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Ostatní sporty",
+   "aktivit": 200,
+   "deti": 182,
+   "kredity": 345327
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Parkour",
+   "aktivit": 121,
+   "deti": 113,
+   "kredity": 257660
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Ragby",
+   "aktivit": 70,
+   "deti": 61,
+   "kredity": 204495
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Tenis",
+   "aktivit": 38,
+   "deti": 33,
+   "kredity": 87434
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Vodní sporty",
+   "aktivit": 17,
+   "deti": 17,
+   "kredity": 58750
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Volejbal",
+   "aktivit": 52,
+   "deti": 46,
+   "kredity": 105550
+  },
+  {
+   "rocnik": 2024,
+   "sport": "Všestranná příprava a cvičení",
+   "aktivit": 304,
+   "deti": 261,
+   "kredity": 442848
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Atletika",
+   "aktivit": 112,
+   "deti": 103,
+   "kredity": 177571
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Badminton",
+   "aktivit": 46,
+   "deti": 44,
+   "kredity": 93043
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Baseball a softball",
+   "aktivit": 65,
+   "deti": 61,
+   "kredity": 181430
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Basketbal",
+   "aktivit": 63,
+   "deti": 61,
+   "kredity": 180975
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Bojová umění a sebeobrana",
+   "aktivit": 149,
+   "deti": 123,
+   "kredity": 246049
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Bruslení a hokej",
+   "aktivit": 90,
+   "deti": 85,
+   "kredity": 173555
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Cyklistika",
+   "aktivit": 24,
+   "deti": 23,
+   "kredity": 70405
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Florbal",
+   "aktivit": 260,
+   "deti": 215,
+   "kredity": 499210
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Fotbal a futsal",
+   "aktivit": 331,
+   "deti": 286,
+   "kredity": 836261
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Gymnastika",
+   "aktivit": 305,
+   "deti": 269,
+   "kredity": 695062
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Házená",
+   "aktivit": 40,
+   "deti": 31,
+   "kredity": 70680
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Jezdectví",
+   "aktivit": 19,
+   "deti": 19,
+   "kredity": 49444
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Lezení",
+   "aktivit": 59,
+   "deti": 52,
+   "kredity": 147951
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Lyžování",
+   "aktivit": 12,
+   "deti": 11,
+   "kredity": 32265
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Ostatní sporty",
+   "aktivit": 359,
+   "deti": 320,
+   "kredity": 641718
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Parkour",
+   "aktivit": 219,
+   "deti": 185,
+   "kredity": 496012
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Ragby",
+   "aktivit": 67,
+   "deti": 57,
+   "kredity": 171280
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Tenis",
+   "aktivit": 32,
+   "deti": 27,
+   "kredity": 77630
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Vodní sporty",
+   "aktivit": 24,
+   "deti": 24,
+   "kredity": 82320
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Volejbal",
+   "aktivit": 83,
+   "deti": 71,
+   "kredity": 160274
+  },
+  {
+   "rocnik": 2025,
+   "sport": "Všestranná příprava a cvičení",
+   "aktivit": 587,
+   "deti": 508,
+   "kredity": 812523
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Atletika",
+   "aktivit": 112,
+   "deti": 98,
+   "kredity": 202973
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Badminton",
+   "aktivit": 54,
+   "deti": 49,
+   "kredity": 103333
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Baseball a softball",
+   "aktivit": 71,
+   "deti": 60,
+   "kredity": 206545
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Basketbal",
+   "aktivit": 84,
+   "deti": 77,
+   "kredity": 204500
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Bojová umění a sebeobrana",
+   "aktivit": 175,
+   "deti": 139,
+   "kredity": 303807
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Bruslení a hokej",
+   "aktivit": 121,
+   "deti": 104,
+   "kredity": 215049
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Cyklistika",
+   "aktivit": 8,
+   "deti": 8,
+   "kredity": 23990
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Florbal",
+   "aktivit": 272,
+   "deti": 241,
+   "kredity": 560346
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Fotbal a futsal",
+   "aktivit": 352,
+   "deti": 298,
+   "kredity": 843238
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Gymnastika",
+   "aktivit": 490,
+   "deti": 426,
+   "kredity": 1093459
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Házená",
+   "aktivit": 53,
+   "deti": 36,
+   "kredity": 100775
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Jezdectví",
+   "aktivit": 41,
+   "deti": 37,
+   "kredity": 93950
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Lezení",
+   "aktivit": 62,
+   "deti": 58,
+   "kredity": 171833
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Lyžování",
+   "aktivit": 21,
+   "deti": 21,
+   "kredity": 71168
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Ostatní sporty",
+   "aktivit": 421,
+   "deti": 357,
+   "kredity": 741780
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Parkour",
+   "aktivit": 223,
+   "deti": 192,
+   "kredity": 525833
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Ragby",
+   "aktivit": 71,
+   "deti": 63,
+   "kredity": 196933
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Tenis",
+   "aktivit": 39,
+   "deti": 37,
+   "kredity": 98079
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Vodní sporty",
+   "aktivit": 31,
+   "deti": 30,
+   "kredity": 95524
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Volejbal",
+   "aktivit": 107,
+   "deti": 86,
+   "kredity": 202511
+  },
+  {
+   "rocnik": 2026,
+   "sport": "Všestranná příprava a cvičení",
+   "aktivit": 729,
+   "deti": 624,
+   "kredity": 1071605
+  }
+ ],
+ "t7_top_org": [
+  {
+   "poradi": 1,
+   "organizace": "Lužánky-středisko volného času Brno, příspěvková organizace",
+   "typ": "SVČ / DDM",
+   "deti": 1325,
+   "aktivit": 2085,
+   "kredity": 2858426,
+   "podil": 0.1169
+  },
+  {
+   "poradi": 2,
+   "organizace": "Tělocvičná jednota Sokol Brno I, Kounicova 686/22",
+   "typ": "Spolky a kluby",
+   "deti": 358,
+   "aktivit": 440,
+   "kredity": 1046800,
+   "podil": 0.0428
+  },
+  {
+   "poradi": 3,
+   "organizace": "Helceletka – středisko volného času Brno, příspěvková organizace",
+   "typ": "SVČ / DDM",
+   "deti": 455,
+   "aktivit": 675,
+   "kredity": 957240,
+   "podil": 0.0392
+  },
+  {
+   "poradi": 4,
+   "organizace": "Plavecká škola Brno s.r.o., Zborovská 2049/27",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 209,
+   "aktivit": 212,
+   "kredity": 703284,
+   "podil": 0.0288
+  },
+  {
+   "poradi": 5,
+   "organizace": "Salesiánské středisko mládeže-dům dětí a mládeže Brno-Žabovřesky, Foerstrova 3088/2",
+   "typ": "SVČ / DDM",
+   "deti": 236,
+   "aktivit": 335,
+   "kredity": 611551,
+   "podil": 0.025
+  },
+  {
+   "poradi": 6,
+   "organizace": "inBalance, z.s., Labská 255/25",
+   "typ": "Spolky a kluby",
+   "deti": 183,
+   "aktivit": 221,
+   "kredity": 499192,
+   "podil": 0.0204
+  },
+  {
+   "poradi": 7,
+   "organizace": "Sportovní Klub policie KOMETA BRNO z.s., Bauerova 321/5",
+   "typ": "Spolky a kluby",
+   "deti": 147,
+   "aktivit": 154,
+   "kredity": 451445,
+   "podil": 0.0185
+  },
+  {
+   "poradi": 8,
+   "organizace": "FILIA KLUB s.r.o.",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 147,
+   "aktivit": 215,
+   "kredity": 418942,
+   "podil": 0.0171
+  },
+  {
+   "poradi": 9,
+   "organizace": "Lipka-školské zařízení pro enviromentální vzdělávání Brno, příspěvková org., Lipová 233/20",
+   "typ": "SVČ / DDM",
+   "deti": 161,
+   "aktivit": 206,
+   "kredity": 389842,
+   "podil": 0.0159
+  },
+  {
+   "poradi": 10,
+   "organizace": "Dětský klub Fontána s.r.o.",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 121,
+   "aktivit": 154,
+   "kredity": 377936,
+   "podil": 0.0155
+  },
+  {
+   "poradi": 11,
+   "organizace": "Asociace Český Gymnathlon, z.s.",
+   "typ": "Spolky a kluby",
+   "deti": 144,
+   "aktivit": 144,
+   "kredity": 369394,
+   "podil": 0.0151
+  },
+  {
+   "poradi": 12,
+   "organizace": "Základní škola, Brno, Masarova 11, příspěvková organizace",
+   "typ": "Školy (MŠ/ZŠ/SŠ)",
+   "deti": 114,
+   "aktivit": 184,
+   "kredity": 337728,
+   "podil": 0.0138
+  },
+  {
+   "poradi": 13,
+   "organizace": "Plavecká škola Praha a Brno s.r.o.",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 113,
+   "aktivit": 151,
+   "kredity": 307606,
+   "podil": 0.0126
+  },
+  {
+   "poradi": 14,
+   "organizace": "Lemur VSA s.r.o.",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 130,
+   "aktivit": 148,
+   "kredity": 305779,
+   "podil": 0.0125
+  },
+  {
+   "poradi": 15,
+   "organizace": "Hudební nadšenci, z.s., Mutěnická 4130/6",
+   "typ": "Spolky a kluby",
+   "deti": 129,
+   "aktivit": 163,
+   "kredity": 299734,
+   "podil": 0.0123
+  },
+  {
+   "poradi": 16,
+   "organizace": "Klub plaveckých sportů policie Kometa Brno z.s., Sportovní 486/4",
+   "typ": "Spolky a kluby",
+   "deti": 77,
+   "aktivit": 79,
+   "kredity": 244816,
+   "podil": 0.01
+  },
+  {
+   "poradi": 17,
+   "organizace": "IN MOTION Academy s.r.o.",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 78,
+   "aktivit": 91,
+   "kredity": 241229,
+   "podil": 0.0099
+  },
+  {
+   "poradi": 18,
+   "organizace": "Salesiánské středisko mládeže – dům dětí a mládeže Brno-Líšeň, Kotlanova 2660/13",
+   "typ": "SVČ / DDM",
+   "deti": 139,
+   "aktivit": 187,
+   "kredity": 225062,
+   "podil": 0.0092
+  },
+  {
+   "poradi": 19,
+   "organizace": "TJ TESLA BRNO z.s.",
+   "typ": "Spolky a kluby",
+   "deti": 60,
+   "aktivit": 66,
+   "kredity": 202433,
+   "podil": 0.0083
+  },
+  {
+   "poradi": 20,
+   "organizace": "OneClub Brno z.s.",
+   "typ": "Spolky a kluby",
+   "deti": 74,
+   "aktivit": 88,
+   "kredity": 188313,
+   "podil": 0.0077
+  }
+ ],
+ "t7_typy": [
+  {
+   "rocnik": 2024,
+   "typ": "Firmy (s.r.o., a.s.)",
+   "organizaci": 24,
+   "kredity": 852970,
+   "podil_kreditu": 0.0681
+  },
+  {
+   "rocnik": 2024,
+   "typ": "Kulturní a veřejné instituce",
+   "organizaci": 7,
+   "kredity": 219716,
+   "podil_kreditu": 0.0175
+  },
+  {
+   "rocnik": 2024,
+   "typ": "Ostatní (OSVČ aj.)",
+   "organizaci": 22,
+   "kredity": 326244,
+   "podil_kreditu": 0.026
+  },
+  {
+   "rocnik": 2024,
+   "typ": "SVČ / DDM",
+   "organizaci": 5,
+   "kredity": 2833350,
+   "podil_kreditu": 0.2261
+  },
+  {
+   "rocnik": 2024,
+   "typ": "Spolky a kluby",
+   "organizaci": 215,
+   "kredity": 6255877,
+   "podil_kreditu": 0.4993
+  },
+  {
+   "rocnik": 2024,
+   "typ": "ZUŠ",
+   "organizaci": 12,
+   "kredity": 530199,
+   "podil_kreditu": 0.0423
+  },
+  {
+   "rocnik": 2024,
+   "typ": "Ústavy, o.p.s.",
+   "organizaci": 6,
+   "kredity": 174066,
+   "podil_kreditu": 0.0139
+  },
+  {
+   "rocnik": 2024,
+   "typ": "Školy (MŠ/ZŠ/SŠ)",
+   "organizaci": 50,
+   "kredity": 1336779,
+   "podil_kreditu": 0.1067
+  },
+  {
+   "rocnik": 2025,
+   "typ": "Firmy (s.r.o., a.s.)",
+   "organizaci": 35,
+   "kredity": 2694444,
+   "podil_kreditu": 0.1247
+  },
+  {
+   "rocnik": 2025,
+   "typ": "Kulturní a veřejné instituce",
+   "organizaci": 8,
+   "kredity": 341486,
+   "podil_kreditu": 0.0158
+  },
+  {
+   "rocnik": 2025,
+   "typ": "Ostatní (OSVČ aj.)",
+   "organizaci": 42,
+   "kredity": 829769,
+   "podil_kreditu": 0.0384
+  },
+  {
+   "rocnik": 2025,
+   "typ": "SVČ / DDM",
+   "organizaci": 5,
+   "kredity": 4631718,
+   "podil_kreditu": 0.2143
+  },
+  {
+   "rocnik": 2025,
+   "typ": "Spolky a kluby",
+   "organizaci": 241,
+   "kredity": 9450728,
+   "podil_kreditu": 0.4373
+  },
+  {
+   "rocnik": 2025,
+   "typ": "ZUŠ",
+   "organizaci": 14,
+   "kredity": 1119611,
+   "podil_kreditu": 0.0518
+  },
+  {
+   "rocnik": 2025,
+   "typ": "Ústavy, o.p.s.",
+   "organizaci": 6,
+   "kredity": 224804,
+   "podil_kreditu": 0.0104
+  },
+  {
+   "rocnik": 2025,
+   "typ": "Školy (MŠ/ZŠ/SŠ)",
+   "organizaci": 65,
+   "kredity": 2317289,
+   "podil_kreditu": 0.1072
+  },
+  {
+   "rocnik": 2026,
+   "typ": "Firmy (s.r.o., a.s.)",
+   "organizaci": 46,
+   "kredity": 3409056,
+   "podil_kreditu": 0.1395
+  },
+  {
+   "rocnik": 2026,
+   "typ": "Kulturní a veřejné instituce",
+   "organizaci": 11,
+   "kredity": 301327,
+   "podil_kreditu": 0.0123
+  },
+  {
+   "rocnik": 2026,
+   "typ": "Ostatní (OSVČ aj.)",
+   "organizaci": 40,
+   "kredity": 911612,
+   "podil_kreditu": 0.0373
+  },
+  {
+   "rocnik": 2026,
+   "typ": "SVČ / DDM",
+   "organizaci": 5,
+   "kredity": 5042121,
+   "podil_kreditu": 0.2063
+  },
+  {
+   "rocnik": 2026,
+   "typ": "Spolky a kluby",
+   "organizaci": 254,
+   "kredity": 10962897,
+   "podil_kreditu": 0.4485
+  },
+  {
+   "rocnik": 2026,
+   "typ": "ZUŠ",
+   "organizaci": 16,
+   "kredity": 1228577,
+   "podil_kreditu": 0.0503
+  },
+  {
+   "rocnik": 2026,
+   "typ": "Ústavy, o.p.s.",
+   "organizaci": 10,
+   "kredity": 264314,
+   "podil_kreditu": 0.0108
+  },
+  {
+   "rocnik": 2026,
+   "typ": "Školy (MŠ/ZŠ/SŠ)",
+   "organizaci": 68,
+   "kredity": 2326097,
+   "podil_kreditu": 0.0952
+  }
+ ],
+ "t7_organizace": {
+  "registrovano": 596,
+  "aktivnich_2026": 450,
+  "aktivnich_2025": 416,
+  "aktivnich_2024": 341,
+  "podil_top10": 0.3401
+ },
+ "meta": {
+  "stav_dat": "7. 12. 2026",
+  "vytvoreno": "14. 12. 2026"
+ }
+}

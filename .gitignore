@@ -1,0 +1,4 @@
+# Surová data obsahují osobní údaje dětí – nikdy je nenahrávejte do repozitáře
+vstup/
+*.pkl
+__pycache__/
