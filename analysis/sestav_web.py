@@ -125,6 +125,14 @@ nav.toc ol {{ margin: 6px 0 0; padding-left: 20px; columns: 2; column-gap: 32px;
 .btn {{ font: inherit; font-size: 13px; padding: 5px 10px; background: #fff; color: var(--red); border: 1px solid var(--red); cursor: pointer; }}
 #ms-legend {{ display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; font-size: 12px; margin: 4px 0 8px; }}
 #ms-legend span {{ display: inline-flex; align-items: center; gap: 6px; }}
+.toolbar {{ display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0 0 16px; }}
+.tbtn {{ font: inherit; font-size: 14px; padding: 7px 14px; background: var(--red); color: #fff; border: 1px solid var(--red); cursor: pointer; }}
+.tbtn.alt {{ background: #fff; color: var(--red); }}
+.tbtn:focus-visible, .dl:focus-visible {{ outline: 2px solid #000; outline-offset: 2px; }}
+.card {{ position: relative; }}
+.card > h3 {{ padding-right: 64px; }}
+.dl {{ position: absolute; top: 12px; right: 12px; font: inherit; font-size: 12px; padding: 3px 8px; background: #fff; color: var(--red); border: 1px solid var(--red); cursor: pointer; }}
+.leaflet-tile-pane {{ filter: grayscale(1) brightness(1.04); }}
 .scale i {{ display: inline-block; width: 16px; height: 11px; margin-right: 4px; vertical-align: -1px; }}
 .tw {{ overflow: auto; }}
 .tw.tall {{ max-height: 460px; }}
@@ -134,11 +142,25 @@ th {{ position: sticky; top: 0; background: #fff; border-bottom: 2px solid #000;
 th.l, td.l {{ text-align: left; white-space: normal; min-width: 120px; }}
 details {{ margin: 12px 0; }} summary {{ cursor: pointer; font-weight: bold; }}
 footer {{ margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--grey-d); font-size: 12px; }}
-@media print {{ .tw.tall {{ max-height: none; overflow: visible; }} h2 {{ break-before: page; }} }}
+.print-note {{ display: none; }}
+@media print {{
+  .tw.tall {{ max-height: none; overflow: visible; }} h2 {{ break-before: page; }}
+  .toolbar, .dl, .search, .btn, .leaflet-control-zoom, nav.toc {{ display: none !important; }}
+  .seg button:not([aria-pressed="true"]) {{ display: none; }}
+  .print-note {{ display: block; }}
+  .card, .kpi {{ break-inside: avoid; }}
+  .lmap {{ height: 520px; }}
+  a {{ color: #000; text-decoration: none; }}
+}}
 </style>
 </head>
 <body>
 <div class="wrap">
+<div class="toolbar" role="toolbar" aria-label="Export">
+<button class="tbtn" id="export-pdf" type="button" title="Otevře tisk; v nabídce tiskárny zvolte „Uložit jako PDF“">Export do PDF</button>
+<button class="tbtn alt" id="export-xlsx" type="button">Všechna data (XLSX)</button>
+<span class="muted">Data jednotlivých grafů stáhnete tlačítkem XLSX u každého grafu.</span>
+</div>
 <header>
 <h1>Rodičovské vouchery Brno: vyhodnocení ročníků 2024–2026</h1>
 <p class="lead">Analýza dat z programu Rodičovské vouchery (Brno iD) rozdělená podle sedmi hlavních otázek. Data jsou ve stavu k {D['meta']['stav_dat']}; ročník 2026 ještě není uzavřený (listopadové aktivity čekají na proplacení, prosincové se teprve přijímají).</p>
@@ -205,7 +227,7 @@ footer {{ margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--line)
 <div class="card"><h3>Podíl dětí bez čerpání podle měsíce žádosti</h3><div class="ctl"><div class="seg" role="group" aria-label="Ročník" data-for="c3b" data-default="2025"><button data-v="2024">2024</button><button data-v="2025">2025</button><button data-v="2026">2026</button></div></div><div class="chart" id="c3b"></div>
 <p class="muted" id="c3b-note"></p></div>
 </div>
-<div class="card"><h3>Výsledek nabídek kreditů organizacím</h3>
+<div class="card" id="karta-nabidky"><h3>Výsledek nabídek kreditů organizacím</h3>
 <p class="muted">Rodič zadá nabídku, organizace ji přijme, nebo odmítne. „Propadlo“ znamená, že organizace nereagovala do začátku aktivity. Podíl propadlých nabídek klesl z {p(nab(2024,'Propadlo – organizace nereagovala')['podil'])} v roce 2024 na {p(nab(2026,'Propadlo – organizace nereagovala')['podil'])} v roce 2026.</p>
 {nab_tab}</div>
 </section>
@@ -230,13 +252,13 @@ footer {{ margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--line)
 <div class="card"><h3>Pokračování u stejné organizace podle druhu aktivity</h3><div class="chart" id="c5b"></div>
 <p class="muted">Nejčastěji pokračuje kategorie {t5k_named[0]['kategorie']} ({p(t5k_named[0]['podil'])}), nejméně {t5k_named[-1]['kategorie']} ({p(t5k_named[-1]['podil'])}).{' Plavecké kurzy bývají uzavřené kurzy na pololetí.' if t5k_named[-1]['kategorie']=='Plavání' else ''}</p></div>
 </div>
-{t5_tab}
+<div class="card" id="karta-t5"><h3>Pokračování podle období – tabulka</h3>{t5_tab}</div>
 </section>
 
 <section id="t6">
 <h2><span class="num">6</span>Doplatky rodin, administrativní náklady a doba vyřízení</h2>
 <p class="answer">Rodiny v roce 2026 doplatily k aktivitám hrazeným z voucheru <b>{mil(t6[2026]['doplatky'])}</b>, tedy {p(t6[2026]['podil_doplatku'])} z jejich ceny. Průměrný doplatek je {kc(t6[2026]['prum_doplatek'])} na aktivitu (medián {kc(t6[2026]['median_doplatek'])}). Od zadání nabídky po proplacení organizaci uplyne v mediánu asi {dny(doby['Od zadání nabídky po proplacení organizaci']['median_dni'])}.</p>
-<div class="card"><h3>Doplatky rodin podle ročníku</h3>{dop_tab}
+<div class="card" id="karta-doplatky"><h3>Doplatky rodin podle ročníku</h3>{dop_tab}
 <p class="muted">Doplatek = cena aktivity zadaná rodičem minus použité kredity. Ceny nad 20 000 Kč (zjevné překlepy) jsou vyřazeny.</p></div>
 <div class="card"><h3>Průměrný doplatek na aktivitu podle druhu (Kč)</h3><div class="ctl"><div class="seg" role="group" aria-label="Ročník" data-for="c6" data-default="2026"><button data-v="2024">2024</button><button data-v="2025">2025</button><button data-v="2026">2026</button><button data-v="celkem">Celkem</button></div></div><div class="chart" id="c6"></div>
 <p class="muted">Zobrazené jsou druhy aktivit s alespoň 50 aktivitami ve zvoleném období.</p></div>
@@ -281,12 +303,13 @@ footer {{ margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--line)
 <li>Využité kredity = proplacené (REIMBURSED) a přijaté nabídky čekající na proplacení (IN_FORCE, ACCEPTED_*). Přidělené = DONATED po odečtení zrušených voucherů.</li>
 <li>Dítě = účet dítěte; údaje o adrese a datu narození jsou aktuální, ne z doby čerpání. Sloučené účty mohou způsobit drobné nesrovnalosti.</li>
 <li>Hranice katastrálních území pro kartogram: data.brno.cz (katastrální území), zjednodušené pro web.</li>
-<li>Mapy organizací: sídla ze seznamu organizací zapojených v roce 2026 (brnoid.cz), souřadnice z adresních míst RÚIAN (data.brno.cz), mimo Brno z OpenStreetMap (Nominatim). Pobočky automaticky vyhledané na webech organizací. Podkladová mapa © OpenStreetMap, © CARTO.</li>
+<li>Mapy organizací: sídla ze seznamu organizací zapojených v roce 2026 (brnoid.cz), souřadnice z adresních míst RÚIAN (data.brno.cz), mimo Brno z vyhledávací služby ČÚZK nad RÚIAN a z OpenStreetMap (Nominatim). Pobočky automaticky vyhledané na webech organizací. Podkladová mapa © přispěvatelé OpenStreetMap (ODbL).</li>
 <li>Druhy aktivit, sporty a typy organizací jsou odvozené z textu pomocí klíčových slov a jsou orientační.</li>
 <li>Témata 4 a 5 počítají s náhradními ukazateli, protože data neobsahují docházku ani informaci o aktivitách placených bez voucheru.</li>
 <li>Všechna čísla na stránce jsou souhrnná; soubory v adresáři <code>data/</code> neobsahují údaje o jednotlivých dětech.</li>
 </ul>
 </section>
+<p class="print-note muted">U grafů s přepínačem je v PDF zachycený právě zvolený ročník. Interaktivní verze: https://opendatabrno.github.io/rodicovske-vouchery-brno/</p>
 <footer>Vytvořeno {D['meta']['vytvoreno']} z dat Brno iD. Zdrojová data a výpočty: <code>data/</code>, <code>analysis/</code>.</footer>
 </div>
 <script>window.DATA = {json.dumps(D, ensure_ascii=False)};
@@ -297,6 +320,7 @@ window.POB_STAV = {json.dumps(pob_stav, ensure_ascii=False)};
 window.ORG_POCET = {sum(1 for _ in open(ROOT / 'data' / 'organizace_2026.csv', encoding='utf-8')) - 1};</script>
 <script src="charts.js"></script>
 <script src="mapy.js"></script>
+<script src="export.js"></script>
 </body>
 </html>
 '''

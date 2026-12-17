@@ -18,8 +18,12 @@
     bb[0][0] = Math.min(bb[0][0], c[1]); bb[0][1] = Math.min(bb[0][1], c[0]); bb[1][0] = Math.max(bb[1][0], c[1]); bb[1][1] = Math.max(bb[1][1], c[0]); }); }); });
   function base(id) {
     var m = L.map(id, {scrollWheelZoom: false, zoomSnap: 0.5});
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {subdomains: 'abcd', maxZoom: 19,
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'}).addTo(m);
+    // Podkladová mapa: OpenStreetMap (otevřená data, ODbL); při výpadku se přepne na zrcadlo OSM France.
+    var ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright">přispěvatelé OpenStreetMap</a>';
+    var tl = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, attribution: ATTR}).addTo(m), chyb = 0;
+    tl.on('tileerror', function () {
+      if (++chyb === 6) { m.removeLayer(tl); L.tileLayer('https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png', {subdomains: 'abc', maxZoom: 19, attribution: ATTR + ', dlaždice OSM France'}).addTo(m); }
+    });
     if (window.GEO) L.geoJSON(window.GEO, {style: {color: '#888', weight: 0.6, fill: false}, interactive: false}).addTo(m);
     m.fitBounds(bb);
     m.on('click', function () { m.scrollWheelZoom.enable(); });

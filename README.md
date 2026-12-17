@@ -20,7 +20,8 @@ Stránku tvoří `index.html` a `charts.js`. Nepotřebuje server ani žádné ex
 | `data.json`, `data/*.csv` | Souhrnné tabulky, ze kterých stránka vychází (bez údajů o jednotlivých dětech) |
 | `data/katastralni_uzemi.geojson` | Zjednodušené hranice katastrálních území pro kartogram (zdroj: data.brno.cz) |
 | `analysis/` | Skripty v Pythonu, které tabulky a stránku vytvářejí |
-| `mapy.js` | Mapy organizací v kapitole 7 (knihovna Leaflet) |
+| `mapy.js` | Mapy organizací v kapitole 7 (knihovna Leaflet, podkladová mapa OpenStreetMap) |
+| `export.js` | Export analýzy do PDF (tisk prohlížeče) a dat grafů do XLSX bez externích knihoven |
 | `data/organizace_2026.csv` | Organizace zapojené v roce 2026 a jejich čerpání (bez kontaktních e-mailů) |
 | `data/organizace_sidla.geojson`, `data/organizace_pobocky.geojson` | Souřadnice sídel a pobočky dohledané na webech organizací (vytváří GitHub Actions) |
 
