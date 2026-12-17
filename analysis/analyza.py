@@ -134,9 +134,10 @@ for s in S:
                    podil_doplatku=round(dop.sum() / x.cena_ok.sum(), 4), prum_doplatek=round(dop.mean()), median_doplatek=float(dop.median()),
                    prum_cena=round(x.cena_ok.mean()), median_cena=float(x.cena_ok.median())))
 D['t6_doplatky'] = r6
-x = u[(u.season == 2026) & u.cena_ok.notna()].copy(); x['dop'] = (x.cena_ok - x.kr).clip(lower=0)
-k6 = x.groupby('cat').agg(aktivit=('dop', 'size'), prum_cena=('cena_ok', 'mean'), prum_kredity=('kr', 'mean'), prum_doplatek=('dop', 'mean')).reset_index()
-D['t6_kategorie'] = k6[k6.aktivit >= 50].round(0).sort_values('prum_doplatek', ascending=False).rename(columns={'cat': 'kategorie'}).to_dict('records')
+x = u[u.cena_ok.notna()].copy(); x['dop'] = (x.cena_ok - x.kr).clip(lower=0)
+k6 = s_celkem(x, ['cat'], dict(aktivit=('dop', 'size'), prum_cena=('cena_ok', 'mean'), prum_kredity=('kr', 'mean'), prum_doplatek=('dop', 'mean')))
+k6 = k6[k6.aktivit >= 50].round({'prum_cena': 0, 'prum_kredity': 0, 'prum_doplatek': 0})
+D['t6_kategorie'] = k6.sort_values(['rocnik', 'prum_doplatek'], ascending=[True, False]).rename(columns={'cat': 'kategorie'})[['rocnik', 'kategorie', 'aktivit', 'prum_cena', 'prum_kredity', 'prum_doplatek']].to_dict('records')
 # doby: čas vzniku nabídky odhadnut z chronologických ID záznamů
 srt = df[df.type != 'EXPIRED'].sort_values('id')
 xi = srt.id.values.astype(float); yi = np.maximum.accumulate(srt.datum.values.astype('datetime64[s]').astype('int64').astype(float))

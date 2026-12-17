@@ -45,8 +45,8 @@ dop_tab = table([('Ročník', lambda r: str(r['rocnik']), 1), ('Aktivit', lambda
                  ('Kredity', lambda r: mil(r['kredity']), 0), ('Doplatky rodin', lambda r: mil(r['doplatky']), 0), ('Podíl doplatků', lambda r: p(r['podil_doplatku']), 0),
                  ('Průměrný doplatek', lambda r: kc(r['prum_doplatek']), 0), ('Medián doplatku', lambda r: kc(r['median_doplatek']), 0)], D['t6_doplatky'])
 doby_tab = table([('Krok', lambda r: r['krok'], 1), ('Případů', lambda r: n(r['pripadu']), 0), ('Medián', lambda r: dny(r['median_dni']), 0)], D['t6_doby'])
-t5_tab = table([('Začátek aktivity', lambda r: r['obdobi'], 1), ('Aktivit', lambda r: n(r['aktivit']), 0), ('Pokračuje u stejné organizace', lambda r: p(r['podil_stejna_org']), 0),
-                ('Pokračuje v jakékoli aktivitě', lambda r: p(r['podil_jakakoli']), 0)], D['t5_obdobi'])
+t5_tab = table([('Začátek aktivity', lambda r: r['obdobi'], 1), ('Aktivit', lambda r: n(r['aktivit']), 0), ('Pokračovalo u stejné organizace', lambda r: p(r['podil_stejna_org']), 0),
+                ('Pokračovalo v jakékoli aktivitě', lambda r: p(r['podil_jakakoli']), 0)], D['t5_obdobi'])
 
 lv, lb = t4[2026], t1[2026]
 HTML = f'''<!DOCTYPE html>
@@ -99,6 +99,12 @@ nav.toc ol {{ margin: 6px 0 0; padding-left: 20px; columns: 2; column-gap: 32px;
 .map path {{ stroke: #fff; stroke-width: 1; }}
 .map path:hover {{ stroke: #000; stroke-width: 2; }}
 .scale {{ display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12px; margin-top: 8px; }}
+.ltitle {{ font-weight: bold; margin: 4px 0 4px; }}
+.total {{ margin: 0 0 10px; font-size: 15px; }}
+#c6t {{ margin-bottom: 16px; }}
+.legend-col {{ flex-direction: column; gap: 6px; }}
+.chart text.lab {{ font-size: 10px; }}
+.map text {{ font-size: 9px; fill: #000; paint-order: stroke; stroke: #fff; stroke-width: 2.5px; stroke-linejoin: round; pointer-events: none; }}
 .scale i {{ display: inline-block; width: 16px; height: 11px; margin-right: 4px; vertical-align: -1px; }}
 .tw {{ overflow: auto; }}
 .tw.tall {{ max-height: 460px; }}
@@ -144,7 +150,7 @@ footer {{ margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--line)
 <div class="card"><h3>Podíl dětí, které voucher využily, podle věku</h3><div class="ctl"><div class="seg" role="group" aria-label="Ročník" data-for="c1b" data-default="2026"><button data-v="2024">2024</button><button data-v="2025">2025</button><button data-v="2026">2026</button><button data-v="celkem">Celkem</button></div></div><div class="chart" id="c1b"></div>
 <p class="muted">Věk v den připsání kreditů. Nejlépe vouchery využívají děti ve věku {vmax['skupina']} let ({p(vmax['podil_vyuzilo'])}), nejméně ve věku {vmin['skupina']} let ({p(vmin['podil_vyuzilo'])}).</p></div>
 <div class="card"><h3>Počet dětí, které voucher využily, podle věku</h3><div class="ctl"><div class="seg" role="group" aria-label="Ročník" data-for="c1c" data-default="2026"><button data-v="2024">2024</button><button data-v="2025">2025</button><button data-v="2026">2026</button><button data-v="celkem">Celkem</button></div></div><div class="chart" id="c1c"></div>
-<p class="muted">Celkem = součet za ročníky 2024–2026; dítě s voucherem ve více ročnících se započítá v každém z nich.</p></div>
+<p class="muted">Vodorovná osa: věk dítěte v letech v den připsání kreditů. Celkem = součet za ročníky 2024–2026; dítě s voucherem ve více ročnících se započítá v každém z nich.</p></div>
 </div>
 <div class="card" id="uzemi"><h3>Územní rozložení podle katastrálního území</h3>
 <p class="muted">Podle aktuální adresy dítěte. V roce 2026 je mezi katastrálními územími s alespoň 100 vouchery podíl využití nejvyšší v k. ú. {uz_hi['katastralni_uzemi']} ({p(uz_hi['podil_vyuzilo'])}) a nejnižší v k. ú. {uz_lo['katastralni_uzemi']} ({p(uz_lo['podil_vyuzilo'])}). Bez počtu dětí v jednotlivých územích nelze říct, kde program oslovuje málo rodin.</p>
@@ -152,7 +158,7 @@ footer {{ margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--line)
 <div class="seg" role="group" aria-label="Ročník" data-for="uzemi" data-default="2026"><button data-v="2024">2024</button><button data-v="2025">2025</button><button data-v="2026">2026</button><button data-v="celkem">Celkem</button></div>
 <div class="seg" role="group" aria-label="Ukazatel" data-for="uzemi" data-key="metric" data-default="vyuzily" id="uz-metric"><button data-v="vyuzily">Počet dětí, které využily</button><button data-v="podil_vyuzilo">Podíl využití</button></div></div>
 <div id="uz-table"></div>
-<div id="uz-map" hidden><div class="map" id="uz-svg"></div><div class="scale" id="uz-scale"></div>
+<div id="uz-map" hidden><p class="ltitle" id="uz-ltitle"></p><div class="scale" id="uz-scale"></div><div class="map" id="uz-svg"></div>
 <p class="muted" id="uz-mimo"></p></div></div>
 </section>
 
@@ -197,8 +203,10 @@ footer {{ margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--line)
 <p class="answer">U pravidelných aktivit (bez táborů a škol v přírodě) zaplatili rodiče kredity za pokračování u stejné organizace o 3–9 měsíců později v <b>{p(t5['podil_stejna_org'])}</b> případů. Nějakou další aktivitu přes voucher mělo v tomto období {p(t5['podil_jakakoli'])} dětí. Jde o dolní odhad, protože pokračování zaplacené bez voucheru v datech není vidět.</p>
 <div class="grid2">
 <div class="card"><h3>Pokračování podle období začátku aktivity</h3>
-<div class="legend"><span><i style="background:var(--red)"></i>U stejné organizace</span><span><i style="background:var(--grey)"></i>V jakékoli aktivitě</span></div>
-<div class="chart" id="c5a"></div></div>
+<p class="muted">Základem jsou pravidelné aktivity (kroužky, kurzy; bez táborů a škol v přírodě), které začaly v daném pololetí. Sloupec ukazuje, u jakého podílu z nich rodič zaplatil kredity za další aktivitu, která začala 3–9 měsíců později, tedy zhruba v dalším pololetí.</p>
+<div class="legend legend-col"><span><i style="background:var(--red)"></i><b>U stejné organizace</b> – dítě pokračovalo u téže organizace (typicky stejný kroužek i v dalším pololetí)</span><span><i style="background:var(--grey)"></i><b>V jakékoli aktivitě</b> – dítě mělo přes voucher další aktivitu u kterékoli organizace (pokračování nebo přechod jinam)</span></div>
+<div class="chart" id="c5a"></div>
+<p class="muted">Pololetí, od jehož začátku ještě neuplynulo šest měsíců, se nepočítá. Jde o dolní odhad: pokračování zaplacené bez voucheru v datech vidět není.</p></div>
 <div class="card"><h3>Pokračování u stejné organizace podle druhu aktivity</h3><div class="chart" id="c5b"></div>
 <p class="muted">Nejčastěji pokračuje kategorie {t5k_named[0]['kategorie']} ({p(t5k_named[0]['podil'])}), nejméně {t5k_named[-1]['kategorie']} ({p(t5k_named[-1]['podil'])}).{' Plavecké kurzy bývají uzavřené kurzy na pololetí.' if t5k_named[-1]['kategorie']=='Plavání' else ''}</p></div>
 </div>
@@ -210,15 +218,19 @@ footer {{ margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--line)
 <p class="answer">Rodiny v roce 2026 doplatily k aktivitám hrazeným z voucheru <b>{mil(t6[2026]['doplatky'])}</b>, tedy {p(t6[2026]['podil_doplatku'])} z jejich ceny. Průměrný doplatek je {kc(t6[2026]['prum_doplatek'])} na aktivitu (medián {kc(t6[2026]['median_doplatek'])}). Od zadání nabídky po proplacení organizaci uplyne v mediánu asi {dny(doby['Od zadání nabídky po proplacení organizaci']['median_dni'])}.</p>
 <div class="card"><h3>Doplatky rodin podle ročníku</h3>{dop_tab}
 <p class="muted">Doplatek = cena aktivity zadaná rodičem minus použité kredity. Ceny nad 20 000 Kč (zjevné překlepy) jsou vyřazeny.</p></div>
-<div class="card"><h3>Průměrný doplatek na aktivitu podle druhu · 2026 (Kč)</h3><div class="chart" id="c6"></div></div>
-<div class="card"><h3>Doba vyřízení nabídek</h3>{doby_tab}
+<div class="card"><h3>Průměrný doplatek na aktivitu podle druhu (Kč)</h3><div class="ctl"><div class="seg" role="group" aria-label="Ročník" data-for="c6" data-default="2026"><button data-v="2024">2024</button><button data-v="2025">2025</button><button data-v="2026">2026</button><button data-v="celkem">Celkem</button></div></div><div class="chart" id="c6"></div>
+<p class="muted">Zobrazené jsou druhy aktivit s alespoň 50 aktivitami ve zvoleném období.</p></div>
+<div class="card"><h3>Doba vyřízení nabídek</h3>
+<p class="muted">Jak probíhá čerpání voucheru: rodič požádá o voucher, po schválení mu město připíše kredity. Pak rodič zadá nabídku kreditů konkrétní organizaci, organizace ji přijme (nebo odmítne), aktivita začne a město kredity organizaci proplatí v nejbližší měsíční dávce. Harmonogram ukazuje typickou (mediánovou) délku jednotlivých fází od zadání nabídky.</p>
+<div class="chart" id="c6t"></div>
+{doby_tab}
 <p class="muted">Čas zadání nabídky se v exportu nezachoval, proto je odhadnutý z pořadových čísel záznamů, která přibývají chronologicky. Proplácení probíhá v měsíčních dávkách po začátku aktivity.</p></div>
 </section>
 
 <section id="t7">
 <h2><span class="num">7</span>Nejčastější druhy aktivit, sporty a zapojené organizace</h2>
 <p class="answer">Nejvíc kreditů jde na sport ({p(kat['Sport']['podil_kreditu'])}), tábory ({p(kat['Tábory']['podil_kreditu'])}) a plavání ({p(kat['Plavání']['podil_kreditu'])}). Mezi sporty vedou {sp26[0]['sport'].lower()}, {sp26[1]['sport'].lower()} a {sp26[2]['sport'].lower()}. V roce 2026 čerpalo kredity {n(org['aktivnich_2026'])} organizací; deset největších získalo {p(org['podil_top10'])} kreditů.</p>
-<div class="card"><h3>Podíl využitých kreditů podle druhu aktivity</h3><div class="ctl"><div class="seg" role="group" aria-label="Ročník" data-for="c7a" data-default="2026"><button data-v="2024">2024</button><button data-v="2025">2025</button><button data-v="2026">2026</button><button data-v="celkem">Celkem</button></div></div><div class="chart" id="c7a"></div>
+<div class="card"><h3>Podíl využitých kreditů podle druhu aktivity</h3><div class="ctl"><div class="seg" role="group" aria-label="Ročník" data-for="c7a" data-default="2026"><button data-v="2024">2024</button><button data-v="2025">2025</button><button data-v="2026">2026</button><button data-v="celkem">Celkem</button></div></div><p class="total" id="c7a-total"></p><div class="chart" id="c7a"></div>
 <p class="muted">Druhy jsou odvozené z názvu kurzu, který vyplňuje rodič; kurzy bez rozpoznatelného názvu jsou „nezařazené“.</p></div>
 <div class="grid2">
 <div class="card"><h3>Sporty podle využitých kreditů (tis. Kč)</h3><div class="ctl"><div class="seg" role="group" aria-label="Ročník" data-for="c7b" data-default="2026"><button data-v="2024">2024</button><button data-v="2025">2025</button><button data-v="2026">2026</button><button data-v="celkem">Celkem</button></div></div><div class="chart" id="c7b"></div></div>
