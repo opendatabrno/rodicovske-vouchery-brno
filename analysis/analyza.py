@@ -25,7 +25,9 @@ iss = pd.concat([don, can]).groupby(['season', 'id_customer']).amount.sum().rena
 used = u.groupby(['season', 'id_customer']).kr.sum().rename('used')
 bal = pd.concat([iss, used], axis=1).fillna(0); bal = bal[bal.iss > 0]; bal['rest'] = (bal.iss - bal.used).clip(lower=0)
 don['vek'] = np.floor((don.datum - don.birthday).dt.days / 365.25)
-don['cast'] = np.where(don.nazev_obce == 'Brno', don.nazev_casti_obce, np.where(don.nazev_obce.isna(), '(neuvedeno)', '(mimo Brno)'))
+# katastrální území; názvy sjednocené s oficiálními názvy na mapě (data.brno.cz)
+KU_NAZVY = {'Brno-město': 'Město Brno', 'Útěchov': 'Útěchov u Brna'}
+don['cast'] = np.where(don.nazev_obce == 'Brno', don.nazev_casti_obce.replace(KU_NAZVY), np.where(don.nazev_obce.isna(), '(neuvedeno)', '(mimo Brno)'))
 don['mesic'] = np.where(don.datum.dt.year < don.season, 0, don.datum.dt.month)
 B = bal.reset_index().merge(don[['season', 'id_customer', 'vek', 'cast', 'mesic']].drop_duplicates(['season', 'id_customer']), on=['season', 'id_customer'], how='left')
 B['vyuzil'] = B.used > 0
@@ -34,21 +36,23 @@ D = {}
 # ===== 1. Kolik dětí podporu skutečně využilo
 D['t1_rocniky'] = [dict(rocnik=s, deti_s_voucherem=int((B.season == s).sum()), deti_vyuzily=int(B[(B.season == s)].vyuzil.sum()),
                         podil_vyuzilo=round(B[B.season == s].vyuzil.mean(), 4)) for s in S]
-c = B[B.season.isin([2025, 2026])].groupby(['cast', 'season']).agg(vouchery=('vyuzil', 'size'), vyuzily=('vyuzil', 'sum')).reset_index()
-w = c.pivot(index='cast', columns='season', values=['vouchery', 'vyuzily']).fillna(0).astype(int)
-w.columns = [f'{a}_{b}' for a, b in w.columns]; w = w.reset_index()
-w['podil_vyuzilo_2026'] = (w.vyuzily_2026 / w.vouchery_2026.replace(0, np.nan)).round(4)
-w['podil_vyuzilo_2025'] = (w.vyuzily_2025 / w.vouchery_2025.replace(0, np.nan)).round(4)
-D['t1_uzemi'] = w.sort_values('vyuzily_2026', ascending=False).replace({np.nan: None}).to_dict('records')
-a = B[(B.vek >= 0) & (B.vek < 18)].groupby(['season', 'vek']).agg(vouchery=('vyuzil', 'size'), vyuzily=('vyuzil', 'sum')).reset_index()
+# „celkem“ = součet za všechny ročníky (dítě, které mělo voucher ve více ročnících, se počítá v každém z nich)
+def s_celkem(frame, keys, agg):
+    x = frame.groupby(['season'] + keys).agg(**agg).reset_index(); x['rocnik'] = x.season.astype(str)
+    y = frame.groupby(keys).agg(**agg).reset_index(); y['rocnik'] = 'celkem'
+    return pd.concat([x.drop(columns='season'), y], ignore_index=True)
+c = s_celkem(B, ['cast'], dict(vouchery=('vyuzil', 'size'), vyuzily=('vyuzil', 'sum')))
+c['podil_vyuzilo'] = (c.vyuzily / c.vouchery).round(4)
+D['t1_uzemi'] = c.rename(columns={'cast': 'katastralni_uzemi'}).sort_values(['rocnik', 'vyuzily'], ascending=[True, False])[['rocnik', 'katastralni_uzemi', 'vouchery', 'vyuzily', 'podil_vyuzilo']].to_dict('records')
+a = s_celkem(B[(B.vek >= 0) & (B.vek < 18)], ['vek'], dict(vouchery=('vyuzil', 'size'), vyuzily=('vyuzil', 'sum')))
 a['podil_vyuzilo'] = (a.vyuzily / a.vouchery).round(4); a['vek'] = a.vek.astype(int)
-D['t1_vek'] = a.rename(columns={'season': 'rocnik'}).to_dict('records')
+D['t1_vek'] = a[['rocnik', 'vek', 'vouchery', 'vyuzily', 'podil_vyuzilo']].to_dict('records')
 AG = [(0, 2, '0–2'), (3, 5, '3–5'), (6, 10, '6–10'), (11, 14, '11–14'), (15, 17, '15–17')]
 D['t1_vek_skupiny'] = []
-for s in S:
+for s in S + ['celkem']:
     for lo, hi, lab in AG:
-        x = B[(B.season == s) & (B.vek >= lo) & (B.vek <= hi)]
-        D['t1_vek_skupiny'].append(dict(rocnik=s, skupina=lab, vouchery=len(x), vyuzily=int(x.vyuzil.sum()), podil_vyuzilo=round(x.vyuzil.mean(), 4)))
+        x = B[((B.season == s) if s != 'celkem' else True) & (B.vek >= lo) & (B.vek <= hi)]
+        D['t1_vek_skupiny'].append(dict(rocnik=str(s), skupina=lab, vouchery=len(x), vyuzily=int(x.vyuzil.sum()), podil_vyuzilo=round(x.vyuzil.mean(), 4)))
 
 # ===== 2. Nevyužité kredity
 r2 = []
@@ -80,7 +84,7 @@ for s in S:
                    z_toho_bez_jakekoli_nabidky=int((nz.fail == 0).sum())))
 D['t3_bez_cerpani'] = r3
 # nevyužití podle měsíce žádosti (uzavřený ročník 2025 + 2026)
-mm = B[B.season.isin([2025, 2026])].groupby(['season', 'mesic']).agg(deti=('vyuzil', 'size'), bez_cerpani=('vyuzil', lambda x: int((~x).sum())), iss=('iss', 'sum'), used=('used', 'sum')).reset_index()
+mm = B.groupby(['season', 'mesic']).agg(deti=('vyuzil', 'size'), bez_cerpani=('vyuzil', lambda x: int((~x).sum())), iss=('iss', 'sum'), used=('used', 'sum')).reset_index()
 mm['podil_bez_cerpani'] = (mm.bez_cerpani / mm.deti).round(4); mm['mira_cerpani'] = (mm.used / mm.iss).round(4)
 D['t3_mesic_zadosti'] = mm[mm.mesic > 0].drop(columns=['iss', 'used']).rename(columns={'season': 'rocnik'}).to_dict('records')
 
@@ -142,13 +146,14 @@ for t, lbl, col in [('REIMBURSED', 'Od zadání nabídky po proplacení organiza
                     ('REJECTED', 'Od zadání nabídky po odmítnutí organizací', 'datum'), ('ACCEPTED_RECEIVED', 'Od zadání nabídky po přijetí organizací (prosinec 2026)', 'datum')]:
     s_ = df[(df.type == t) & df.id_movement_cause.notna()]
     dd = ((s_[col] - idt(s_.id_movement_cause.values)).dt.total_seconds() / 86400).clip(lower=0)
-    r6t.append(dict(krok=lbl, pripadu=len(s_), median_dni=round(dd.median(), 1), ctvrtina_do=round(dd.quantile(.25), 1), tri_ctvrtiny_do=round(dd.quantile(.75), 1)))
+    r6t.append(dict(krok=lbl, pripadu=len(s_), median_dni=round(dd.median(), 1), ))
 D['t6_doby'] = r6t
 
 # ===== 7. Druhy aktivit, sporty a organizace
-k = u.groupby(['season', 'cat']).agg(aktivit=('id', 'size'), deti=('id_customer', 'nunique'), kredity=('kr', 'sum')).reset_index()
-k['podil_kreditu'] = (k.kredity / k.groupby('season').kredity.transform('sum')).round(4)
-D['t7_kategorie'] = k.rename(columns={'season': 'rocnik', 'cat': 'kategorie'}).to_dict('records')
+AGG7 = dict(aktivit=('id', 'size'), deti=('id_customer', 'nunique'), kredity=('kr', 'sum'))  # u „celkem“ jsou děti počítané jednou za všechny ročníky
+k = s_celkem(u, ['cat'], AGG7)
+k['podil_kreditu'] = (k.kredity / k.groupby('rocnik').kredity.transform('sum')).round(4)
+D['t7_kategorie'] = k.rename(columns={'cat': 'kategorie'}).to_dict('records')
 SP = [('Fotbal a futsal', ['fotbal', 'futsal', 'kopan']), ('Florbal', ['florbal', 'floorbal']), ('Gymnastika', ['gymnast', 'gym ', 'gymnathlon', 'sportovni gym']),
       ('Bojová umění a sebeobrana', ['judo', 'karate', 'aikido', 'taekwon', 'box', 'kickbox', 'krav maga', 'sebeobran', 'bojov', 'jiu', 'kung', 'sambo', 'zapas', 'capoeira', 'serm']),
       ('Atletika', ['atlet']), ('Bruslení a hokej', ['brusl', 'hokej']), ('Parkour', ['parkour', 'parkur', 'freerun']), ('Tenis', ['tenis']),
@@ -161,16 +166,20 @@ def sport(k_, o_):
         if any(w in s_ for w in kw): return n_
     return 'Ostatní sporty'
 sp = u[u.cat == 'Sport'].copy(); sp['sport'] = [sport(a_, b_) for a_, b_ in zip(sp.kurz, sp.name)]
-z = sp.groupby(['season', 'sport']).agg(aktivit=('id', 'size'), deti=('id_customer', 'nunique'), kredity=('kr', 'sum')).reset_index()
-D['t7_sporty'] = z.rename(columns={'season': 'rocnik'}).to_dict('records')
-g = u[u.season == 2026].groupby('ico').agg(organizace=('name', 'first'), typ=('ot', 'first'), deti=('id_customer', 'nunique'), aktivit=('id', 'size'), kredity=('kr', 'sum')).sort_values('kredity', ascending=False)
-g['podil'] = (g.kredity / g.kredity.sum()).round(4)
-g['organizace'] = g.organizace.str.replace(r',\s*[^,]*\d{3}\s?\d{2}.*$', '', regex=True).str.replace(r'\s+,', ',', regex=True).str.strip()
-g = g.head(20).reset_index(drop=True); g.insert(0, 'poradi', range(1, 21))
-D['t7_top_org'] = g.to_dict('records')
-ty = u.groupby(['season', 'ot']).agg(organizaci=('ico', 'nunique'), kredity=('kr', 'sum')).reset_index()
-ty['podil_kreditu'] = (ty.kredity / ty.groupby('season').kredity.transform('sum')).round(4)
-D['t7_typy'] = ty.rename(columns={'season': 'rocnik', 'ot': 'typ'}).to_dict('records')
+z = s_celkem(sp, ['sport'], AGG7)
+D['t7_sporty'] = z.to_dict('records')
+tops = []
+for s in S + ['celkem']:
+    x = u if s == 'celkem' else u[u.season == s]
+    g = x.groupby('ico').agg(organizace=('name', 'last'), typ=('ot', 'last'), deti=('id_customer', 'nunique'), aktivit=('id', 'size'), kredity=('kr', 'sum')).sort_values('kredity', ascending=False)
+    g['podil'] = (g.kredity / g.kredity.sum()).round(4)
+    g['organizace'] = g.organizace.str.replace(r',\s*[^,]*\d{3}\s?\d{2}.*$', '', regex=True).str.replace(r'\s+,', ',', regex=True).str.strip()
+    g = g.head(20).reset_index(drop=True); g.insert(0, 'poradi', range(1, 21)); g.insert(0, 'rocnik', str(s))
+    tops.append(g)
+D['t7_top_org'] = pd.concat(tops).to_dict('records')
+ty = s_celkem(u, ['ot'], dict(organizaci=('ico', 'nunique'), kredity=('kr', 'sum')))
+ty['podil_kreditu'] = (ty.kredity / ty.groupby('rocnik').kredity.transform('sum')).round(4)
+D['t7_typy'] = ty.rename(columns={'ot': 'typ'}).to_dict('records')
 act = set(u[u.season == 2026].ico)
 D['t7_organizace'] = dict(registrovano=len(org), aktivnich_2026=int(org.ico.isin(act).sum()), aktivnich_2025=int(u[u.season == 2025].ico.nunique()),
                           aktivnich_2024=int(u[u.season == 2024].ico.nunique()),
@@ -191,5 +200,5 @@ for k_, v in D.items():
     else: pd.DataFrame([v]).to_csv(f'{OUT}/data/{k_}.csv', index=False, encoding='utf-8-sig')
 for k_ in ['t1_rocniky', 't2_rocniky', 't3_bez_cerpani', 't4', 't5_celkem', 't5_obdobi', 't5_kategorie', 't6_doplatky', 't6_doby', 't6_kategorie', 't7_organizace', 't1_vek_skupiny']:
     print('##', k_); print(pd.DataFrame(D[k_] if isinstance(D[k_], list) else [D[k_]]).to_string())
-print(pd.DataFrame(D['t7_sporty']).query('rocnik==2026').sort_values('kredity', ascending=False).to_string())
+print(pd.DataFrame(D['t7_sporty']).query('rocnik=="2026"').sort_values('kredity', ascending=False).to_string())
 print(pd.DataFrame(D['t3_mesic_zadosti']).to_string())

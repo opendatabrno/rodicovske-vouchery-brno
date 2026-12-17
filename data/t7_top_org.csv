@@ -1,21 +1,81 @@
-﻿poradi,organizace,typ,deti,aktivit,kredity,podil
-1,"Lužánky-středisko volného času Brno, příspěvková organizace",SVČ / DDM,1325,2085,2858426,0.1169
-2,"Tělocvičná jednota Sokol Brno I, Kounicova 686/22",Spolky a kluby,358,440,1046800,0.0428
-3,"Helceletka – středisko volného času Brno, příspěvková organizace",SVČ / DDM,455,675,957240,0.0392
-4,"Plavecká škola Brno s.r.o., Zborovská 2049/27","Firmy (s.r.o., a.s.)",209,212,703284,0.0288
-5,"Salesiánské středisko mládeže-dům dětí a mládeže Brno-Žabovřesky, Foerstrova 3088/2",SVČ / DDM,236,335,611551,0.025
-6,"inBalance, z.s., Labská 255/25",Spolky a kluby,183,221,499192,0.0204
-7,"Sportovní Klub policie KOMETA BRNO z.s., Bauerova 321/5",Spolky a kluby,147,154,451445,0.0185
-8,FILIA KLUB s.r.o.,"Firmy (s.r.o., a.s.)",147,215,418942,0.0171
-9,"Lipka-školské zařízení pro enviromentální vzdělávání Brno, příspěvková org., Lipová 233/20",SVČ / DDM,161,206,389842,0.0159
-10,Dětský klub Fontána s.r.o.,"Firmy (s.r.o., a.s.)",121,154,377936,0.0155
-11,"Asociace Český Gymnathlon, z.s.",Spolky a kluby,144,144,369394,0.0151
-12,"Základní škola, Brno, Masarova 11, příspěvková organizace",Školy (MŠ/ZŠ/SŠ),114,184,337728,0.0138
-13,Plavecká škola Praha a Brno s.r.o.,"Firmy (s.r.o., a.s.)",113,151,307606,0.0126
-14,Lemur VSA s.r.o.,"Firmy (s.r.o., a.s.)",130,148,305779,0.0125
-15,"Hudební nadšenci, z.s., Mutěnická 4130/6",Spolky a kluby,129,163,299734,0.0123
-16,"Klub plaveckých sportů policie Kometa Brno z.s., Sportovní 486/4",Spolky a kluby,77,79,244816,0.01
-17,IN MOTION Academy s.r.o.,"Firmy (s.r.o., a.s.)",78,91,241229,0.0099
-18,"Salesiánské středisko mládeže – dům dětí a mládeže Brno-Líšeň, Kotlanova 2660/13",SVČ / DDM,139,187,225062,0.0092
-19,TJ TESLA BRNO z.s.,Spolky a kluby,60,66,202433,0.0083
-20,OneClub Brno z.s.,Spolky a kluby,74,88,188313,0.0077
+﻿rocnik,poradi,organizace,typ,deti,aktivit,kredity,podil
+2024,1,"Lužánky-středisko volného času Brno, příspěvková organizace",SVČ / DDM,836,1253,1762281,0.1407
+2024,2,"Tělocvičná jednota Sokol Brno I, Kounicova 686/22",Spolky a kluby,199,223,572568,0.0457
+2024,3,"Helceletka – středisko volného času Brno, příspěvková organizace",SVČ / DDM,254,354,457506,0.0365
+2024,4,"Sportovní Klub policie KOMETA BRNO z.s., Bauerova 321/5",Spolky a kluby,106,108,346447,0.0277
+2024,5,"Plavecká škola Brno s.r.o., Zborovská 2049/27","Firmy (s.r.o., a.s.)",102,106,319503,0.0255
+2024,6,"inBalance, z.s., Labská 255/25",Spolky a kluby,119,138,282325,0.0225
+2024,7,"Lipka-školské zařízení pro enviromentální vzdělávání Brno, příspěvková org., Lipová 233/20",SVČ / DDM,119,132,267079,0.0213
+2024,8,"Základní škola, Brno, Masarova 11, příspěvková organizace",Školy (MŠ/ZŠ/SŠ),82,121,236437,0.0189
+2024,9,"Salesiánské středisko mládeže-dům dětí a mládeže Brno-Žabovřesky, Foerstrova 3088/2",SVČ / DDM,85,110,216567,0.0173
+2024,10,SEEKERS PROJECTS s.r.o. ( Taneční škola Dynamic ),"Firmy (s.r.o., a.s.)",41,42,130474,0.0104
+2024,11,"Salesiánské středisko mládeže – dům dětí a mládeže Brno-Líšeň, Kotlanova 2660/13",SVČ / DDM,80,111,129917,0.0104
+2024,12,TJ TESLA BRNO z.s.,Spolky a kluby,41,47,129130,0.0103
+2024,13,"Základní škola, Brno, Sirotkova 36, příspěvková organizace",Školy (MŠ/ZŠ/SŠ),51,74,125983,0.0101
+2024,14,"Rugby Club Dragon Brno, z.s., Cacovice 973/9",Spolky a kluby,34,43,124536,0.0099
+2024,15,"PS OZVĚNA, spolek, Chopinova 304/3",Spolky a kluby,33,33,117800,0.0094
+2024,16,"TATRAN Kohoutovice, z.s. Voříškova 864/59",Spolky a kluby,36,39,116875,0.0093
+2024,17,"Hornets Brno ZŠ Horní z.s., Horní 742/16",Školy (MŠ/ZŠ/SŠ),36,40,115569,0.0092
+2024,18,"Zoo Brno a stanice zájmových činností, příspěvková organizace",Kulturní a veřejné instituce,62,69,113755,0.0091
+2024,19,"Obchodní akademie a vyšší odborná škola Brno, Kotlářská, příspěvková organizace",Školy (MŠ/ZŠ/SŠ),35,38,111418,0.0089
+2024,20,"FC Svratka Brno, z. s., Svratecká  198/11",Spolky a kluby,32,42,107000,0.0085
+2025,1,"Lužánky-středisko volného času Brno, příspěvková organizace",SVČ / DDM,1259,2032,2757694,0.1276
+2025,2,"Tělocvičná jednota Sokol Brno I, Kounicova 686/22",Spolky a kluby,336,384,957613,0.0443
+2025,3,"Helceletka – středisko volného času Brno, příspěvková organizace",SVČ / DDM,415,617,839094,0.0388
+2025,4,"Plavecká škola Brno s.r.o., Zborovská 2049/27","Firmy (s.r.o., a.s.)",207,215,636167,0.0294
+2025,5,"Salesiánské středisko mládeže-dům dětí a mládeže Brno-Žabovřesky, Foerstrova 3088/2",SVČ / DDM,199,258,479082,0.0222
+2025,6,"inBalance, z.s., Labská 255/25",Spolky a kluby,177,208,457910,0.0212
+2025,7,"Sportovní Klub policie KOMETA BRNO z.s., Bauerova 321/5",Spolky a kluby,146,152,421892,0.0195
+2025,8,"Lipka-školské zařízení pro enviromentální vzdělávání Brno, příspěvková org., Lipová 233/20",SVČ / DDM,139,172,335683,0.0155
+2025,9,"Základní škola, Brno, Masarova 11, příspěvková organizace",Školy (MŠ/ZŠ/SŠ),113,169,329040,0.0152
+2025,10,FILIA KLUB s.r.o.,"Firmy (s.r.o., a.s.)",100,149,291969,0.0135
+2025,11,Lemur VSA s.r.o.,"Firmy (s.r.o., a.s.)",109,125,232898,0.0108
+2025,12,"Hudební nadšenci, z.s., Mutěnická 4130/6",Spolky a kluby,109,133,231828,0.0107
+2025,13,Dětský klub Fontána s.r.o.,"Firmy (s.r.o., a.s.)",76,86,226387,0.0105
+2025,14,"Salesiánské středisko mládeže – dům dětí a mládeže Brno-Líšeň, Kotlanova 2660/13",SVČ / DDM,135,191,220165,0.0102
+2025,15,"Klub plaveckých sportů policie Kometa Brno z.s., Sportovní 486/4",Spolky a kluby,71,79,217698,0.0101
+2025,16,Fantasy World-sport s.r.o.,"Firmy (s.r.o., a.s.)",63,66,215760,0.01
+2025,17,IN MOTION Academy s.r.o.,"Firmy (s.r.o., a.s.)",71,86,212509,0.0098
+2025,18,Plavecká škola Praha a Brno s.r.o.,"Firmy (s.r.o., a.s.)",73,103,208775,0.0097
+2025,19,"Zoo Brno a stanice zájmových činností, příspěvková organizace",Kulturní a veřejné instituce,106,124,193353,0.0089
+2025,20,TJ TESLA BRNO z.s.,Spolky a kluby,55,61,170266,0.0079
+2026,1,"Lužánky-středisko volného času Brno, příspěvková organizace",SVČ / DDM,1325,2085,2858426,0.1169
+2026,2,"Tělocvičná jednota Sokol Brno I, Kounicova 686/22",Spolky a kluby,358,440,1046800,0.0428
+2026,3,"Helceletka – středisko volného času Brno, příspěvková organizace",SVČ / DDM,455,675,957240,0.0392
+2026,4,"Plavecká škola Brno s.r.o., Zborovská 2049/27","Firmy (s.r.o., a.s.)",209,212,703284,0.0288
+2026,5,"Salesiánské středisko mládeže-dům dětí a mládeže Brno-Žabovřesky, Foerstrova 3088/2",SVČ / DDM,236,335,611551,0.025
+2026,6,"inBalance, z.s., Labská 255/25",Spolky a kluby,183,221,499192,0.0204
+2026,7,"Sportovní Klub policie KOMETA BRNO z.s., Bauerova 321/5",Spolky a kluby,147,154,451445,0.0185
+2026,8,FILIA KLUB s.r.o.,"Firmy (s.r.o., a.s.)",147,215,418942,0.0171
+2026,9,"Lipka-školské zařízení pro enviromentální vzdělávání Brno, příspěvková org., Lipová 233/20",SVČ / DDM,161,206,389842,0.0159
+2026,10,Dětský klub Fontána s.r.o.,"Firmy (s.r.o., a.s.)",121,154,377936,0.0155
+2026,11,"Asociace Český Gymnathlon, z.s.",Spolky a kluby,144,144,369394,0.0151
+2026,12,"Základní škola, Brno, Masarova 11, příspěvková organizace",Školy (MŠ/ZŠ/SŠ),114,184,337728,0.0138
+2026,13,Plavecká škola Praha a Brno s.r.o.,"Firmy (s.r.o., a.s.)",113,151,307606,0.0126
+2026,14,Lemur VSA s.r.o.,"Firmy (s.r.o., a.s.)",130,148,305779,0.0125
+2026,15,"Hudební nadšenci, z.s., Mutěnická 4130/6",Spolky a kluby,129,163,299734,0.0123
+2026,16,"Klub plaveckých sportů policie Kometa Brno z.s., Sportovní 486/4",Spolky a kluby,77,79,244816,0.01
+2026,17,IN MOTION Academy s.r.o.,"Firmy (s.r.o., a.s.)",78,91,241229,0.0099
+2026,18,"Salesiánské středisko mládeže – dům dětí a mládeže Brno-Líšeň, Kotlanova 2660/13",SVČ / DDM,139,187,225062,0.0092
+2026,19,TJ TESLA BRNO z.s.,Spolky a kluby,60,66,202433,0.0083
+2026,20,OneClub Brno z.s.,Spolky a kluby,74,88,188313,0.0077
+celkem,1,"Lužánky-středisko volného času Brno, příspěvková organizace",SVČ / DDM,2202,5370,7378401,0.1259
+celkem,2,"Tělocvičná jednota Sokol Brno I, Kounicova 686/22",Spolky a kluby,559,1047,2576981,0.044
+celkem,3,"Helceletka – středisko volného času Brno, příspěvková organizace",SVČ / DDM,721,1646,2253840,0.0385
+celkem,4,"Plavecká škola Brno s.r.o., Zborovská 2049/27","Firmy (s.r.o., a.s.)",402,533,1658954,0.0283
+celkem,5,"Salesiánské středisko mládeže-dům dětí a mládeže Brno-Žabovřesky, Foerstrova 3088/2",SVČ / DDM,353,703,1307200,0.0223
+celkem,6,"inBalance, z.s., Labská 255/25",Spolky a kluby,319,567,1239427,0.0212
+celkem,7,"Sportovní Klub policie KOMETA BRNO z.s., Bauerova 321/5",Spolky a kluby,302,414,1219784,0.0208
+celkem,8,"Lipka-školské zařízení pro enviromentální vzdělávání Brno, příspěvková org., Lipová 233/20",SVČ / DDM,296,510,992604,0.0169
+celkem,9,"Základní škola, Brno, Masarova 11, příspěvková organizace",Školy (MŠ/ZŠ/SŠ),165,474,903205,0.0154
+celkem,10,FILIA KLUB s.r.o.,"Firmy (s.r.o., a.s.)",196,364,710911,0.0121
+celkem,11,Lemur VSA s.r.o.,"Firmy (s.r.o., a.s.)",227,313,620366,0.0106
+celkem,12,"Hudební nadšenci, z.s., Mutěnická 4130/6",Spolky a kluby,178,342,616547,0.0105
+celkem,13,Dětský klub Fontána s.r.o.,"Firmy (s.r.o., a.s.)",150,240,604323,0.0103
+celkem,14,"Salesiánské středisko mládeže – dům dětí a mládeže Brno-Líšeň, Kotlanova 2660/13",SVČ / DDM,236,489,575144,0.0098
+celkem,15,"Klub plaveckých sportů policie Kometa Brno z.s., Sportovní 486/4",Spolky a kluby,134,196,558743,0.0095
+celkem,16,IN MOTION Academy s.r.o.,"Firmy (s.r.o., a.s.)",132,219,550734,0.0094
+celkem,17,Plavecká škola Praha a Brno s.r.o.,"Firmy (s.r.o., a.s.)",142,254,516381,0.0088
+celkem,18,TJ TESLA BRNO z.s.,Spolky a kluby,100,174,501829,0.0086
+celkem,19,"Zoo Brno a stanice zájmových činností, příspěvková organizace",Kulturní a veřejné instituce,187,300,471793,0.0081
+celkem,20,"SK Artis Brno Líšeň-Žabovřesky - fotbal, z.s.",Spolky a kluby,72,125,380036,0.0065

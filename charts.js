@@ -97,46 +97,131 @@
     });
   }
   function by(key, f) { return D[key].filter(f); }
+  function yr(r, y) { return String(r.rocnik) === String(y); }
+  var Y = [2024, 2025, 2026];
+
+  /* Přepínače (tlačítka .seg): stav podle cíle a klíče, výchozí hodnota z data-default */
+  var state = {}, render = {};
+  Array.prototype.forEach.call(document.querySelectorAll('.seg'), function (g) {
+    var t = g.getAttribute('data-for'), k = g.getAttribute('data-key') || 'rok';
+    state[t] = state[t] || {}; state[t][k] = g.getAttribute('data-default');
+    function mark() { Array.prototype.forEach.call(g.querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-v') === state[t][k])); }); }
+    mark();
+    g.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      state[t][k] = b.getAttribute('data-v'); mark(); if (render[t]) render[t]();
+    });
+  });
+  function rok(t) { return state[t] && state[t].rok; }
+  function rokText(y) { return y === 'celkem' ? '2024–2026 celkem' : 'ročník ' + y; }
+
+  /* 1 */
+  render.c1b = function () {
+    var y = rok('c1b');
+    hbars('c1b', by('t1_vek_skupiny', function (r) { return yr(r, y); }).map(function (r) { return {label: r.skupina + ' let', value: r.podil_vyuzilo, text: F.pct(r.podil_vyuzilo), tip: [r.skupina + ' let · ' + rokText(y), F.int(r.vyuzily) + ' z ' + F.int(r.vouchery) + ' dětí']}; }), 'Podíl využití podle věku, ' + rokText(y));
+  };
+  render.c1c = function () {
+    var y = rok('c1c'), v = by('t1_vek', function (r) { return yr(r, y); });
+    cols('c1c', v.map(function (r) { return r.vek; }), [{name: rokText(y), color: RED, values: v.map(function (r) { return r.vyuzily; })}], F.int, 'Počet dětí podle věku, ' + rokText(y), function (a) { return String(a); });
+  };
+  function table(id, cols_, rows) {
+    var box = document.getElementById(id); if (!box) return;
+    var w = document.createElement('div'); w.className = 'tw tall';
+    var t = document.createElement('table'), th = t.createTHead().insertRow(), tb = t.createTBody();
+    cols_.forEach(function (c) { var h = document.createElement('th'); h.textContent = c[0]; if (c[2]) h.className = 'l'; th.appendChild(h); });
+    rows.forEach(function (r) { var tr = tb.insertRow(); cols_.forEach(function (c) { var td = tr.insertCell(); td.textContent = c[1](r); if (c[2]) td.className = 'l'; }); });
+    w.appendChild(t); box.innerHTML = ''; box.appendChild(w);
+  }
+  function pctOrDash(v) { return v == null ? '—' : F.pct(v); }
+  var RAMP = ['#f9d3d4', '#f0a3a6', '#e87177', '#e04249', '#da2128'];
+  function project(geo, w) {
+    var lon = [], lat = [];
+    geo.features.forEach(function (f) { f.geometry.coordinates.forEach(function (ring) { ring.forEach(function (c) { lon.push(c[0]); lat.push(c[1]); }); }); });
+    var x0 = Math.min.apply(null, lon), x1 = Math.max.apply(null, lon), y0 = Math.min.apply(null, lat), y1 = Math.max.apply(null, lat);
+    var k = Math.cos((y0 + y1) / 2 * Math.PI / 180), sx = (w - 8) / ((x1 - x0) * k), h = (y1 - y0) * sx + 8;
+    return {h: h, p: function (c) { return [4 + (c[0] - x0) * k * sx, 4 + (y1 - c[1]) * sx]; }};
+  }
+  render.uzemi = function () {
+    var st = state.uzemi, y = st.rok, rows = by('t1_uzemi', function (r) { return yr(r, y); });
+    var map = st.view === 'kartogram';
+    document.getElementById('uz-table').hidden = map; document.getElementById('uz-map').hidden = !map;
+    document.getElementById('uz-metric').hidden = !map;
+    if (!map) {
+      var inner = rows.filter(function (r) { return r.katastralni_uzemi.charAt(0) !== '('; }).sort(function (a, b) { return b.vyuzily - a.vyuzily; });
+      var outer = rows.filter(function (r) { return r.katastralni_uzemi.charAt(0) === '('; });
+      table('uz-table', [['Katastrální území', function (r) { return r.katastralni_uzemi; }, 1], ['Děti s voucherem', function (r) { return F.int(r.vouchery); }],
+        ['Využily', function (r) { return F.int(r.vyuzily); }], ['Podíl využití', function (r) { return pctOrDash(r.podil_vyuzilo); }]], inner.concat(outer));
+      return;
+    }
+    var box = document.getElementById('uz-svg'), G = window.GEO, m = st.metric, byName = {};
+    rows.forEach(function (r) { byName[r.katastralni_uzemi] = r; });
+    var vals = G.features.map(function (f) { var r = byName[f.properties.nazev]; return r ? r[m] : null; }).filter(function (v) { return v != null; }).sort(function (a, b) { return a - b; });
+    var br = [1, 2, 3, 4].map(function (i) { return vals[Math.floor(vals.length * i / 5)]; });
+    function cls(v) { var i = 0; while (i < 4 && v >= br[i]) i++; return i; }
+    var w = Math.max(280, box.clientWidth), pr = project(G, w), c = svg(box, pr.h, 'Kartogram katastrálních území, ' + rokText(y));
+    c.s.setAttribute('height', pr.h);
+    G.features.forEach(function (f) {
+      var r = byName[f.properties.nazev], v = r ? r[m] : null;
+      var d = f.geometry.coordinates.map(function (ring) { return 'M' + ring.map(function (q) { var a = pr.p(q); return a[0].toFixed(1) + ',' + a[1].toFixed(1); }).join('L') + 'Z'; }).join('');
+      var path = el('path', {d: d, fill: v == null ? '#eeeeee' : RAMP[cls(v)]}, c.s);
+      hover(path, c, box, r ? [f.properties.nazev + ' · ' + rokText(y), 'Děti s voucherem: ' + F.int(r.vouchery), 'Využily: ' + F.int(r.vyuzily), 'Podíl využití: ' + pctOrDash(r.podil_vyuzilo)] : [f.properties.nazev, 'Bez dětí s voucherem']);
+    });
+    var fmt = m === 'vyuzily' ? F.int : F.pct, sc = document.getElementById('uz-scale'); sc.innerHTML = '';
+    var lims = [vals[0]].concat(br, [vals[vals.length - 1]]);
+    RAMP.forEach(function (col, i) {
+      var s = document.createElement('span'), sw = document.createElement('i'); sw.style.background = col; s.appendChild(sw);
+      s.appendChild(document.createTextNode(i === 4 ? fmt(lims[i]) + ' a více' : fmt(lims[i]) + ' – ' + fmt(lims[i + 1]))); sc.appendChild(s);
+    });
+    var mimo = rows.filter(function (r) { return r.katastralni_uzemi.charAt(0) === '('; }).reduce(function (a, r) { return a + r.vouchery; }, 0);
+    document.getElementById('uz-mimo').textContent = (m === 'vyuzily' ? 'Barva podle počtu dětí, které voucher využily' : 'Barva podle podílu dětí, které voucher využily') + ' (' + rokText(y) + '); pět skupin s přibližně stejným počtem území. Mimo mapu: ' + F.int(mimo) + ' dětí s adresou mimo Brno nebo bez adresy.';
+  };
+  /* 3 */
+  render.c3b = function () {
+    var y = rok('c3b'), mz = by('t3_mesic_zadosti', function (r) { return yr(r, y) && r.deti >= 20; });
+    cols('c3b', mz.map(function (r) { return r.mesic; }), [{name: 'Bez čerpání', color: RED, values: mz.map(function (r) { return r.podil_bez_cerpani; })}], F.pct0, 'Podíl dětí bez čerpání podle měsíce žádosti, ' + rokText(y), function (a) { return MES[a - 1]; });
+    var first = mz[0], last = mz[mz.length - 1], note = document.getElementById('c3b-note');
+    if (note && first && last) note.textContent = 'Ročník ' + y + ': z žádostí podaných v měsíci ' + MES[first.mesic - 1] + ' nevyužilo voucher ' + F.pct(first.podil_bez_cerpani) + ' dětí, z žádostí v měsíci ' + MES[last.mesic - 1] + ' ' + F.pct(last.podil_bez_cerpani) + '.' + (y === '2026' ? ' Ročník 2026 ještě není uzavřený.' : '') + ' Měsíce s méně než 20 žádostmi nejsou zobrazené.';
+  };
+  /* 7 */
+  render.c7a = function () {
+    var y = rok('c7a'), k = by('t7_kategorie', function (r) { return yr(r, y); }).sort(function (a, b) { return b.kredity - a.kredity; });
+    hbars('c7a', k.map(function (r) { return {label: r.kategorie, value: r.podil_kreditu, text: F.pct(r.podil_kreditu), color: r.kategorie.indexOf('Ostatní') === 0 ? GREY : RED, tip: [r.kategorie + ' · ' + rokText(y), F.milkc(r.kredity), F.int(r.aktivit) + ' aktivit · ' + F.int(r.deti) + ' dětí']}; }), 'Podíl kreditů podle druhu aktivity, ' + rokText(y));
+  };
+  render.c7b = function () {
+    var y = rok('c7b'), sp = by('t7_sporty', function (r) { return yr(r, y); }).sort(function (a, b) { return b.kredity - a.kredity; });
+    hbars('c7b', sp.map(function (r) { return {label: r.sport, value: r.kredity, text: F.tis(r.kredity), color: r.sport === 'Ostatní sporty' ? GREY : RED, tip: [r.sport + ' · ' + rokText(y), F.kc(r.kredity), F.int(r.aktivit) + ' aktivit · ' + F.int(r.deti) + ' dětí']}; }), 'Sporty podle kreditů, ' + rokText(y));
+  };
+  render.c7c = function () {
+    var y = rok('c7c'), ty = by('t7_typy', function (r) { return yr(r, y); }).sort(function (a, b) { return b.kredity - a.kredity; });
+    hbars('c7c', ty.map(function (r) { return {label: r.typ, value: r.podil_kreditu, text: F.pct(r.podil_kreditu), tip: [r.typ + ' · ' + rokText(y), F.int(r.organizaci) + ' organizací', F.milkc(r.kredity)]}; }), 'Typy organizací, ' + rokText(y));
+  };
+  render.top = function () {
+    var y = rok('top'), rows = by('t7_top_org', function (r) { return yr(r, y); }).sort(function (a, b) { return a.poradi - b.poradi; });
+    table('top', [['#', function (r) { return String(r.poradi); }], ['Organizace', function (r) { return r.organizace; }, 1], ['Typ', function (r) { return r.typ; }, 1],
+      ['Děti', function (r) { return F.int(r.deti); }], ['Aktivit', function (r) { return F.int(r.aktivit); }], ['Kredity', function (r) { return F.kc(r.kredity); }], ['Podíl', function (r) { return F.pct(r.podil); }]], rows);
+  };
+
   function draw() {
-    var Y = [2024, 2025, 2026];
-    // 1
     cols('c1a', Y.map(String), [
-      {name: 'Děti s voucherem', color: GREY, values: Y.map(function (y) { return by('t1_rocniky', function (r) { return r.rocnik === y; })[0].deti_s_voucherem; })},
-      {name: 'Využily', color: RED, values: Y.map(function (y) { return by('t1_rocniky', function (r) { return r.rocnik === y; })[0].deti_vyuzily; })}
+      {name: 'Děti s voucherem', color: GREY, values: Y.map(function (y) { return by('t1_rocniky', function (r) { return yr(r, y); })[0].deti_s_voucherem; })},
+      {name: 'Využily', color: RED, values: Y.map(function (y) { return by('t1_rocniky', function (r) { return yr(r, y); })[0].deti_vyuzily; })}
     ], F.int, 'Děti s voucherem a děti, které ho využily');
-    var vs = by('t1_vek_skupiny', function (r) { return r.rocnik === 2026; });
-    hbars('c1b', vs.map(function (r) { return {label: r.skupina + ' let', value: r.podil_vyuzilo, text: F.pct(r.podil_vyuzilo), tip: [r.skupina + ' let', F.int(r.vyuzily) + ' z ' + F.int(r.vouchery) + ' dětí']}; }), 'Podíl využití podle věku');
-    var v26 = by('t1_vek', function (r) { return r.rocnik === 2026; });
-    cols('c1c', v26.map(function (r) { return r.vek; }), [{name: 'Využily', color: RED, values: v26.map(function (r) { return r.vyuzily; })}], F.int, 'Počet dětí podle věku', function (v) { return String(v); });
-    // 2
-    stack('c2a', Y.map(function (y) { var r = by('t2_rocniky', function (x) { return x.rocnik === y; })[0];
+    stack('c2a', Y.map(function (y) { var r = by('t2_rocniky', function (x) { return yr(x, y); })[0];
       return {label: String(y), parts: [{name: 'Využito', value: r.vyuzito, color: RED}, {name: 'Nevyužito', value: r.nevyuzito, color: GREY}]}; }), F.milkc, 'Využité a nevyužité kredity');
-    stack('c2b', Y.map(function (y) { var r = by('t2_rocniky', function (x) { return x.rocnik === y; })[0];
+    stack('c2b', Y.map(function (y) { var r = by('t2_rocniky', function (x) { return yr(x, y); })[0];
       return {label: String(y), parts: [{name: 'Děti bez čerpání', value: r.nevyuzito_deti_bez_cerpani, color: RED}, {name: 'Zbytky po částečném čerpání', value: r.nevyuzito_zbytky, color: RED_SOFT}]}; }), F.milkc, 'Složení nevyužitých kreditů', true);
-    // 3
-    stack('c3a', Y.map(function (y) { var b = by('t3_bez_cerpani', function (r) { return r.rocnik === y; })[0];
+    stack('c3a', Y.map(function (y) { var b = by('t3_bez_cerpani', function (r) { return yr(r, y); })[0];
       return {label: String(y), parts: [{name: 'Bez jakékoli nabídky', value: b.z_toho_bez_jakekoli_nabidky, color: RED}, {name: 'Jen neúspěšné nabídky', value: b.z_toho_s_neuspesnou_nabidkou, color: GREY}]}; }), function (v) { return F.int(v) + ' dětí'; }, 'Děti bez čerpání', true);
-    var mz = by('t3_mesic_zadosti', function (r) { return r.rocnik === 2025 && r.mesic <= 11; });
-    cols('c3b', mz.map(function (r) { return r.mesic; }), [{name: 'Bez čerpání', color: RED, values: mz.map(function (r) { return r.podil_bez_cerpani; })}], F.pct0, 'Podíl dětí bez čerpání podle měsíce žádosti', function (m) { return MES[m - 1]; });
-    // 4
-    stack('c4', [2025, 2026].map(function (y) { var r = by('t4', function (x) { return x.rocnik === y; })[0];
+    stack('c4', [2025, 2026].map(function (y) { var r = by('t4', function (x) { return yr(x, y); })[0];
       return {label: String(y), parts: [{name: 'Čerpaly poprvé', value: r.poprve_cerpali, color: RED}, {name: 'Už dříve, nová organizace', value: r.z_nich_nova_organizace, color: RED_SOFT}, {name: 'Už dříve, jen stejné organizace', value: r.z_nich_jen_stejne_organizace, color: GREY}]}; }),
       function (v) { return F.int(v) + ' dětí'; }, 'Děti podle předchozího čerpání', true);
-    // 5
     var o5 = D.t5_obdobi;
     cols('c5a', o5.map(function (r) { return r.obdobi.split(' (')[0].replace(' pololetí', ' pol.'); }), [
       {name: 'U stejné organizace', color: RED, values: o5.map(function (r) { return r.podil_stejna_org; })},
       {name: 'V jakékoli aktivitě', color: GREY, values: o5.map(function (r) { return r.podil_jakakoli; })}], F.pct0, 'Pokračování podle období');
     hbars('c5b', D.t5_kategorie.filter(function (r) { return r.kategorie !== 'Ostatní / nezařazeno'; }).map(function (r) { return {label: r.kategorie, value: r.podil, text: F.pct(r.podil), tip: [r.kategorie, F.int(r.pokracuje) + ' z ' + F.int(r.aktivit) + ' aktivit']}; }), 'Pokračování podle druhu');
-    // 6
     hbars('c6', D.t6_kategorie.filter(function (r) { return r.kategorie !== 'Ostatní / nezařazeno'; }).map(function (r) { return {label: r.kategorie, value: r.prum_doplatek, text: F.kc(r.prum_doplatek), tip: [r.kategorie, 'Průměrná cena ' + F.kc(r.prum_cena), 'Průměrně kredity ' + F.kc(r.prum_kredity), 'Průměrný doplatek ' + F.kc(r.prum_doplatek)]}; }), 'Průměrný doplatek podle druhu');
-    // 7
-    var k = by('t7_kategorie', function (r) { return r.rocnik === 2026; }).sort(function (a, b) { return b.kredity - a.kredity; });
-    hbars('c7a', k.map(function (r) { return {label: r.kategorie, value: r.podil_kreditu, text: F.pct(r.podil_kreditu), color: r.kategorie.indexOf('Ostatní') === 0 ? GREY : RED, tip: [r.kategorie, F.milkc(r.kredity), F.int(r.aktivit) + ' aktivit · ' + F.int(r.deti) + ' dětí']}; }), 'Podíl kreditů podle druhu aktivity');
-    var sp = by('t7_sporty', function (r) { return r.rocnik === 2026; }).sort(function (a, b) { return b.kredity - a.kredity; });
-    hbars('c7b', sp.map(function (r) { return {label: r.sport, value: r.kredity, text: F.tis(r.kredity), color: r.sport === 'Ostatní sporty' ? GREY : RED, tip: [r.sport, F.kc(r.kredity), F.int(r.aktivit) + ' aktivit · ' + F.int(r.deti) + ' dětí']}; }), 'Sporty podle kreditů');
-    var ty = by('t7_typy', function (r) { return r.rocnik === 2026; }).sort(function (a, b) { return b.kredity - a.kredity; });
-    hbars('c7c', ty.map(function (r) { return {label: r.typ, value: r.podil_kreditu, text: F.pct(r.podil_kreditu), tip: [r.typ, F.int(r.organizaci) + ' organizací', F.milkc(r.kredity)]}; }), 'Typy organizací');
+    for (var k in render) render[k]();
   }
   var t = null;
   draw();

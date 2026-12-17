@@ -21,941 +21,2045 @@
  ],
  "t1_uzemi": [
   {
-   "cast": "Líšeň",
-   "vouchery_2025": 723,
-   "vouchery_2026": 792,
-   "vyuzily_2025": 646,
-   "vyuzily_2026": 703,
-   "podil_vyuzilo_2026": 0.8876,
-   "podil_vyuzilo_2025": 0.8935
+   "rocnik": "2024",
+   "katastralni_uzemi": "Líšeň",
+   "vouchery": 505,
+   "vyuzily": 422,
+   "podil_vyuzilo": 0.8356
   },
   {
-   "cast": "Židenice",
-   "vouchery_2025": 638,
-   "vouchery_2026": 721,
-   "vyuzily_2025": 549,
-   "vyuzily_2026": 620,
-   "podil_vyuzilo_2026": 0.8599,
-   "podil_vyuzilo_2025": 0.8605
+   "rocnik": "2024",
+   "katastralni_uzemi": "Židenice",
+   "vouchery": 386,
+   "vyuzily": 306,
+   "podil_vyuzilo": 0.7927
   },
   {
-   "cast": "Žabovřesky",
-   "vouchery_2025": 513,
-   "vouchery_2026": 545,
-   "vyuzily_2025": 461,
-   "vyuzily_2026": 499,
-   "podil_vyuzilo_2026": 0.9156,
-   "podil_vyuzilo_2025": 0.8986
+   "rocnik": "2024",
+   "katastralni_uzemi": "Žabovřesky",
+   "vouchery": 310,
+   "vyuzily": 260,
+   "podil_vyuzilo": 0.8387
   },
   {
-   "cast": "Bystrc",
-   "vouchery_2025": 416,
-   "vouchery_2026": 477,
-   "vyuzily_2025": 354,
-   "vyuzily_2026": 418,
-   "podil_vyuzilo_2026": 0.8763,
-   "podil_vyuzilo_2025": 0.851
+   "rocnik": "2024",
+   "katastralni_uzemi": "Bystrc",
+   "vouchery": 294,
+   "vyuzily": 240,
+   "podil_vyuzilo": 0.8163
   },
   {
-   "cast": "Veveří",
-   "vouchery_2025": 417,
-   "vouchery_2026": 461,
-   "vyuzily_2025": 367,
-   "vyuzily_2026": 416,
-   "podil_vyuzilo_2026": 0.9024,
-   "podil_vyuzilo_2025": 0.8801
+   "rocnik": "2024",
+   "katastralni_uzemi": "Veveří",
+   "vouchery": 256,
+   "vyuzily": 216,
+   "podil_vyuzilo": 0.8438
   },
   {
-   "cast": "Černá Pole",
-   "vouchery_2025": 382,
-   "vouchery_2026": 435,
-   "vyuzily_2025": 335,
-   "vyuzily_2026": 380,
-   "podil_vyuzilo_2026": 0.8736,
-   "podil_vyuzilo_2025": 0.877
+   "rocnik": "2024",
+   "katastralni_uzemi": "Královo Pole",
+   "vouchery": 225,
+   "vyuzily": 187,
+   "podil_vyuzilo": 0.8311
   },
   {
-   "cast": "Královo Pole",
-   "vouchery_2025": 378,
-   "vouchery_2026": 422,
-   "vyuzily_2025": 330,
-   "vyuzily_2026": 366,
-   "podil_vyuzilo_2026": 0.8673,
-   "podil_vyuzilo_2025": 0.873
+   "rocnik": "2024",
+   "katastralni_uzemi": "Černá Pole",
+   "vouchery": 224,
+   "vyuzily": 183,
+   "podil_vyuzilo": 0.817
   },
   {
-   "cast": "Lesná",
-   "vouchery_2025": 276,
-   "vouchery_2026": 328,
-   "vyuzily_2025": 238,
-   "vyuzily_2026": 290,
-   "podil_vyuzilo_2026": 0.8841,
-   "podil_vyuzilo_2025": 0.8623
+   "rocnik": "2024",
+   "katastralni_uzemi": "Lesná",
+   "vouchery": 207,
+   "vyuzily": 179,
+   "podil_vyuzilo": 0.8647
   },
   {
-   "cast": "Kohoutovice",
-   "vouchery_2025": 335,
-   "vouchery_2026": 331,
-   "vyuzily_2025": 285,
-   "vyuzily_2026": 282,
-   "podil_vyuzilo_2026": 0.852,
-   "podil_vyuzilo_2025": 0.8507
+   "rocnik": "2024",
+   "katastralni_uzemi": "Kohoutovice",
+   "vouchery": 220,
+   "vyuzily": 169,
+   "podil_vyuzilo": 0.7682
   },
   {
-   "cast": "Řečkovice",
-   "vouchery_2025": 232,
-   "vouchery_2026": 259,
-   "vyuzily_2025": 197,
-   "vyuzily_2026": 231,
-   "podil_vyuzilo_2026": 0.8919,
-   "podil_vyuzilo_2025": 0.8491
+   "rocnik": "2024",
+   "katastralni_uzemi": "Řečkovice",
+   "vouchery": 166,
+   "vyuzily": 138,
+   "podil_vyuzilo": 0.8313
   },
   {
-   "cast": "Bohunice",
-   "vouchery_2025": 209,
-   "vouchery_2026": 244,
-   "vyuzily_2025": 181,
-   "vyuzily_2026": 220,
-   "podil_vyuzilo_2026": 0.9016,
-   "podil_vyuzilo_2025": 0.866
+   "rocnik": "2024",
+   "katastralni_uzemi": "Nový Lískovec",
+   "vouchery": 138,
+   "vyuzily": 115,
+   "podil_vyuzilo": 0.8333
   },
   {
-   "cast": "Starý Lískovec",
-   "vouchery_2025": 232,
-   "vouchery_2026": 242,
-   "vyuzily_2025": 203,
-   "vyuzily_2026": 210,
-   "podil_vyuzilo_2026": 0.8678,
-   "podil_vyuzilo_2025": 0.875
+   "rocnik": "2024",
+   "katastralni_uzemi": "Staré Brno",
+   "vouchery": 131,
+   "vyuzily": 107,
+   "podil_vyuzilo": 0.8168
   },
   {
-   "cast": "Staré Brno",
-   "vouchery_2025": 192,
-   "vouchery_2026": 243,
-   "vyuzily_2025": 167,
-   "vyuzily_2026": 208,
-   "podil_vyuzilo_2026": 0.856,
-   "podil_vyuzilo_2025": 0.8698
+   "rocnik": "2024",
+   "katastralni_uzemi": "Bohunice",
+   "vouchery": 142,
+   "vyuzily": 106,
+   "podil_vyuzilo": 0.7465
   },
   {
-   "cast": "Nový Lískovec",
-   "vouchery_2025": 198,
-   "vouchery_2026": 216,
-   "vyuzily_2025": 181,
-   "vyuzily_2026": 198,
-   "podil_vyuzilo_2026": 0.9167,
-   "podil_vyuzilo_2025": 0.9141
+   "rocnik": "2024",
+   "katastralni_uzemi": "Starý Lískovec",
+   "vouchery": 131,
+   "vyuzily": 105,
+   "podil_vyuzilo": 0.8015
   },
   {
-   "cast": "Slatina",
-   "vouchery_2025": 195,
-   "vouchery_2026": 211,
-   "vyuzily_2025": 160,
-   "vyuzily_2026": 180,
-   "podil_vyuzilo_2026": 0.8531,
-   "podil_vyuzilo_2025": 0.8205
+   "rocnik": "2024",
+   "katastralni_uzemi": "Černovice",
+   "vouchery": 111,
+   "vyuzily": 95,
+   "podil_vyuzilo": 0.8559
   },
   {
-   "cast": "Černovice",
-   "vouchery_2025": 185,
-   "vouchery_2026": 193,
-   "vyuzily_2025": 168,
-   "vyuzily_2026": 169,
-   "podil_vyuzilo_2026": 0.8756,
-   "podil_vyuzilo_2025": 0.9081
+   "rocnik": "2024",
+   "katastralni_uzemi": "Slatina",
+   "vouchery": 120,
+   "vyuzily": 90,
+   "podil_vyuzilo": 0.75
   },
   {
-   "cast": "Štýřice",
-   "vouchery_2025": 155,
-   "vouchery_2026": 186,
-   "vyuzily_2025": 143,
-   "vyuzily_2026": 153,
-   "podil_vyuzilo_2026": 0.8226,
-   "podil_vyuzilo_2025": 0.9226
+   "rocnik": "2024",
+   "katastralni_uzemi": "Štýřice",
+   "vouchery": 104,
+   "vyuzily": 89,
+   "podil_vyuzilo": 0.8558
   },
   {
-   "cast": "Komín",
-   "vouchery_2025": 106,
-   "vouchery_2026": 159,
-   "vyuzily_2025": 92,
-   "vyuzily_2026": 145,
-   "podil_vyuzilo_2026": 0.9119,
-   "podil_vyuzilo_2025": 0.8679
+   "rocnik": "2024",
+   "katastralni_uzemi": "Zábrdovice",
+   "vouchery": 102,
+   "vyuzily": 81,
+   "podil_vyuzilo": 0.7941
   },
   {
-   "cast": "Žebětín",
-   "vouchery_2025": 133,
-   "vouchery_2026": 159,
-   "vyuzily_2025": 113,
-   "vyuzily_2026": 134,
-   "podil_vyuzilo_2026": 0.8428,
-   "podil_vyuzilo_2025": 0.8496
+   "rocnik": "2024",
+   "katastralni_uzemi": "Medlánky",
+   "vouchery": 96,
+   "vyuzily": 76,
+   "podil_vyuzilo": 0.7917
   },
   {
-   "cast": "Zábrdovice",
-   "vouchery_2025": 158,
-   "vouchery_2026": 154,
-   "vyuzily_2025": 126,
-   "vyuzily_2026": 130,
-   "podil_vyuzilo_2026": 0.8442,
-   "podil_vyuzilo_2025": 0.7975
+   "rocnik": "2024",
+   "katastralni_uzemi": "Žebětín",
+   "vouchery": 103,
+   "vyuzily": 76,
+   "podil_vyuzilo": 0.7379
   },
   {
-   "cast": "Medlánky",
-   "vouchery_2025": 142,
-   "vouchery_2026": 148,
-   "vyuzily_2025": 127,
-   "vyuzily_2026": 123,
-   "podil_vyuzilo_2026": 0.8311,
-   "podil_vyuzilo_2025": 0.8944
+   "rocnik": "2024",
+   "katastralni_uzemi": "Husovice",
+   "vouchery": 84,
+   "vyuzily": 71,
+   "podil_vyuzilo": 0.8452
   },
   {
-   "cast": "Husovice",
-   "vouchery_2025": 120,
-   "vouchery_2026": 139,
-   "vyuzily_2025": 99,
-   "vyuzily_2026": 122,
-   "podil_vyuzilo_2026": 0.8777,
-   "podil_vyuzilo_2025": 0.825
+   "rocnik": "2024",
+   "katastralni_uzemi": "Ponava",
+   "vouchery": 82,
+   "vyuzily": 67,
+   "podil_vyuzilo": 0.8171
   },
   {
-   "cast": "Ponava",
-   "vouchery_2025": 126,
-   "vouchery_2026": 133,
-   "vyuzily_2025": 119,
-   "vyuzily_2026": 119,
-   "podil_vyuzilo_2026": 0.8947,
-   "podil_vyuzilo_2025": 0.9444
+   "rocnik": "2024",
+   "katastralni_uzemi": "Stránice",
+   "vouchery": 72,
+   "vyuzily": 63,
+   "podil_vyuzilo": 0.875
   },
   {
-   "cast": "Stránice",
-   "vouchery_2025": 112,
-   "vouchery_2026": 115,
-   "vyuzily_2025": 95,
-   "vyuzily_2026": 105,
-   "podil_vyuzilo_2026": 0.913,
-   "podil_vyuzilo_2025": 0.8482
+   "rocnik": "2024",
+   "katastralni_uzemi": "Komárov",
+   "vouchery": 65,
+   "vyuzily": 58,
+   "podil_vyuzilo": 0.8923
   },
   {
-   "cast": "Brno-město",
-   "vouchery_2025": 102,
-   "vouchery_2026": 117,
-   "vyuzily_2025": 90,
-   "vyuzily_2026": 101,
-   "podil_vyuzilo_2026": 0.8632,
-   "podil_vyuzilo_2025": 0.8824
+   "rocnik": "2024",
+   "katastralni_uzemi": "Komín",
+   "vouchery": 67,
+   "vyuzily": 57,
+   "podil_vyuzilo": 0.8507
   },
   {
-   "cast": "Komárov",
-   "vouchery_2025": 89,
-   "vouchery_2026": 103,
-   "vyuzily_2025": 79,
-   "vyuzily_2026": 95,
-   "podil_vyuzilo_2026": 0.9223,
-   "podil_vyuzilo_2025": 0.8876
+   "rocnik": "2024",
+   "katastralni_uzemi": "Město Brno",
+   "vouchery": 56,
+   "vyuzily": 49,
+   "podil_vyuzilo": 0.875
   },
   {
-   "cast": "Jundrov",
-   "vouchery_2025": 64,
-   "vouchery_2026": 95,
-   "vyuzily_2025": 47,
-   "vyuzily_2026": 85,
-   "podil_vyuzilo_2026": 0.8947,
-   "podil_vyuzilo_2025": 0.7344
+   "rocnik": "2024",
+   "katastralni_uzemi": "Obřany",
+   "vouchery": 47,
+   "vyuzily": 41,
+   "podil_vyuzilo": 0.8723
   },
   {
-   "cast": "Chrlice",
-   "vouchery_2025": 71,
-   "vouchery_2026": 79,
-   "vyuzily_2025": 65,
-   "vyuzily_2026": 69,
-   "podil_vyuzilo_2026": 0.8734,
-   "podil_vyuzilo_2025": 0.9155
+   "rocnik": "2024",
+   "katastralni_uzemi": "Bosonohy",
+   "vouchery": 44,
+   "vyuzily": 35,
+   "podil_vyuzilo": 0.7955
   },
   {
-   "cast": "Obřany",
-   "vouchery_2025": 64,
-   "vouchery_2026": 67,
-   "vyuzily_2025": 58,
-   "vyuzily_2026": 59,
-   "podil_vyuzilo_2026": 0.8806,
-   "podil_vyuzilo_2025": 0.9062
+   "rocnik": "2024",
+   "katastralni_uzemi": "Maloměřice",
+   "vouchery": 40,
+   "vyuzily": 33,
+   "podil_vyuzilo": 0.825
   },
   {
-   "cast": "Bosonohy",
-   "vouchery_2025": 59,
-   "vouchery_2026": 61,
-   "vyuzily_2025": 51,
-   "vyuzily_2026": 54,
-   "podil_vyuzilo_2026": 0.8852,
-   "podil_vyuzilo_2025": 0.8644
+   "rocnik": "2024",
+   "katastralni_uzemi": "Chrlice",
+   "vouchery": 41,
+   "vyuzily": 32,
+   "podil_vyuzilo": 0.7805
   },
   {
-   "cast": "Maloměřice",
-   "vouchery_2025": 57,
-   "vouchery_2026": 54,
-   "vyuzily_2025": 53,
-   "vyuzily_2026": 53,
-   "podil_vyuzilo_2026": 0.9815,
-   "podil_vyuzilo_2025": 0.9298
+   "rocnik": "2024",
+   "katastralni_uzemi": "Jundrov",
+   "vouchery": 33,
+   "vyuzily": 26,
+   "podil_vyuzilo": 0.7879
   },
   {
-   "cast": "Trnitá",
-   "vouchery_2025": 53,
-   "vouchery_2026": 51,
-   "vyuzily_2025": 44,
-   "vyuzily_2026": 43,
-   "podil_vyuzilo_2026": 0.8431,
-   "podil_vyuzilo_2025": 0.8302
+   "rocnik": "2024",
+   "katastralni_uzemi": "Trnitá",
+   "vouchery": 28,
+   "vyuzily": 20,
+   "podil_vyuzilo": 0.7143
   },
   {
-   "cast": "Pisárky",
-   "vouchery_2025": 42,
-   "vouchery_2026": 44,
-   "vyuzily_2025": 39,
-   "vyuzily_2026": 41,
-   "podil_vyuzilo_2026": 0.9318,
-   "podil_vyuzilo_2025": 0.9286
+   "rocnik": "2024",
+   "katastralni_uzemi": "Pisárky",
+   "vouchery": 23,
+   "vyuzily": 18,
+   "podil_vyuzilo": 0.7826
   },
   {
-   "cast": "Sadová",
-   "vouchery_2025": 30,
-   "vouchery_2026": 42,
-   "vyuzily_2025": 28,
-   "vyuzily_2026": 37,
-   "podil_vyuzilo_2026": 0.881,
-   "podil_vyuzilo_2025": 0.9333
+   "rocnik": "2024",
+   "katastralni_uzemi": "Soběšice",
+   "vouchery": 24,
+   "vyuzily": 16,
+   "podil_vyuzilo": 0.6667
   },
   {
-   "cast": "Soběšice",
-   "vouchery_2025": 38,
-   "vouchery_2026": 35,
-   "vyuzily_2025": 32,
-   "vyuzily_2026": 31,
-   "podil_vyuzilo_2026": 0.8857,
-   "podil_vyuzilo_2025": 0.8421
+   "rocnik": "2024",
+   "katastralni_uzemi": "Tuřany",
+   "vouchery": 22,
+   "vyuzily": 15,
+   "podil_vyuzilo": 0.6818
   },
   {
-   "cast": "Ivanovice",
-   "vouchery_2025": 26,
-   "vouchery_2026": 32,
-   "vyuzily_2025": 22,
-   "vyuzily_2026": 30,
-   "podil_vyuzilo_2026": 0.9375,
-   "podil_vyuzilo_2025": 0.8462
+   "rocnik": "2024",
+   "katastralni_uzemi": "Sadová",
+   "vouchery": 19,
+   "vyuzily": 14,
+   "podil_vyuzilo": 0.7368
   },
   {
-   "cast": "Tuřany",
-   "vouchery_2025": 31,
-   "vouchery_2026": 32,
-   "vyuzily_2025": 30,
-   "vyuzily_2026": 28,
-   "podil_vyuzilo_2026": 0.875,
-   "podil_vyuzilo_2025": 0.9677
+   "rocnik": "2024",
+   "katastralni_uzemi": "Ivanovice",
+   "vouchery": 18,
+   "vyuzily": 13,
+   "podil_vyuzilo": 0.7222
   },
   {
-   "cast": "Holásky",
-   "vouchery_2025": 24,
-   "vouchery_2026": 30,
-   "vyuzily_2025": 20,
-   "vyuzily_2026": 24,
-   "podil_vyuzilo_2026": 0.8,
-   "podil_vyuzilo_2025": 0.8333
+   "rocnik": "2024",
+   "katastralni_uzemi": "(mimo Brno)",
+   "vouchery": 16,
+   "vyuzily": 12,
+   "podil_vyuzilo": 0.75
   },
   {
-   "cast": "Horní Heršpice",
-   "vouchery_2025": 11,
-   "vouchery_2026": 24,
-   "vyuzily_2025": 11,
-   "vyuzily_2026": 22,
-   "podil_vyuzilo_2026": 0.9167,
-   "podil_vyuzilo_2025": 1.0
+   "rocnik": "2024",
+   "katastralni_uzemi": "Jehnice",
+   "vouchery": 12,
+   "vyuzily": 12,
+   "podil_vyuzilo": 1.0
   },
   {
-   "cast": "Dolní Heršpice",
-   "vouchery_2025": 18,
-   "vouchery_2026": 19,
-   "vyuzily_2025": 16,
-   "vyuzily_2026": 17,
-   "podil_vyuzilo_2026": 0.8947,
-   "podil_vyuzilo_2025": 0.8889
+   "rocnik": "2024",
+   "katastralni_uzemi": "Přízřenice",
+   "vouchery": 13,
+   "vyuzily": 11,
+   "podil_vyuzilo": 0.8462
   },
   {
-   "cast": "Přízřenice",
-   "vouchery_2025": 19,
-   "vouchery_2026": 19,
-   "vyuzily_2025": 17,
-   "vyuzily_2026": 16,
-   "podil_vyuzilo_2026": 0.8421,
-   "podil_vyuzilo_2025": 0.8947
+   "rocnik": "2024",
+   "katastralni_uzemi": "Útěchov u Brna",
+   "vouchery": 12,
+   "vyuzily": 10,
+   "podil_vyuzilo": 0.8333
   },
   {
-   "cast": "Jehnice",
-   "vouchery_2025": 16,
-   "vouchery_2026": 17,
-   "vyuzily_2025": 15,
-   "vyuzily_2026": 16,
-   "podil_vyuzilo_2026": 0.9412,
-   "podil_vyuzilo_2025": 0.9375
+   "rocnik": "2024",
+   "katastralni_uzemi": "Dolní Heršpice",
+   "vouchery": 12,
+   "vyuzily": 9,
+   "podil_vyuzilo": 0.75
   },
   {
-   "cast": "Ořešín",
-   "vouchery_2025": 8,
-   "vouchery_2026": 14,
-   "vyuzily_2025": 6,
-   "vyuzily_2026": 14,
-   "podil_vyuzilo_2026": 1.0,
-   "podil_vyuzilo_2025": 0.75
+   "rocnik": "2024",
+   "katastralni_uzemi": "Holásky",
+   "vouchery": 9,
+   "vyuzily": 9,
+   "podil_vyuzilo": 1.0
   },
   {
-   "cast": "Brněnské Ivanovice",
-   "vouchery_2025": 11,
-   "vouchery_2026": 14,
-   "vyuzily_2025": 10,
-   "vyuzily_2026": 13,
-   "podil_vyuzilo_2026": 0.9286,
-   "podil_vyuzilo_2025": 0.9091
+   "rocnik": "2024",
+   "katastralni_uzemi": "Horní Heršpice",
+   "vouchery": 10,
+   "vyuzily": 8,
+   "podil_vyuzilo": 0.8
   },
   {
-   "cast": "Mokrá Hora",
-   "vouchery_2025": 19,
-   "vouchery_2026": 18,
-   "vyuzily_2025": 19,
-   "vyuzily_2026": 13,
-   "podil_vyuzilo_2026": 0.7222,
-   "podil_vyuzilo_2025": 1.0
+   "rocnik": "2024",
+   "katastralni_uzemi": "Mokrá Hora",
+   "vouchery": 8,
+   "vyuzily": 8,
+   "podil_vyuzilo": 1.0
   },
   {
-   "cast": "Útěchov",
-   "vouchery_2025": 16,
-   "vouchery_2026": 13,
-   "vyuzily_2025": 14,
-   "vyuzily_2026": 11,
-   "podil_vyuzilo_2026": 0.8462,
-   "podil_vyuzilo_2025": 0.875
+   "rocnik": "2024",
+   "katastralni_uzemi": "Kníničky",
+   "vouchery": 6,
+   "vyuzily": 6,
+   "podil_vyuzilo": 1.0
   },
   {
-   "cast": "Kníničky",
-   "vouchery_2025": 12,
-   "vouchery_2026": 15,
-   "vyuzily_2025": 12,
-   "vyuzily_2026": 10,
-   "podil_vyuzilo_2026": 0.6667,
-   "podil_vyuzilo_2025": 1.0
+   "rocnik": "2024",
+   "katastralni_uzemi": "Brněnské Ivanovice",
+   "vouchery": 4,
+   "vyuzily": 4,
+   "podil_vyuzilo": 1.0
   },
   {
-   "cast": "Dvorska",
-   "vouchery_2025": 7,
-   "vouchery_2026": 11,
-   "vyuzily_2025": 6,
-   "vyuzily_2026": 9,
-   "podil_vyuzilo_2026": 0.8182,
-   "podil_vyuzilo_2025": 0.8571
+   "rocnik": "2024",
+   "katastralni_uzemi": "Ořešín",
+   "vouchery": 4,
+   "vyuzily": 4,
+   "podil_vyuzilo": 1.0
   },
   {
-   "cast": "(mimo Brno)",
-   "vouchery_2025": 13,
-   "vouchery_2026": 3,
-   "vyuzily_2025": 13,
-   "vyuzily_2026": 3,
-   "podil_vyuzilo_2026": 1.0,
-   "podil_vyuzilo_2025": 1.0
+   "rocnik": "2024",
+   "katastralni_uzemi": "Dvorska",
+   "vouchery": 6,
+   "vyuzily": 2,
+   "podil_vyuzilo": 0.3333
   },
   {
-   "cast": "(neuvedeno)",
-   "vouchery_2025": 1,
-   "vouchery_2026": 0,
-   "vyuzily_2025": 1,
-   "vyuzily_2026": 0,
-   "podil_vyuzilo_2026": null,
-   "podil_vyuzilo_2025": 1.0
+   "rocnik": "2024",
+   "katastralni_uzemi": "(neuvedeno)",
+   "vouchery": 1,
+   "vyuzily": 1,
+   "podil_vyuzilo": 1.0
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Líšeň",
+   "vouchery": 723,
+   "vyuzily": 646,
+   "podil_vyuzilo": 0.8935
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Židenice",
+   "vouchery": 638,
+   "vyuzily": 549,
+   "podil_vyuzilo": 0.8605
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Žabovřesky",
+   "vouchery": 513,
+   "vyuzily": 461,
+   "podil_vyuzilo": 0.8986
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Veveří",
+   "vouchery": 417,
+   "vyuzily": 367,
+   "podil_vyuzilo": 0.8801
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Bystrc",
+   "vouchery": 416,
+   "vyuzily": 354,
+   "podil_vyuzilo": 0.851
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Černá Pole",
+   "vouchery": 382,
+   "vyuzily": 335,
+   "podil_vyuzilo": 0.877
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Královo Pole",
+   "vouchery": 378,
+   "vyuzily": 330,
+   "podil_vyuzilo": 0.873
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Kohoutovice",
+   "vouchery": 335,
+   "vyuzily": 285,
+   "podil_vyuzilo": 0.8507
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Lesná",
+   "vouchery": 276,
+   "vyuzily": 238,
+   "podil_vyuzilo": 0.8623
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Starý Lískovec",
+   "vouchery": 232,
+   "vyuzily": 203,
+   "podil_vyuzilo": 0.875
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Řečkovice",
+   "vouchery": 232,
+   "vyuzily": 197,
+   "podil_vyuzilo": 0.8491
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Bohunice",
+   "vouchery": 209,
+   "vyuzily": 181,
+   "podil_vyuzilo": 0.866
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Nový Lískovec",
+   "vouchery": 198,
+   "vyuzily": 181,
+   "podil_vyuzilo": 0.9141
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Černovice",
+   "vouchery": 185,
+   "vyuzily": 168,
+   "podil_vyuzilo": 0.9081
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Staré Brno",
+   "vouchery": 192,
+   "vyuzily": 167,
+   "podil_vyuzilo": 0.8698
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Slatina",
+   "vouchery": 195,
+   "vyuzily": 160,
+   "podil_vyuzilo": 0.8205
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Štýřice",
+   "vouchery": 155,
+   "vyuzily": 143,
+   "podil_vyuzilo": 0.9226
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Medlánky",
+   "vouchery": 142,
+   "vyuzily": 127,
+   "podil_vyuzilo": 0.8944
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Zábrdovice",
+   "vouchery": 158,
+   "vyuzily": 126,
+   "podil_vyuzilo": 0.7975
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Ponava",
+   "vouchery": 126,
+   "vyuzily": 119,
+   "podil_vyuzilo": 0.9444
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Žebětín",
+   "vouchery": 133,
+   "vyuzily": 113,
+   "podil_vyuzilo": 0.8496
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Husovice",
+   "vouchery": 120,
+   "vyuzily": 99,
+   "podil_vyuzilo": 0.825
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Stránice",
+   "vouchery": 112,
+   "vyuzily": 95,
+   "podil_vyuzilo": 0.8482
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Komín",
+   "vouchery": 106,
+   "vyuzily": 92,
+   "podil_vyuzilo": 0.8679
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Město Brno",
+   "vouchery": 102,
+   "vyuzily": 90,
+   "podil_vyuzilo": 0.8824
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Komárov",
+   "vouchery": 89,
+   "vyuzily": 79,
+   "podil_vyuzilo": 0.8876
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Chrlice",
+   "vouchery": 71,
+   "vyuzily": 65,
+   "podil_vyuzilo": 0.9155
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Obřany",
+   "vouchery": 64,
+   "vyuzily": 58,
+   "podil_vyuzilo": 0.9062
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Maloměřice",
+   "vouchery": 57,
+   "vyuzily": 53,
+   "podil_vyuzilo": 0.9298
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Bosonohy",
+   "vouchery": 59,
+   "vyuzily": 51,
+   "podil_vyuzilo": 0.8644
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Jundrov",
+   "vouchery": 64,
+   "vyuzily": 47,
+   "podil_vyuzilo": 0.7344
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Trnitá",
+   "vouchery": 53,
+   "vyuzily": 44,
+   "podil_vyuzilo": 0.8302
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Pisárky",
+   "vouchery": 42,
+   "vyuzily": 39,
+   "podil_vyuzilo": 0.9286
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Soběšice",
+   "vouchery": 38,
+   "vyuzily": 32,
+   "podil_vyuzilo": 0.8421
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Tuřany",
+   "vouchery": 31,
+   "vyuzily": 30,
+   "podil_vyuzilo": 0.9677
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Sadová",
+   "vouchery": 30,
+   "vyuzily": 28,
+   "podil_vyuzilo": 0.9333
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Ivanovice",
+   "vouchery": 26,
+   "vyuzily": 22,
+   "podil_vyuzilo": 0.8462
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Holásky",
+   "vouchery": 24,
+   "vyuzily": 20,
+   "podil_vyuzilo": 0.8333
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Mokrá Hora",
+   "vouchery": 19,
+   "vyuzily": 19,
+   "podil_vyuzilo": 1.0
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Přízřenice",
+   "vouchery": 19,
+   "vyuzily": 17,
+   "podil_vyuzilo": 0.8947
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Dolní Heršpice",
+   "vouchery": 18,
+   "vyuzily": 16,
+   "podil_vyuzilo": 0.8889
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Jehnice",
+   "vouchery": 16,
+   "vyuzily": 15,
+   "podil_vyuzilo": 0.9375
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Útěchov u Brna",
+   "vouchery": 16,
+   "vyuzily": 14,
+   "podil_vyuzilo": 0.875
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "(mimo Brno)",
+   "vouchery": 13,
+   "vyuzily": 13,
+   "podil_vyuzilo": 1.0
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Kníničky",
+   "vouchery": 12,
+   "vyuzily": 12,
+   "podil_vyuzilo": 1.0
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Horní Heršpice",
+   "vouchery": 11,
+   "vyuzily": 11,
+   "podil_vyuzilo": 1.0
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Brněnské Ivanovice",
+   "vouchery": 11,
+   "vyuzily": 10,
+   "podil_vyuzilo": 0.9091
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Dvorska",
+   "vouchery": 7,
+   "vyuzily": 6,
+   "podil_vyuzilo": 0.8571
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "Ořešín",
+   "vouchery": 8,
+   "vyuzily": 6,
+   "podil_vyuzilo": 0.75
+  },
+  {
+   "rocnik": "2025",
+   "katastralni_uzemi": "(neuvedeno)",
+   "vouchery": 1,
+   "vyuzily": 1,
+   "podil_vyuzilo": 1.0
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Líšeň",
+   "vouchery": 792,
+   "vyuzily": 703,
+   "podil_vyuzilo": 0.8876
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Židenice",
+   "vouchery": 721,
+   "vyuzily": 620,
+   "podil_vyuzilo": 0.8599
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Žabovřesky",
+   "vouchery": 545,
+   "vyuzily": 499,
+   "podil_vyuzilo": 0.9156
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Bystrc",
+   "vouchery": 477,
+   "vyuzily": 418,
+   "podil_vyuzilo": 0.8763
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Veveří",
+   "vouchery": 461,
+   "vyuzily": 416,
+   "podil_vyuzilo": 0.9024
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Černá Pole",
+   "vouchery": 435,
+   "vyuzily": 380,
+   "podil_vyuzilo": 0.8736
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Královo Pole",
+   "vouchery": 422,
+   "vyuzily": 366,
+   "podil_vyuzilo": 0.8673
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Lesná",
+   "vouchery": 328,
+   "vyuzily": 290,
+   "podil_vyuzilo": 0.8841
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Kohoutovice",
+   "vouchery": 331,
+   "vyuzily": 282,
+   "podil_vyuzilo": 0.852
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Řečkovice",
+   "vouchery": 259,
+   "vyuzily": 231,
+   "podil_vyuzilo": 0.8919
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Bohunice",
+   "vouchery": 244,
+   "vyuzily": 220,
+   "podil_vyuzilo": 0.9016
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Starý Lískovec",
+   "vouchery": 242,
+   "vyuzily": 210,
+   "podil_vyuzilo": 0.8678
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Staré Brno",
+   "vouchery": 243,
+   "vyuzily": 208,
+   "podil_vyuzilo": 0.856
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Nový Lískovec",
+   "vouchery": 216,
+   "vyuzily": 198,
+   "podil_vyuzilo": 0.9167
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Slatina",
+   "vouchery": 211,
+   "vyuzily": 180,
+   "podil_vyuzilo": 0.8531
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Černovice",
+   "vouchery": 193,
+   "vyuzily": 169,
+   "podil_vyuzilo": 0.8756
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Štýřice",
+   "vouchery": 186,
+   "vyuzily": 153,
+   "podil_vyuzilo": 0.8226
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Komín",
+   "vouchery": 159,
+   "vyuzily": 145,
+   "podil_vyuzilo": 0.9119
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Žebětín",
+   "vouchery": 159,
+   "vyuzily": 134,
+   "podil_vyuzilo": 0.8428
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Zábrdovice",
+   "vouchery": 154,
+   "vyuzily": 130,
+   "podil_vyuzilo": 0.8442
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Medlánky",
+   "vouchery": 148,
+   "vyuzily": 123,
+   "podil_vyuzilo": 0.8311
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Husovice",
+   "vouchery": 139,
+   "vyuzily": 122,
+   "podil_vyuzilo": 0.8777
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Ponava",
+   "vouchery": 133,
+   "vyuzily": 119,
+   "podil_vyuzilo": 0.8947
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Stránice",
+   "vouchery": 115,
+   "vyuzily": 105,
+   "podil_vyuzilo": 0.913
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Město Brno",
+   "vouchery": 117,
+   "vyuzily": 101,
+   "podil_vyuzilo": 0.8632
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Komárov",
+   "vouchery": 103,
+   "vyuzily": 95,
+   "podil_vyuzilo": 0.9223
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Jundrov",
+   "vouchery": 95,
+   "vyuzily": 85,
+   "podil_vyuzilo": 0.8947
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Chrlice",
+   "vouchery": 79,
+   "vyuzily": 69,
+   "podil_vyuzilo": 0.8734
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Obřany",
+   "vouchery": 67,
+   "vyuzily": 59,
+   "podil_vyuzilo": 0.8806
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Bosonohy",
+   "vouchery": 61,
+   "vyuzily": 54,
+   "podil_vyuzilo": 0.8852
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Maloměřice",
+   "vouchery": 54,
+   "vyuzily": 53,
+   "podil_vyuzilo": 0.9815
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Trnitá",
+   "vouchery": 51,
+   "vyuzily": 43,
+   "podil_vyuzilo": 0.8431
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Pisárky",
+   "vouchery": 44,
+   "vyuzily": 41,
+   "podil_vyuzilo": 0.9318
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Sadová",
+   "vouchery": 42,
+   "vyuzily": 37,
+   "podil_vyuzilo": 0.881
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Soběšice",
+   "vouchery": 35,
+   "vyuzily": 31,
+   "podil_vyuzilo": 0.8857
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Ivanovice",
+   "vouchery": 32,
+   "vyuzily": 30,
+   "podil_vyuzilo": 0.9375
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Tuřany",
+   "vouchery": 32,
+   "vyuzily": 28,
+   "podil_vyuzilo": 0.875
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Holásky",
+   "vouchery": 30,
+   "vyuzily": 24,
+   "podil_vyuzilo": 0.8
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Horní Heršpice",
+   "vouchery": 24,
+   "vyuzily": 22,
+   "podil_vyuzilo": 0.9167
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Dolní Heršpice",
+   "vouchery": 19,
+   "vyuzily": 17,
+   "podil_vyuzilo": 0.8947
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Jehnice",
+   "vouchery": 17,
+   "vyuzily": 16,
+   "podil_vyuzilo": 0.9412
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Přízřenice",
+   "vouchery": 19,
+   "vyuzily": 16,
+   "podil_vyuzilo": 0.8421
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Ořešín",
+   "vouchery": 14,
+   "vyuzily": 14,
+   "podil_vyuzilo": 1.0
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Brněnské Ivanovice",
+   "vouchery": 14,
+   "vyuzily": 13,
+   "podil_vyuzilo": 0.9286
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Mokrá Hora",
+   "vouchery": 18,
+   "vyuzily": 13,
+   "podil_vyuzilo": 0.7222
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Útěchov u Brna",
+   "vouchery": 13,
+   "vyuzily": 11,
+   "podil_vyuzilo": 0.8462
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Kníničky",
+   "vouchery": 15,
+   "vyuzily": 10,
+   "podil_vyuzilo": 0.6667
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "Dvorska",
+   "vouchery": 11,
+   "vyuzily": 9,
+   "podil_vyuzilo": 0.8182
+  },
+  {
+   "rocnik": "2026",
+   "katastralni_uzemi": "(mimo Brno)",
+   "vouchery": 3,
+   "vyuzily": 3,
+   "podil_vyuzilo": 1.0
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Líšeň",
+   "vouchery": 2020,
+   "vyuzily": 1771,
+   "podil_vyuzilo": 0.8767
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Židenice",
+   "vouchery": 1745,
+   "vyuzily": 1475,
+   "podil_vyuzilo": 0.8453
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Žabovřesky",
+   "vouchery": 1368,
+   "vyuzily": 1220,
+   "podil_vyuzilo": 0.8918
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Bystrc",
+   "vouchery": 1187,
+   "vyuzily": 1012,
+   "podil_vyuzilo": 0.8526
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Veveří",
+   "vouchery": 1134,
+   "vyuzily": 999,
+   "podil_vyuzilo": 0.881
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Černá Pole",
+   "vouchery": 1041,
+   "vyuzily": 898,
+   "podil_vyuzilo": 0.8626
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Královo Pole",
+   "vouchery": 1025,
+   "vyuzily": 883,
+   "podil_vyuzilo": 0.8615
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Kohoutovice",
+   "vouchery": 886,
+   "vyuzily": 736,
+   "podil_vyuzilo": 0.8307
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Lesná",
+   "vouchery": 811,
+   "vyuzily": 707,
+   "podil_vyuzilo": 0.8718
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Řečkovice",
+   "vouchery": 657,
+   "vyuzily": 566,
+   "podil_vyuzilo": 0.8615
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Starý Lískovec",
+   "vouchery": 605,
+   "vyuzily": 518,
+   "podil_vyuzilo": 0.8562
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Bohunice",
+   "vouchery": 595,
+   "vyuzily": 507,
+   "podil_vyuzilo": 0.8521
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Nový Lískovec",
+   "vouchery": 552,
+   "vyuzily": 494,
+   "podil_vyuzilo": 0.8949
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Staré Brno",
+   "vouchery": 566,
+   "vyuzily": 482,
+   "podil_vyuzilo": 0.8516
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Černovice",
+   "vouchery": 489,
+   "vyuzily": 432,
+   "podil_vyuzilo": 0.8834
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Slatina",
+   "vouchery": 526,
+   "vyuzily": 430,
+   "podil_vyuzilo": 0.8175
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Štýřice",
+   "vouchery": 445,
+   "vyuzily": 385,
+   "podil_vyuzilo": 0.8652
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Zábrdovice",
+   "vouchery": 414,
+   "vyuzily": 337,
+   "podil_vyuzilo": 0.814
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Medlánky",
+   "vouchery": 386,
+   "vyuzily": 326,
+   "podil_vyuzilo": 0.8446
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Žebětín",
+   "vouchery": 395,
+   "vyuzily": 323,
+   "podil_vyuzilo": 0.8177
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Ponava",
+   "vouchery": 341,
+   "vyuzily": 305,
+   "podil_vyuzilo": 0.8944
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Komín",
+   "vouchery": 332,
+   "vyuzily": 294,
+   "podil_vyuzilo": 0.8855
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Husovice",
+   "vouchery": 343,
+   "vyuzily": 292,
+   "podil_vyuzilo": 0.8513
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Stránice",
+   "vouchery": 299,
+   "vyuzily": 263,
+   "podil_vyuzilo": 0.8796
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Město Brno",
+   "vouchery": 275,
+   "vyuzily": 240,
+   "podil_vyuzilo": 0.8727
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Komárov",
+   "vouchery": 257,
+   "vyuzily": 232,
+   "podil_vyuzilo": 0.9027
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Chrlice",
+   "vouchery": 191,
+   "vyuzily": 166,
+   "podil_vyuzilo": 0.8691
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Jundrov",
+   "vouchery": 192,
+   "vyuzily": 158,
+   "podil_vyuzilo": 0.8229
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Obřany",
+   "vouchery": 178,
+   "vyuzily": 158,
+   "podil_vyuzilo": 0.8876
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Bosonohy",
+   "vouchery": 164,
+   "vyuzily": 140,
+   "podil_vyuzilo": 0.8537
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Maloměřice",
+   "vouchery": 151,
+   "vyuzily": 139,
+   "podil_vyuzilo": 0.9205
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Trnitá",
+   "vouchery": 132,
+   "vyuzily": 107,
+   "podil_vyuzilo": 0.8106
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Pisárky",
+   "vouchery": 109,
+   "vyuzily": 98,
+   "podil_vyuzilo": 0.8991
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Sadová",
+   "vouchery": 91,
+   "vyuzily": 79,
+   "podil_vyuzilo": 0.8681
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Soběšice",
+   "vouchery": 97,
+   "vyuzily": 79,
+   "podil_vyuzilo": 0.8144
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Tuřany",
+   "vouchery": 85,
+   "vyuzily": 73,
+   "podil_vyuzilo": 0.8588
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Ivanovice",
+   "vouchery": 76,
+   "vyuzily": 65,
+   "podil_vyuzilo": 0.8553
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Holásky",
+   "vouchery": 63,
+   "vyuzily": 53,
+   "podil_vyuzilo": 0.8413
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Přízřenice",
+   "vouchery": 51,
+   "vyuzily": 44,
+   "podil_vyuzilo": 0.8627
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Jehnice",
+   "vouchery": 45,
+   "vyuzily": 43,
+   "podil_vyuzilo": 0.9556
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Dolní Heršpice",
+   "vouchery": 49,
+   "vyuzily": 42,
+   "podil_vyuzilo": 0.8571
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Horní Heršpice",
+   "vouchery": 45,
+   "vyuzily": 41,
+   "podil_vyuzilo": 0.9111
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Mokrá Hora",
+   "vouchery": 45,
+   "vyuzily": 40,
+   "podil_vyuzilo": 0.8889
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Útěchov u Brna",
+   "vouchery": 41,
+   "vyuzily": 35,
+   "podil_vyuzilo": 0.8537
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "(mimo Brno)",
+   "vouchery": 32,
+   "vyuzily": 28,
+   "podil_vyuzilo": 0.875
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Kníničky",
+   "vouchery": 33,
+   "vyuzily": 28,
+   "podil_vyuzilo": 0.8485
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Brněnské Ivanovice",
+   "vouchery": 29,
+   "vyuzily": 27,
+   "podil_vyuzilo": 0.931
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Ořešín",
+   "vouchery": 26,
+   "vyuzily": 24,
+   "podil_vyuzilo": 0.9231
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "Dvorska",
+   "vouchery": 24,
+   "vyuzily": 17,
+   "podil_vyuzilo": 0.7083
+  },
+  {
+   "rocnik": "celkem",
+   "katastralni_uzemi": "(neuvedeno)",
+   "vouchery": 2,
+   "vyuzily": 2,
+   "podil_vyuzilo": 1.0
   }
  ],
  "t1_vek": [
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "vek": 0,
    "vouchery": 64,
    "vyuzily": 34,
    "podil_vyuzilo": 0.5312
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "vek": 1,
    "vouchery": 121,
    "vyuzily": 81,
    "podil_vyuzilo": 0.6694
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "vek": 2,
    "vouchery": 165,
    "vyuzily": 106,
    "podil_vyuzilo": 0.6424
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "vek": 3,
    "vouchery": 140,
    "vyuzily": 94,
    "podil_vyuzilo": 0.6714
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "vek": 4,
    "vouchery": 169,
    "vyuzily": 127,
    "podil_vyuzilo": 0.7515
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "vek": 5,
    "vouchery": 169,
    "vyuzily": 129,
    "podil_vyuzilo": 0.7633
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "vek": 6,
    "vouchery": 517,
    "vyuzily": 445,
    "podil_vyuzilo": 0.8607
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "vek": 7,
    "vouchery": 476,
    "vyuzily": 421,
    "podil_vyuzilo": 0.8845
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "vek": 8,
    "vouchery": 454,
    "vyuzily": 400,
    "podil_vyuzilo": 0.8811
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "vek": 9,
    "vouchery": 400,
    "vyuzily": 359,
    "podil_vyuzilo": 0.8975
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "vek": 10,
    "vouchery": 427,
    "vyuzily": 381,
    "podil_vyuzilo": 0.8923
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "vek": 11,
    "vouchery": 372,
    "vyuzily": 312,
    "podil_vyuzilo": 0.8387
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "vek": 12,
    "vouchery": 341,
    "vyuzily": 294,
    "podil_vyuzilo": 0.8622
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "vek": 13,
    "vouchery": 322,
    "vyuzily": 257,
    "podil_vyuzilo": 0.7981
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "vek": 14,
    "vouchery": 249,
    "vyuzily": 195,
    "podil_vyuzilo": 0.7831
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "vek": 15,
    "vouchery": 182,
    "vyuzily": 132,
    "podil_vyuzilo": 0.7253
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "vek": 16,
    "vouchery": 179,
    "vyuzily": 128,
    "podil_vyuzilo": 0.7151
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "vek": 17,
    "vouchery": 97,
    "vyuzily": 64,
    "podil_vyuzilo": 0.6598
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "vek": 0,
    "vouchery": 205,
    "vyuzily": 157,
    "podil_vyuzilo": 0.7659
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "vek": 1,
    "vouchery": 346,
    "vyuzily": 286,
    "podil_vyuzilo": 0.8266
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "vek": 2,
    "vouchery": 419,
    "vyuzily": 344,
    "podil_vyuzilo": 0.821
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "vek": 3,
    "vouchery": 418,
    "vyuzily": 352,
    "podil_vyuzilo": 0.8421
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "vek": 4,
    "vouchery": 497,
    "vyuzily": 414,
    "podil_vyuzilo": 0.833
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "vek": 5,
    "vouchery": 459,
    "vyuzily": 406,
    "podil_vyuzilo": 0.8845
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "vek": 6,
    "vouchery": 558,
    "vyuzily": 509,
    "podil_vyuzilo": 0.9122
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "vek": 7,
    "vouchery": 622,
    "vyuzily": 572,
    "podil_vyuzilo": 0.9196
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "vek": 8,
    "vouchery": 596,
    "vyuzily": 549,
    "podil_vyuzilo": 0.9211
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "vek": 9,
    "vouchery": 591,
    "vyuzily": 551,
    "podil_vyuzilo": 0.9323
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "vek": 10,
    "vouchery": 569,
    "vyuzily": 520,
    "podil_vyuzilo": 0.9139
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "vek": 11,
    "vouchery": 461,
    "vyuzily": 425,
    "podil_vyuzilo": 0.9219
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "vek": 12,
    "vouchery": 422,
    "vyuzily": 380,
    "podil_vyuzilo": 0.9005
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "vek": 13,
    "vouchery": 395,
    "vyuzily": 336,
    "podil_vyuzilo": 0.8506
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "vek": 14,
    "vouchery": 322,
    "vyuzily": 276,
    "podil_vyuzilo": 0.8571
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "vek": 15,
    "vouchery": 260,
    "vyuzily": 206,
    "podil_vyuzilo": 0.7923
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "vek": 16,
    "vouchery": 190,
    "vyuzily": 150,
    "podil_vyuzilo": 0.7895
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "vek": 17,
    "vouchery": 141,
    "vyuzily": 98,
    "podil_vyuzilo": 0.695
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "vek": 0,
    "vouchery": 250,
    "vyuzily": 201,
    "podil_vyuzilo": 0.804
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "vek": 1,
    "vouchery": 404,
    "vyuzily": 344,
    "podil_vyuzilo": 0.8515
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "vek": 2,
    "vouchery": 448,
    "vyuzily": 373,
    "podil_vyuzilo": 0.8326
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "vek": 3,
    "vouchery": 485,
    "vyuzily": 392,
    "podil_vyuzilo": 0.8082
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "vek": 4,
    "vouchery": 632,
    "vyuzily": 541,
    "podil_vyuzilo": 0.856
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "vek": 5,
    "vouchery": 593,
    "vyuzily": 535,
    "podil_vyuzilo": 0.9022
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "vek": 6,
    "vouchery": 603,
    "vyuzily": 547,
    "podil_vyuzilo": 0.9071
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "vek": 7,
    "vouchery": 642,
    "vyuzily": 595,
    "podil_vyuzilo": 0.9268
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "vek": 8,
    "vouchery": 637,
    "vyuzily": 590,
    "podil_vyuzilo": 0.9262
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "vek": 9,
    "vouchery": 622,
    "vyuzily": 566,
    "podil_vyuzilo": 0.91
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "vek": 10,
    "vouchery": 616,
    "vyuzily": 570,
    "podil_vyuzilo": 0.9253
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "vek": 11,
    "vouchery": 535,
    "vyuzily": 486,
    "podil_vyuzilo": 0.9084
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "vek": 12,
    "vouchery": 443,
    "vyuzily": 403,
    "podil_vyuzilo": 0.9097
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "vek": 13,
    "vouchery": 414,
    "vyuzily": 365,
    "podil_vyuzilo": 0.8816
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "vek": 14,
    "vouchery": 327,
    "vyuzily": 284,
    "podil_vyuzilo": 0.8685
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "vek": 15,
    "vouchery": 306,
    "vyuzily": 242,
    "podil_vyuzilo": 0.7908
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "vek": 16,
    "vouchery": 208,
    "vyuzily": 165,
    "podil_vyuzilo": 0.7933
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "vek": 17,
    "vouchery": 155,
    "vyuzily": 114,
    "podil_vyuzilo": 0.7355
+  },
+  {
+   "rocnik": "celkem",
+   "vek": 0,
+   "vouchery": 519,
+   "vyuzily": 392,
+   "podil_vyuzilo": 0.7553
+  },
+  {
+   "rocnik": "celkem",
+   "vek": 1,
+   "vouchery": 871,
+   "vyuzily": 711,
+   "podil_vyuzilo": 0.8163
+  },
+  {
+   "rocnik": "celkem",
+   "vek": 2,
+   "vouchery": 1032,
+   "vyuzily": 823,
+   "podil_vyuzilo": 0.7975
+  },
+  {
+   "rocnik": "celkem",
+   "vek": 3,
+   "vouchery": 1043,
+   "vyuzily": 838,
+   "podil_vyuzilo": 0.8035
+  },
+  {
+   "rocnik": "celkem",
+   "vek": 4,
+   "vouchery": 1298,
+   "vyuzily": 1082,
+   "podil_vyuzilo": 0.8336
+  },
+  {
+   "rocnik": "celkem",
+   "vek": 5,
+   "vouchery": 1221,
+   "vyuzily": 1070,
+   "podil_vyuzilo": 0.8763
+  },
+  {
+   "rocnik": "celkem",
+   "vek": 6,
+   "vouchery": 1678,
+   "vyuzily": 1501,
+   "podil_vyuzilo": 0.8945
+  },
+  {
+   "rocnik": "celkem",
+   "vek": 7,
+   "vouchery": 1740,
+   "vyuzily": 1588,
+   "podil_vyuzilo": 0.9126
+  },
+  {
+   "rocnik": "celkem",
+   "vek": 8,
+   "vouchery": 1687,
+   "vyuzily": 1539,
+   "podil_vyuzilo": 0.9123
+  },
+  {
+   "rocnik": "celkem",
+   "vek": 9,
+   "vouchery": 1613,
+   "vyuzily": 1476,
+   "podil_vyuzilo": 0.9151
+  },
+  {
+   "rocnik": "celkem",
+   "vek": 10,
+   "vouchery": 1612,
+   "vyuzily": 1471,
+   "podil_vyuzilo": 0.9125
+  },
+  {
+   "rocnik": "celkem",
+   "vek": 11,
+   "vouchery": 1368,
+   "vyuzily": 1223,
+   "podil_vyuzilo": 0.894
+  },
+  {
+   "rocnik": "celkem",
+   "vek": 12,
+   "vouchery": 1206,
+   "vyuzily": 1077,
+   "podil_vyuzilo": 0.893
+  },
+  {
+   "rocnik": "celkem",
+   "vek": 13,
+   "vouchery": 1131,
+   "vyuzily": 958,
+   "podil_vyuzilo": 0.847
+  },
+  {
+   "rocnik": "celkem",
+   "vek": 14,
+   "vouchery": 898,
+   "vyuzily": 755,
+   "podil_vyuzilo": 0.8408
+  },
+  {
+   "rocnik": "celkem",
+   "vek": 15,
+   "vouchery": 748,
+   "vyuzily": 580,
+   "podil_vyuzilo": 0.7754
+  },
+  {
+   "rocnik": "celkem",
+   "vek": 16,
+   "vouchery": 577,
+   "vyuzily": 443,
+   "podil_vyuzilo": 0.7678
+  },
+  {
+   "rocnik": "celkem",
+   "vek": 17,
+   "vouchery": 393,
+   "vyuzily": 276,
+   "podil_vyuzilo": 0.7023
   }
  ],
  "t1_vek_skupiny": [
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "skupina": "0–2",
    "vouchery": 350,
    "vyuzily": 221,
    "podil_vyuzilo": 0.6314
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "skupina": "3–5",
    "vouchery": 478,
    "vyuzily": 350,
    "podil_vyuzilo": 0.7322
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "skupina": "6–10",
    "vouchery": 2274,
    "vyuzily": 2006,
    "podil_vyuzilo": 0.8821
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "skupina": "11–14",
    "vouchery": 1284,
    "vyuzily": 1058,
    "podil_vyuzilo": 0.824
   },
   {
-   "rocnik": 2024,
+   "rocnik": "2024",
    "skupina": "15–17",
    "vouchery": 458,
    "vyuzily": 324,
    "podil_vyuzilo": 0.7074
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "skupina": "0–2",
    "vouchery": 970,
    "vyuzily": 787,
    "podil_vyuzilo": 0.8113
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "skupina": "3–5",
    "vouchery": 1374,
    "vyuzily": 1172,
    "podil_vyuzilo": 0.853
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "skupina": "6–10",
    "vouchery": 2936,
    "vyuzily": 2701,
    "podil_vyuzilo": 0.92
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "skupina": "11–14",
    "vouchery": 1600,
    "vyuzily": 1417,
    "podil_vyuzilo": 0.8856
   },
   {
-   "rocnik": 2025,
+   "rocnik": "2025",
    "skupina": "15–17",
    "vouchery": 591,
    "vyuzily": 454,
    "podil_vyuzilo": 0.7682
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "skupina": "0–2",
    "vouchery": 1102,
    "vyuzily": 918,
    "podil_vyuzilo": 0.833
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "skupina": "3–5",
    "vouchery": 1710,
    "vyuzily": 1468,
    "podil_vyuzilo": 0.8585
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "skupina": "6–10",
    "vouchery": 3120,
    "vyuzily": 2868,
    "podil_vyuzilo": 0.9192
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "skupina": "11–14",
    "vouchery": 1719,
    "vyuzily": 1538,
    "podil_vyuzilo": 0.8947
   },
   {
-   "rocnik": 2026,
+   "rocnik": "2026",
    "skupina": "15–17",
    "vouchery": 669,
    "vyuzily": 521,
    "podil_vyuzilo": 0.7788
+  },
+  {
+   "rocnik": "celkem",
+   "skupina": "0–2",
+   "vouchery": 2422,
+   "vyuzily": 1926,
+   "podil_vyuzilo": 0.7952
+  },
+  {
+   "rocnik": "celkem",
+   "skupina": "3–5",
+   "vouchery": 3562,
+   "vyuzily": 2990,
+   "podil_vyuzilo": 0.8394
+  },
+  {
+   "rocnik": "celkem",
+   "skupina": "6–10",
+   "vouchery": 8330,
+   "vyuzily": 7575,
+   "podil_vyuzilo": 0.9094
+  },
+  {
+   "rocnik": "celkem",
+   "skupina": "11–14",
+   "vouchery": 4603,
+   "vyuzily": 4013,
+   "podil_vyuzilo": 0.8718
+  },
+  {
+   "rocnik": "celkem",
+   "skupina": "15–17",
+   "vouchery": 1718,
+   "vyuzily": 1299,
+   "podil_vyuzilo": 0.7561
   }
  ],
  "t2_rocniky": [
@@ -1155,6 +2259,102 @@
   }
  ],
  "t3_mesic_zadosti": [
+  {
+   "rocnik": 2024,
+   "mesic": 1,
+   "deti": 732,
+   "bez_cerpani": 79,
+   "podil_bez_cerpani": 0.1079,
+   "mira_cerpani": 0.774
+  },
+  {
+   "rocnik": 2024,
+   "mesic": 2,
+   "deti": 637,
+   "bez_cerpani": 83,
+   "podil_bez_cerpani": 0.1303,
+   "mira_cerpani": 0.7563
+  },
+  {
+   "rocnik": 2024,
+   "mesic": 3,
+   "deti": 305,
+   "bez_cerpani": 45,
+   "podil_bez_cerpani": 0.1475,
+   "mira_cerpani": 0.7142
+  },
+  {
+   "rocnik": 2024,
+   "mesic": 4,
+   "deti": 225,
+   "bez_cerpani": 25,
+   "podil_bez_cerpani": 0.1111,
+   "mira_cerpani": 0.7538
+  },
+  {
+   "rocnik": 2024,
+   "mesic": 5,
+   "deti": 214,
+   "bez_cerpani": 27,
+   "podil_bez_cerpani": 0.1262,
+   "mira_cerpani": 0.7218
+  },
+  {
+   "rocnik": 2024,
+   "mesic": 6,
+   "deti": 214,
+   "bez_cerpani": 31,
+   "podil_bez_cerpani": 0.1449,
+   "mira_cerpani": 0.6694
+  },
+  {
+   "rocnik": 2024,
+   "mesic": 7,
+   "deti": 251,
+   "bez_cerpani": 47,
+   "podil_bez_cerpani": 0.1873,
+   "mira_cerpani": 0.6054
+  },
+  {
+   "rocnik": 2024,
+   "mesic": 8,
+   "deti": 393,
+   "bez_cerpani": 61,
+   "podil_bez_cerpani": 0.1552,
+   "mira_cerpani": 0.5902
+  },
+  {
+   "rocnik": 2024,
+   "mesic": 9,
+   "deti": 847,
+   "bez_cerpani": 168,
+   "podil_bez_cerpani": 0.1983,
+   "mira_cerpani": 0.5438
+  },
+  {
+   "rocnik": 2024,
+   "mesic": 10,
+   "deti": 366,
+   "bez_cerpani": 118,
+   "podil_bez_cerpani": 0.3224,
+   "mira_cerpani": 0.4674
+  },
+  {
+   "rocnik": 2024,
+   "mesic": 11,
+   "deti": 291,
+   "bez_cerpani": 126,
+   "podil_bez_cerpani": 0.433,
+   "mira_cerpani": 0.4082
+  },
+  {
+   "rocnik": 2024,
+   "mesic": 12,
+   "deti": 13,
+   "bez_cerpani": 3,
+   "podil_bez_cerpani": 0.2308,
+   "mira_cerpani": 0.4794
+  },
   {
    "rocnik": 2025,
    "mesic": 1,
@@ -1605,791 +2805,1435 @@
   {
    "krok": "Od zadání nabídky po proplacení organizaci",
    "pripadu": 29946,
-   "median_dni": 44.7,
-   "ctvrtina_do": 29.6,
-   "tri_ctvrtiny_do": 75.5
+   "median_dni": 44.7
   },
   {
    "krok": "Od zadání nabídky po začátek aktivity",
    "pripadu": 29946,
-   "median_dni": 14.7,
-   "ctvrtina_do": 4.6,
-   "tri_ctvrtiny_do": 51.5
+   "median_dni": 14.7
   },
   {
    "krok": "Od zadání nabídky po odmítnutí organizací",
    "pripadu": 1216,
-   "median_dni": 1.7,
-   "ctvrtina_do": 0.7,
-   "tri_ctvrtiny_do": 5.7
+   "median_dni": 1.7
   },
   {
    "krok": "Od zadání nabídky po přijetí organizací (prosinec 2026)",
    "pripadu": 250,
-   "median_dni": 0.6,
-   "ctvrtina_do": 0.1,
-   "tri_ctvrtiny_do": 1.1
+   "median_dni": 0.6
   }
  ],
  "t7_kategorie": [
   {
-   "rocnik": 2024,
    "kategorie": "Družina a školní klub",
    "aktivit": 9,
    "deti": 9,
    "kredity": 6400,
+   "rocnik": "2024",
    "podil_kreditu": 0.0005
   },
   {
-   "rocnik": 2024,
    "kategorie": "Hudba",
    "aktivit": 502,
    "deti": 436,
    "kredity": 739878,
+   "rocnik": "2024",
    "podil_kreditu": 0.0591
   },
   {
-   "rocnik": 2024,
    "kategorie": "Jazyky a vzdělávání",
    "aktivit": 136,
    "deti": 130,
    "kredity": 202684,
+   "rocnik": "2024",
    "podil_kreditu": 0.0162
   },
   {
-   "rocnik": 2024,
    "kategorie": "Ostatní / nezařazeno",
    "aktivit": 787,
    "deti": 633,
    "kredity": 1064023,
+   "rocnik": "2024",
    "podil_kreditu": 0.0849
   },
   {
-   "rocnik": 2024,
    "kategorie": "Plavání",
    "aktivit": 279,
    "deti": 261,
    "kredity": 795155,
+   "rocnik": "2024",
    "podil_kreditu": 0.0635
   },
   {
-   "rocnik": 2024,
    "kategorie": "Skauti a oddíly",
    "aktivit": 161,
    "deti": 156,
    "kredity": 269853,
+   "rocnik": "2024",
    "podil_kreditu": 0.0215
   },
   {
-   "rocnik": 2024,
    "kategorie": "Sport",
    "aktivit": 1853,
    "deti": 1552,
    "kredity": 3867908,
+   "rocnik": "2024",
    "podil_kreditu": 0.3087
   },
   {
-   "rocnik": 2024,
    "kategorie": "Tanec",
    "aktivit": 484,
    "deti": 441,
    "kredity": 911027,
+   "rocnik": "2024",
    "podil_kreditu": 0.0727
   },
   {
-   "rocnik": 2024,
    "kategorie": "Tábory",
    "aktivit": 1148,
    "deti": 1010,
    "kredity": 2695820,
+   "rocnik": "2024",
    "podil_kreditu": 0.2152
   },
   {
-   "rocnik": 2024,
    "kategorie": "Výtvarné, keramika, divadlo",
    "aktivit": 521,
    "deti": 457,
    "kredity": 706310,
+   "rocnik": "2024",
    "podil_kreditu": 0.0564
   },
   {
-   "rocnik": 2024,
    "kategorie": "Věda, technika, šachy",
    "aktivit": 168,
    "deti": 148,
    "kredity": 211498,
+   "rocnik": "2024",
    "podil_kreditu": 0.0169
   },
   {
-   "rocnik": 2024,
    "kategorie": "Členské příspěvky",
    "aktivit": 117,
    "deti": 104,
    "kredity": 245016,
+   "rocnik": "2024",
    "podil_kreditu": 0.0196
   },
   {
-   "rocnik": 2024,
    "kategorie": "Škola v přírodě a výlety",
    "aktivit": 337,
    "deti": 311,
    "kredity": 813629,
+   "rocnik": "2024",
    "podil_kreditu": 0.0649
   },
   {
-   "rocnik": 2025,
    "kategorie": "Družina a školní klub",
    "aktivit": 13,
    "deti": 13,
    "kredity": 13860,
+   "rocnik": "2025",
    "podil_kreditu": 0.0006
   },
   {
-   "rocnik": 2025,
    "kategorie": "Hudba",
    "aktivit": 1083,
    "deti": 806,
    "kredity": 1505259,
+   "rocnik": "2025",
    "podil_kreditu": 0.0697
   },
   {
-   "rocnik": 2025,
    "kategorie": "Jazyky a vzdělávání",
    "aktivit": 321,
    "deti": 297,
    "kredity": 534257,
+   "rocnik": "2025",
    "podil_kreditu": 0.0247
   },
   {
-   "rocnik": 2025,
    "kategorie": "Ostatní / nezařazeno",
    "aktivit": 1457,
    "deti": 1153,
    "kredity": 2012138,
+   "rocnik": "2025",
    "podil_kreditu": 0.0931
   },
   {
-   "rocnik": 2025,
    "kategorie": "Plavání",
    "aktivit": 844,
    "deti": 726,
    "kredity": 2129679,
+   "rocnik": "2025",
    "podil_kreditu": 0.0986
   },
   {
-   "rocnik": 2025,
    "kategorie": "Skauti a oddíly",
    "aktivit": 231,
    "deti": 207,
    "kredity": 334167,
+   "rocnik": "2025",
    "podil_kreditu": 0.0155
   },
   {
-   "rocnik": 2025,
    "kategorie": "Sport",
    "aktivit": 2946,
    "deti": 2375,
    "kredity": 5895658,
+   "rocnik": "2025",
    "podil_kreditu": 0.2728
   },
   {
-   "rocnik": 2025,
    "kategorie": "Tanec",
    "aktivit": 844,
    "deti": 692,
    "kredity": 1453602,
+   "rocnik": "2025",
    "podil_kreditu": 0.0673
   },
   {
-   "rocnik": 2025,
    "kategorie": "Tábory",
    "aktivit": 1865,
    "deti": 1626,
    "kredity": 4486100,
+   "rocnik": "2025",
    "podil_kreditu": 0.2076
   },
   {
-   "rocnik": 2025,
    "kategorie": "Výtvarné, keramika, divadlo",
    "aktivit": 883,
    "deti": 738,
    "kredity": 1181581,
+   "rocnik": "2025",
    "podil_kreditu": 0.0547
   },
   {
-   "rocnik": 2025,
    "kategorie": "Věda, technika, šachy",
    "aktivit": 246,
    "deti": 218,
    "kredity": 311832,
+   "rocnik": "2025",
    "podil_kreditu": 0.0144
   },
   {
-   "rocnik": 2025,
    "kategorie": "Členské příspěvky",
    "aktivit": 138,
    "deti": 123,
    "kredity": 285256,
+   "rocnik": "2025",
    "podil_kreditu": 0.0132
   },
   {
-   "rocnik": 2025,
    "kategorie": "Škola v přírodě a výlety",
    "aktivit": 623,
    "deti": 563,
    "kredity": 1466460,
+   "rocnik": "2025",
    "podil_kreditu": 0.0679
   },
   {
-   "rocnik": 2026,
    "kategorie": "Družina a školní klub",
    "aktivit": 19,
    "deti": 18,
    "kredity": 20545,
+   "rocnik": "2026",
    "podil_kreditu": 0.0008
   },
   {
-   "rocnik": 2026,
    "kategorie": "Hudba",
    "aktivit": 1167,
    "deti": 843,
    "kredity": 1666578,
+   "rocnik": "2026",
    "podil_kreditu": 0.0682
   },
   {
-   "rocnik": 2026,
    "kategorie": "Jazyky a vzdělávání",
    "aktivit": 284,
    "deti": 258,
    "kredity": 438181,
+   "rocnik": "2026",
    "podil_kreditu": 0.0179
   },
   {
-   "rocnik": 2026,
    "kategorie": "Ostatní / nezařazeno",
    "aktivit": 1546,
    "deti": 1207,
    "kredity": 2256048,
+   "rocnik": "2026",
    "podil_kreditu": 0.0923
   },
   {
-   "rocnik": 2026,
    "kategorie": "Plavání",
    "aktivit": 993,
    "deti": 833,
    "kredity": 2567866,
+   "rocnik": "2026",
    "podil_kreditu": 0.105
   },
   {
-   "rocnik": 2026,
    "kategorie": "Skauti a oddíly",
    "aktivit": 253,
    "deti": 230,
    "kredity": 355036,
+   "rocnik": "2026",
    "podil_kreditu": 0.0145
   },
   {
-   "rocnik": 2026,
    "kategorie": "Sport",
    "aktivit": 3537,
    "deti": 2803,
    "kredity": 7127231,
+   "rocnik": "2026",
    "podil_kreditu": 0.2915
   },
   {
-   "rocnik": 2026,
    "kategorie": "Tanec",
    "aktivit": 917,
    "deti": 776,
    "kredity": 1656635,
+   "rocnik": "2026",
    "podil_kreditu": 0.0678
   },
   {
-   "rocnik": 2026,
    "kategorie": "Tábory",
    "aktivit": 2001,
    "deti": 1769,
    "kredity": 4969776,
+   "rocnik": "2026",
    "podil_kreditu": 0.2033
   },
   {
-   "rocnik": 2026,
    "kategorie": "Výtvarné, keramika, divadlo",
    "aktivit": 935,
    "deti": 798,
    "kredity": 1284629,
+   "rocnik": "2026",
    "podil_kreditu": 0.0525
   },
   {
-   "rocnik": 2026,
    "kategorie": "Věda, technika, šachy",
    "aktivit": 262,
    "deti": 225,
    "kredity": 357769,
+   "rocnik": "2026",
    "podil_kreditu": 0.0146
   },
   {
-   "rocnik": 2026,
    "kategorie": "Členské příspěvky",
    "aktivit": 154,
    "deti": 143,
    "kredity": 326776,
+   "rocnik": "2026",
    "podil_kreditu": 0.0134
   },
   {
-   "rocnik": 2026,
    "kategorie": "Škola v přírodě a výlety",
    "aktivit": 573,
    "deti": 535,
    "kredity": 1418931,
+   "rocnik": "2026",
    "podil_kreditu": 0.058
+  },
+  {
+   "kategorie": "Družina a školní klub",
+   "aktivit": 41,
+   "deti": 35,
+   "kredity": 40805,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.0007
+  },
+  {
+   "kategorie": "Hudba",
+   "aktivit": 2752,
+   "deti": 1272,
+   "kredity": 3911715,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.0668
+  },
+  {
+   "kategorie": "Jazyky a vzdělávání",
+   "aktivit": 741,
+   "deti": 518,
+   "kredity": 1175122,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.0201
+  },
+  {
+   "kategorie": "Ostatní / nezařazeno",
+   "aktivit": 3790,
+   "deti": 2169,
+   "kredity": 5332209,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.091
+  },
+  {
+   "kategorie": "Plavání",
+   "aktivit": 2116,
+   "deti": 1353,
+   "kredity": 5492700,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.0938
+  },
+  {
+   "kategorie": "Skauti a oddíly",
+   "aktivit": 645,
+   "deti": 460,
+   "kredity": 959056,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.0164
+  },
+  {
+   "kategorie": "Sport",
+   "aktivit": 8336,
+   "deti": 4361,
+   "kredity": 16890797,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.2883
+  },
+  {
+   "kategorie": "Tanec",
+   "aktivit": 2245,
+   "deti": 1326,
+   "kredity": 4021264,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.0686
+  },
+  {
+   "kategorie": "Tábory",
+   "aktivit": 5014,
+   "deti": 3013,
+   "kredity": 12151696,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.2074
+  },
+  {
+   "kategorie": "Výtvarné, keramika, divadlo",
+   "aktivit": 2339,
+   "deti": 1398,
+   "kredity": 3172520,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.0542
+  },
+  {
+   "kategorie": "Věda, technika, šachy",
+   "aktivit": 676,
+   "deti": 456,
+   "kredity": 881099,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.015
+  },
+  {
+   "kategorie": "Členské příspěvky",
+   "aktivit": 409,
+   "deti": 309,
+   "kredity": 857048,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.0146
+  },
+  {
+   "kategorie": "Škola v přírodě a výlety",
+   "aktivit": 1533,
+   "deti": 999,
+   "kredity": 3699020,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.0631
   }
  ],
  "t7_sporty": [
   {
-   "rocnik": 2024,
    "sport": "Atletika",
    "aktivit": 77,
    "deti": 68,
-   "kredity": 150945
+   "kredity": 150945,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Badminton",
    "aktivit": 30,
    "deti": 29,
-   "kredity": 73555
+   "kredity": 73555,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Baseball a softball",
    "aktivit": 60,
    "deti": 55,
-   "kredity": 166727
+   "kredity": 166727,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Basketbal",
    "aktivit": 43,
    "deti": 43,
-   "kredity": 135225
+   "kredity": 135225,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Bojová umění a sebeobrana",
    "aktivit": 123,
    "deti": 102,
-   "kredity": 221836
+   "kredity": 221836,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Bruslení a hokej",
    "aktivit": 68,
    "deti": 66,
-   "kredity": 143445
+   "kredity": 143445,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Cyklistika",
    "aktivit": 15,
    "deti": 15,
-   "kredity": 45396
+   "kredity": 45396,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Florbal",
    "aktivit": 191,
    "deti": 172,
-   "kredity": 379555
+   "kredity": 379555,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Fotbal a futsal",
    "aktivit": 236,
    "deti": 210,
-   "kredity": 571495
+   "kredity": 571495,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Gymnastika",
    "aktivit": 128,
    "deti": 120,
-   "kredity": 294975
+   "kredity": 294975,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Házená",
    "aktivit": 41,
    "deti": 33,
-   "kredity": 76860
+   "kredity": 76860,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Jezdectví",
    "aktivit": 6,
    "deti": 6,
-   "kredity": 8700
+   "kredity": 8700,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Lezení",
    "aktivit": 28,
    "deti": 28,
-   "kredity": 83530
+   "kredity": 83530,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Lyžování",
    "aktivit": 5,
    "deti": 5,
-   "kredity": 13600
+   "kredity": 13600,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Ostatní sporty",
    "aktivit": 200,
    "deti": 182,
-   "kredity": 345327
+   "kredity": 345327,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Parkour",
    "aktivit": 121,
    "deti": 113,
-   "kredity": 257660
+   "kredity": 257660,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Ragby",
    "aktivit": 70,
    "deti": 61,
-   "kredity": 204495
+   "kredity": 204495,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Tenis",
    "aktivit": 38,
    "deti": 33,
-   "kredity": 87434
+   "kredity": 87434,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Vodní sporty",
    "aktivit": 17,
    "deti": 17,
-   "kredity": 58750
+   "kredity": 58750,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Volejbal",
    "aktivit": 52,
    "deti": 46,
-   "kredity": 105550
+   "kredity": 105550,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2024,
    "sport": "Všestranná příprava a cvičení",
    "aktivit": 304,
    "deti": 261,
-   "kredity": 442848
+   "kredity": 442848,
+   "rocnik": "2024"
   },
   {
-   "rocnik": 2025,
    "sport": "Atletika",
    "aktivit": 112,
    "deti": 103,
-   "kredity": 177571
+   "kredity": 177571,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Badminton",
    "aktivit": 46,
    "deti": 44,
-   "kredity": 93043
+   "kredity": 93043,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Baseball a softball",
    "aktivit": 65,
    "deti": 61,
-   "kredity": 181430
+   "kredity": 181430,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Basketbal",
    "aktivit": 63,
    "deti": 61,
-   "kredity": 180975
+   "kredity": 180975,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Bojová umění a sebeobrana",
    "aktivit": 149,
    "deti": 123,
-   "kredity": 246049
+   "kredity": 246049,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Bruslení a hokej",
    "aktivit": 90,
    "deti": 85,
-   "kredity": 173555
+   "kredity": 173555,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Cyklistika",
    "aktivit": 24,
    "deti": 23,
-   "kredity": 70405
+   "kredity": 70405,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Florbal",
    "aktivit": 260,
    "deti": 215,
-   "kredity": 499210
+   "kredity": 499210,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Fotbal a futsal",
    "aktivit": 331,
    "deti": 286,
-   "kredity": 836261
+   "kredity": 836261,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Gymnastika",
    "aktivit": 305,
    "deti": 269,
-   "kredity": 695062
+   "kredity": 695062,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Házená",
    "aktivit": 40,
    "deti": 31,
-   "kredity": 70680
+   "kredity": 70680,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Jezdectví",
    "aktivit": 19,
    "deti": 19,
-   "kredity": 49444
+   "kredity": 49444,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Lezení",
    "aktivit": 59,
    "deti": 52,
-   "kredity": 147951
+   "kredity": 147951,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Lyžování",
    "aktivit": 12,
    "deti": 11,
-   "kredity": 32265
+   "kredity": 32265,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Ostatní sporty",
    "aktivit": 359,
    "deti": 320,
-   "kredity": 641718
+   "kredity": 641718,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Parkour",
    "aktivit": 219,
    "deti": 185,
-   "kredity": 496012
+   "kredity": 496012,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Ragby",
    "aktivit": 67,
    "deti": 57,
-   "kredity": 171280
+   "kredity": 171280,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Tenis",
    "aktivit": 32,
    "deti": 27,
-   "kredity": 77630
+   "kredity": 77630,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Vodní sporty",
    "aktivit": 24,
    "deti": 24,
-   "kredity": 82320
+   "kredity": 82320,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Volejbal",
    "aktivit": 83,
    "deti": 71,
-   "kredity": 160274
+   "kredity": 160274,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2025,
    "sport": "Všestranná příprava a cvičení",
    "aktivit": 587,
    "deti": 508,
-   "kredity": 812523
+   "kredity": 812523,
+   "rocnik": "2025"
   },
   {
-   "rocnik": 2026,
    "sport": "Atletika",
    "aktivit": 112,
    "deti": 98,
-   "kredity": 202973
+   "kredity": 202973,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Badminton",
    "aktivit": 54,
    "deti": 49,
-   "kredity": 103333
+   "kredity": 103333,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Baseball a softball",
    "aktivit": 71,
    "deti": 60,
-   "kredity": 206545
+   "kredity": 206545,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Basketbal",
    "aktivit": 84,
    "deti": 77,
-   "kredity": 204500
+   "kredity": 204500,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Bojová umění a sebeobrana",
    "aktivit": 175,
    "deti": 139,
-   "kredity": 303807
+   "kredity": 303807,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Bruslení a hokej",
    "aktivit": 121,
    "deti": 104,
-   "kredity": 215049
+   "kredity": 215049,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Cyklistika",
    "aktivit": 8,
    "deti": 8,
-   "kredity": 23990
+   "kredity": 23990,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Florbal",
    "aktivit": 272,
    "deti": 241,
-   "kredity": 560346
+   "kredity": 560346,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Fotbal a futsal",
    "aktivit": 352,
    "deti": 298,
-   "kredity": 843238
+   "kredity": 843238,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Gymnastika",
    "aktivit": 490,
    "deti": 426,
-   "kredity": 1093459
+   "kredity": 1093459,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Házená",
    "aktivit": 53,
    "deti": 36,
-   "kredity": 100775
+   "kredity": 100775,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Jezdectví",
    "aktivit": 41,
    "deti": 37,
-   "kredity": 93950
+   "kredity": 93950,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Lezení",
    "aktivit": 62,
    "deti": 58,
-   "kredity": 171833
+   "kredity": 171833,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Lyžování",
    "aktivit": 21,
    "deti": 21,
-   "kredity": 71168
+   "kredity": 71168,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Ostatní sporty",
    "aktivit": 421,
    "deti": 357,
-   "kredity": 741780
+   "kredity": 741780,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Parkour",
    "aktivit": 223,
    "deti": 192,
-   "kredity": 525833
+   "kredity": 525833,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Ragby",
    "aktivit": 71,
    "deti": 63,
-   "kredity": 196933
+   "kredity": 196933,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Tenis",
    "aktivit": 39,
    "deti": 37,
-   "kredity": 98079
+   "kredity": 98079,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Vodní sporty",
    "aktivit": 31,
    "deti": 30,
-   "kredity": 95524
+   "kredity": 95524,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Volejbal",
    "aktivit": 107,
    "deti": 86,
-   "kredity": 202511
+   "kredity": 202511,
+   "rocnik": "2026"
   },
   {
-   "rocnik": 2026,
    "sport": "Všestranná příprava a cvičení",
    "aktivit": 729,
    "deti": 624,
-   "kredity": 1071605
+   "kredity": 1071605,
+   "rocnik": "2026"
+  },
+  {
+   "sport": "Atletika",
+   "aktivit": 301,
+   "deti": 200,
+   "kredity": 531489,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Badminton",
+   "aktivit": 130,
+   "deti": 84,
+   "kredity": 269931,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Baseball a softball",
+   "aktivit": 196,
+   "deti": 102,
+   "kredity": 554702,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Basketbal",
+   "aktivit": 190,
+   "deti": 125,
+   "kredity": 520700,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Bojová umění a sebeobrana",
+   "aktivit": 447,
+   "deti": 267,
+   "kredity": 771692,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Bruslení a hokej",
+   "aktivit": 279,
+   "deti": 195,
+   "kredity": 532049,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Cyklistika",
+   "aktivit": 47,
+   "deti": 32,
+   "kredity": 139791,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Florbal",
+   "aktivit": 723,
+   "deti": 393,
+   "kredity": 1439111,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Fotbal a futsal",
+   "aktivit": 919,
+   "deti": 514,
+   "kredity": 2250994,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Gymnastika",
+   "aktivit": 923,
+   "deti": 596,
+   "kredity": 2083496,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Házená",
+   "aktivit": 134,
+   "deti": 60,
+   "kredity": 248315,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Jezdectví",
+   "aktivit": 66,
+   "deti": 46,
+   "kredity": 152094,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Lezení",
+   "aktivit": 149,
+   "deti": 92,
+   "kredity": 403314,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Lyžování",
+   "aktivit": 38,
+   "deti": 32,
+   "kredity": 117033,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Ostatní sporty",
+   "aktivit": 980,
+   "deti": 699,
+   "kredity": 1728825,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Parkour",
+   "aktivit": 563,
+   "deti": 339,
+   "kredity": 1279505,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Ragby",
+   "aktivit": 208,
+   "deti": 108,
+   "kredity": 572708,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Tenis",
+   "aktivit": 109,
+   "deti": 70,
+   "kredity": 263143,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Vodní sporty",
+   "aktivit": 72,
+   "deti": 52,
+   "kredity": 236594,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Volejbal",
+   "aktivit": 242,
+   "deti": 146,
+   "kredity": 468335,
+   "rocnik": "celkem"
+  },
+  {
+   "sport": "Všestranná příprava a cvičení",
+   "aktivit": 1620,
+   "deti": 1078,
+   "kredity": 2326976,
+   "rocnik": "celkem"
   }
  ],
  "t7_top_org": [
   {
+   "rocnik": "2024",
+   "poradi": 1,
+   "organizace": "Lužánky-středisko volného času Brno, příspěvková organizace",
+   "typ": "SVČ / DDM",
+   "deti": 836,
+   "aktivit": 1253,
+   "kredity": 1762281,
+   "podil": 0.1407
+  },
+  {
+   "rocnik": "2024",
+   "poradi": 2,
+   "organizace": "Tělocvičná jednota Sokol Brno I, Kounicova 686/22",
+   "typ": "Spolky a kluby",
+   "deti": 199,
+   "aktivit": 223,
+   "kredity": 572568,
+   "podil": 0.0457
+  },
+  {
+   "rocnik": "2024",
+   "poradi": 3,
+   "organizace": "Helceletka – středisko volného času Brno, příspěvková organizace",
+   "typ": "SVČ / DDM",
+   "deti": 254,
+   "aktivit": 354,
+   "kredity": 457506,
+   "podil": 0.0365
+  },
+  {
+   "rocnik": "2024",
+   "poradi": 4,
+   "organizace": "Sportovní Klub policie KOMETA BRNO z.s., Bauerova 321/5",
+   "typ": "Spolky a kluby",
+   "deti": 106,
+   "aktivit": 108,
+   "kredity": 346447,
+   "podil": 0.0277
+  },
+  {
+   "rocnik": "2024",
+   "poradi": 5,
+   "organizace": "Plavecká škola Brno s.r.o., Zborovská 2049/27",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 102,
+   "aktivit": 106,
+   "kredity": 319503,
+   "podil": 0.0255
+  },
+  {
+   "rocnik": "2024",
+   "poradi": 6,
+   "organizace": "inBalance, z.s., Labská 255/25",
+   "typ": "Spolky a kluby",
+   "deti": 119,
+   "aktivit": 138,
+   "kredity": 282325,
+   "podil": 0.0225
+  },
+  {
+   "rocnik": "2024",
+   "poradi": 7,
+   "organizace": "Lipka-školské zařízení pro enviromentální vzdělávání Brno, příspěvková org., Lipová 233/20",
+   "typ": "SVČ / DDM",
+   "deti": 119,
+   "aktivit": 132,
+   "kredity": 267079,
+   "podil": 0.0213
+  },
+  {
+   "rocnik": "2024",
+   "poradi": 8,
+   "organizace": "Základní škola, Brno, Masarova 11, příspěvková organizace",
+   "typ": "Školy (MŠ/ZŠ/SŠ)",
+   "deti": 82,
+   "aktivit": 121,
+   "kredity": 236437,
+   "podil": 0.0189
+  },
+  {
+   "rocnik": "2024",
+   "poradi": 9,
+   "organizace": "Salesiánské středisko mládeže-dům dětí a mládeže Brno-Žabovřesky, Foerstrova 3088/2",
+   "typ": "SVČ / DDM",
+   "deti": 85,
+   "aktivit": 110,
+   "kredity": 216567,
+   "podil": 0.0173
+  },
+  {
+   "rocnik": "2024",
+   "poradi": 10,
+   "organizace": "SEEKERS PROJECTS s.r.o. ( Taneční škola Dynamic )",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 41,
+   "aktivit": 42,
+   "kredity": 130474,
+   "podil": 0.0104
+  },
+  {
+   "rocnik": "2024",
+   "poradi": 11,
+   "organizace": "Salesiánské středisko mládeže – dům dětí a mládeže Brno-Líšeň, Kotlanova 2660/13",
+   "typ": "SVČ / DDM",
+   "deti": 80,
+   "aktivit": 111,
+   "kredity": 129917,
+   "podil": 0.0104
+  },
+  {
+   "rocnik": "2024",
+   "poradi": 12,
+   "organizace": "TJ TESLA BRNO z.s.",
+   "typ": "Spolky a kluby",
+   "deti": 41,
+   "aktivit": 47,
+   "kredity": 129130,
+   "podil": 0.0103
+  },
+  {
+   "rocnik": "2024",
+   "poradi": 13,
+   "organizace": "Základní škola, Brno, Sirotkova 36, příspěvková organizace",
+   "typ": "Školy (MŠ/ZŠ/SŠ)",
+   "deti": 51,
+   "aktivit": 74,
+   "kredity": 125983,
+   "podil": 0.0101
+  },
+  {
+   "rocnik": "2024",
+   "poradi": 14,
+   "organizace": "Rugby Club Dragon Brno, z.s., Cacovice 973/9",
+   "typ": "Spolky a kluby",
+   "deti": 34,
+   "aktivit": 43,
+   "kredity": 124536,
+   "podil": 0.0099
+  },
+  {
+   "rocnik": "2024",
+   "poradi": 15,
+   "organizace": "PS OZVĚNA, spolek, Chopinova 304/3",
+   "typ": "Spolky a kluby",
+   "deti": 33,
+   "aktivit": 33,
+   "kredity": 117800,
+   "podil": 0.0094
+  },
+  {
+   "rocnik": "2024",
+   "poradi": 16,
+   "organizace": "TATRAN Kohoutovice, z.s. Voříškova 864/59",
+   "typ": "Spolky a kluby",
+   "deti": 36,
+   "aktivit": 39,
+   "kredity": 116875,
+   "podil": 0.0093
+  },
+  {
+   "rocnik": "2024",
+   "poradi": 17,
+   "organizace": "Hornets Brno ZŠ Horní z.s., Horní 742/16",
+   "typ": "Školy (MŠ/ZŠ/SŠ)",
+   "deti": 36,
+   "aktivit": 40,
+   "kredity": 115569,
+   "podil": 0.0092
+  },
+  {
+   "rocnik": "2024",
+   "poradi": 18,
+   "organizace": "Zoo Brno a stanice zájmových činností, příspěvková organizace",
+   "typ": "Kulturní a veřejné instituce",
+   "deti": 62,
+   "aktivit": 69,
+   "kredity": 113755,
+   "podil": 0.0091
+  },
+  {
+   "rocnik": "2024",
+   "poradi": 19,
+   "organizace": "Obchodní akademie a vyšší odborná škola Brno, Kotlářská, příspěvková organizace",
+   "typ": "Školy (MŠ/ZŠ/SŠ)",
+   "deti": 35,
+   "aktivit": 38,
+   "kredity": 111418,
+   "podil": 0.0089
+  },
+  {
+   "rocnik": "2024",
+   "poradi": 20,
+   "organizace": "FC Svratka Brno, z. s., Svratecká  198/11",
+   "typ": "Spolky a kluby",
+   "deti": 32,
+   "aktivit": 42,
+   "kredity": 107000,
+   "podil": 0.0085
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 1,
+   "organizace": "Lužánky-středisko volného času Brno, příspěvková organizace",
+   "typ": "SVČ / DDM",
+   "deti": 1259,
+   "aktivit": 2032,
+   "kredity": 2757694,
+   "podil": 0.1276
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 2,
+   "organizace": "Tělocvičná jednota Sokol Brno I, Kounicova 686/22",
+   "typ": "Spolky a kluby",
+   "deti": 336,
+   "aktivit": 384,
+   "kredity": 957613,
+   "podil": 0.0443
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 3,
+   "organizace": "Helceletka – středisko volného času Brno, příspěvková organizace",
+   "typ": "SVČ / DDM",
+   "deti": 415,
+   "aktivit": 617,
+   "kredity": 839094,
+   "podil": 0.0388
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 4,
+   "organizace": "Plavecká škola Brno s.r.o., Zborovská 2049/27",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 207,
+   "aktivit": 215,
+   "kredity": 636167,
+   "podil": 0.0294
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 5,
+   "organizace": "Salesiánské středisko mládeže-dům dětí a mládeže Brno-Žabovřesky, Foerstrova 3088/2",
+   "typ": "SVČ / DDM",
+   "deti": 199,
+   "aktivit": 258,
+   "kredity": 479082,
+   "podil": 0.0222
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 6,
+   "organizace": "inBalance, z.s., Labská 255/25",
+   "typ": "Spolky a kluby",
+   "deti": 177,
+   "aktivit": 208,
+   "kredity": 457910,
+   "podil": 0.0212
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 7,
+   "organizace": "Sportovní Klub policie KOMETA BRNO z.s., Bauerova 321/5",
+   "typ": "Spolky a kluby",
+   "deti": 146,
+   "aktivit": 152,
+   "kredity": 421892,
+   "podil": 0.0195
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 8,
+   "organizace": "Lipka-školské zařízení pro enviromentální vzdělávání Brno, příspěvková org., Lipová 233/20",
+   "typ": "SVČ / DDM",
+   "deti": 139,
+   "aktivit": 172,
+   "kredity": 335683,
+   "podil": 0.0155
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 9,
+   "organizace": "Základní škola, Brno, Masarova 11, příspěvková organizace",
+   "typ": "Školy (MŠ/ZŠ/SŠ)",
+   "deti": 113,
+   "aktivit": 169,
+   "kredity": 329040,
+   "podil": 0.0152
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 10,
+   "organizace": "FILIA KLUB s.r.o.",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 100,
+   "aktivit": 149,
+   "kredity": 291969,
+   "podil": 0.0135
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 11,
+   "organizace": "Lemur VSA s.r.o.",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 109,
+   "aktivit": 125,
+   "kredity": 232898,
+   "podil": 0.0108
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 12,
+   "organizace": "Hudební nadšenci, z.s., Mutěnická 4130/6",
+   "typ": "Spolky a kluby",
+   "deti": 109,
+   "aktivit": 133,
+   "kredity": 231828,
+   "podil": 0.0107
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 13,
+   "organizace": "Dětský klub Fontána s.r.o.",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 76,
+   "aktivit": 86,
+   "kredity": 226387,
+   "podil": 0.0105
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 14,
+   "organizace": "Salesiánské středisko mládeže – dům dětí a mládeže Brno-Líšeň, Kotlanova 2660/13",
+   "typ": "SVČ / DDM",
+   "deti": 135,
+   "aktivit": 191,
+   "kredity": 220165,
+   "podil": 0.0102
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 15,
+   "organizace": "Klub plaveckých sportů policie Kometa Brno z.s., Sportovní 486/4",
+   "typ": "Spolky a kluby",
+   "deti": 71,
+   "aktivit": 79,
+   "kredity": 217698,
+   "podil": 0.0101
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 16,
+   "organizace": "Fantasy World-sport s.r.o.",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 63,
+   "aktivit": 66,
+   "kredity": 215760,
+   "podil": 0.01
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 17,
+   "organizace": "IN MOTION Academy s.r.o.",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 71,
+   "aktivit": 86,
+   "kredity": 212509,
+   "podil": 0.0098
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 18,
+   "organizace": "Plavecká škola Praha a Brno s.r.o.",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 73,
+   "aktivit": 103,
+   "kredity": 208775,
+   "podil": 0.0097
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 19,
+   "organizace": "Zoo Brno a stanice zájmových činností, příspěvková organizace",
+   "typ": "Kulturní a veřejné instituce",
+   "deti": 106,
+   "aktivit": 124,
+   "kredity": 193353,
+   "podil": 0.0089
+  },
+  {
+   "rocnik": "2025",
+   "poradi": 20,
+   "organizace": "TJ TESLA BRNO z.s.",
+   "typ": "Spolky a kluby",
+   "deti": 55,
+   "aktivit": 61,
+   "kredity": 170266,
+   "podil": 0.0079
+  },
+  {
+   "rocnik": "2026",
    "poradi": 1,
    "organizace": "Lužánky-středisko volného času Brno, příspěvková organizace",
    "typ": "SVČ / DDM",
@@ -2399,6 +4243,7 @@
    "podil": 0.1169
   },
   {
+   "rocnik": "2026",
    "poradi": 2,
    "organizace": "Tělocvičná jednota Sokol Brno I, Kounicova 686/22",
    "typ": "Spolky a kluby",
@@ -2408,6 +4253,7 @@
    "podil": 0.0428
   },
   {
+   "rocnik": "2026",
    "poradi": 3,
    "organizace": "Helceletka – středisko volného času Brno, příspěvková organizace",
    "typ": "SVČ / DDM",
@@ -2417,6 +4263,7 @@
    "podil": 0.0392
   },
   {
+   "rocnik": "2026",
    "poradi": 4,
    "organizace": "Plavecká škola Brno s.r.o., Zborovská 2049/27",
    "typ": "Firmy (s.r.o., a.s.)",
@@ -2426,6 +4273,7 @@
    "podil": 0.0288
   },
   {
+   "rocnik": "2026",
    "poradi": 5,
    "organizace": "Salesiánské středisko mládeže-dům dětí a mládeže Brno-Žabovřesky, Foerstrova 3088/2",
    "typ": "SVČ / DDM",
@@ -2435,6 +4283,7 @@
    "podil": 0.025
   },
   {
+   "rocnik": "2026",
    "poradi": 6,
    "organizace": "inBalance, z.s., Labská 255/25",
    "typ": "Spolky a kluby",
@@ -2444,6 +4293,7 @@
    "podil": 0.0204
   },
   {
+   "rocnik": "2026",
    "poradi": 7,
    "organizace": "Sportovní Klub policie KOMETA BRNO z.s., Bauerova 321/5",
    "typ": "Spolky a kluby",
@@ -2453,6 +4303,7 @@
    "podil": 0.0185
   },
   {
+   "rocnik": "2026",
    "poradi": 8,
    "organizace": "FILIA KLUB s.r.o.",
    "typ": "Firmy (s.r.o., a.s.)",
@@ -2462,6 +4313,7 @@
    "podil": 0.0171
   },
   {
+   "rocnik": "2026",
    "poradi": 9,
    "organizace": "Lipka-školské zařízení pro enviromentální vzdělávání Brno, příspěvková org., Lipová 233/20",
    "typ": "SVČ / DDM",
@@ -2471,6 +4323,7 @@
    "podil": 0.0159
   },
   {
+   "rocnik": "2026",
    "poradi": 10,
    "organizace": "Dětský klub Fontána s.r.o.",
    "typ": "Firmy (s.r.o., a.s.)",
@@ -2480,6 +4333,7 @@
    "podil": 0.0155
   },
   {
+   "rocnik": "2026",
    "poradi": 11,
    "organizace": "Asociace Český Gymnathlon, z.s.",
    "typ": "Spolky a kluby",
@@ -2489,6 +4343,7 @@
    "podil": 0.0151
   },
   {
+   "rocnik": "2026",
    "poradi": 12,
    "organizace": "Základní škola, Brno, Masarova 11, příspěvková organizace",
    "typ": "Školy (MŠ/ZŠ/SŠ)",
@@ -2498,6 +4353,7 @@
    "podil": 0.0138
   },
   {
+   "rocnik": "2026",
    "poradi": 13,
    "organizace": "Plavecká škola Praha a Brno s.r.o.",
    "typ": "Firmy (s.r.o., a.s.)",
@@ -2507,6 +4363,7 @@
    "podil": 0.0126
   },
   {
+   "rocnik": "2026",
    "poradi": 14,
    "organizace": "Lemur VSA s.r.o.",
    "typ": "Firmy (s.r.o., a.s.)",
@@ -2516,6 +4373,7 @@
    "podil": 0.0125
   },
   {
+   "rocnik": "2026",
    "poradi": 15,
    "organizace": "Hudební nadšenci, z.s., Mutěnická 4130/6",
    "typ": "Spolky a kluby",
@@ -2525,6 +4383,7 @@
    "podil": 0.0123
   },
   {
+   "rocnik": "2026",
    "poradi": 16,
    "organizace": "Klub plaveckých sportů policie Kometa Brno z.s., Sportovní 486/4",
    "typ": "Spolky a kluby",
@@ -2534,6 +4393,7 @@
    "podil": 0.01
   },
   {
+   "rocnik": "2026",
    "poradi": 17,
    "organizace": "IN MOTION Academy s.r.o.",
    "typ": "Firmy (s.r.o., a.s.)",
@@ -2543,6 +4403,7 @@
    "podil": 0.0099
   },
   {
+   "rocnik": "2026",
    "poradi": 18,
    "organizace": "Salesiánské středisko mládeže – dům dětí a mládeže Brno-Líšeň, Kotlanova 2660/13",
    "typ": "SVČ / DDM",
@@ -2552,6 +4413,7 @@
    "podil": 0.0092
   },
   {
+   "rocnik": "2026",
    "poradi": 19,
    "organizace": "TJ TESLA BRNO z.s.",
    "typ": "Spolky a kluby",
@@ -2561,6 +4423,7 @@
    "podil": 0.0083
   },
   {
+   "rocnik": "2026",
    "poradi": 20,
    "organizace": "OneClub Brno z.s.",
    "typ": "Spolky a kluby",
@@ -2568,176 +4431,432 @@
    "aktivit": 88,
    "kredity": 188313,
    "podil": 0.0077
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 1,
+   "organizace": "Lužánky-středisko volného času Brno, příspěvková organizace",
+   "typ": "SVČ / DDM",
+   "deti": 2202,
+   "aktivit": 5370,
+   "kredity": 7378401,
+   "podil": 0.1259
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 2,
+   "organizace": "Tělocvičná jednota Sokol Brno I, Kounicova 686/22",
+   "typ": "Spolky a kluby",
+   "deti": 559,
+   "aktivit": 1047,
+   "kredity": 2576981,
+   "podil": 0.044
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 3,
+   "organizace": "Helceletka – středisko volného času Brno, příspěvková organizace",
+   "typ": "SVČ / DDM",
+   "deti": 721,
+   "aktivit": 1646,
+   "kredity": 2253840,
+   "podil": 0.0385
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 4,
+   "organizace": "Plavecká škola Brno s.r.o., Zborovská 2049/27",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 402,
+   "aktivit": 533,
+   "kredity": 1658954,
+   "podil": 0.0283
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 5,
+   "organizace": "Salesiánské středisko mládeže-dům dětí a mládeže Brno-Žabovřesky, Foerstrova 3088/2",
+   "typ": "SVČ / DDM",
+   "deti": 353,
+   "aktivit": 703,
+   "kredity": 1307200,
+   "podil": 0.0223
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 6,
+   "organizace": "inBalance, z.s., Labská 255/25",
+   "typ": "Spolky a kluby",
+   "deti": 319,
+   "aktivit": 567,
+   "kredity": 1239427,
+   "podil": 0.0212
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 7,
+   "organizace": "Sportovní Klub policie KOMETA BRNO z.s., Bauerova 321/5",
+   "typ": "Spolky a kluby",
+   "deti": 302,
+   "aktivit": 414,
+   "kredity": 1219784,
+   "podil": 0.0208
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 8,
+   "organizace": "Lipka-školské zařízení pro enviromentální vzdělávání Brno, příspěvková org., Lipová 233/20",
+   "typ": "SVČ / DDM",
+   "deti": 296,
+   "aktivit": 510,
+   "kredity": 992604,
+   "podil": 0.0169
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 9,
+   "organizace": "Základní škola, Brno, Masarova 11, příspěvková organizace",
+   "typ": "Školy (MŠ/ZŠ/SŠ)",
+   "deti": 165,
+   "aktivit": 474,
+   "kredity": 903205,
+   "podil": 0.0154
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 10,
+   "organizace": "FILIA KLUB s.r.o.",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 196,
+   "aktivit": 364,
+   "kredity": 710911,
+   "podil": 0.0121
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 11,
+   "organizace": "Lemur VSA s.r.o.",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 227,
+   "aktivit": 313,
+   "kredity": 620366,
+   "podil": 0.0106
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 12,
+   "organizace": "Hudební nadšenci, z.s., Mutěnická 4130/6",
+   "typ": "Spolky a kluby",
+   "deti": 178,
+   "aktivit": 342,
+   "kredity": 616547,
+   "podil": 0.0105
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 13,
+   "organizace": "Dětský klub Fontána s.r.o.",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 150,
+   "aktivit": 240,
+   "kredity": 604323,
+   "podil": 0.0103
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 14,
+   "organizace": "Salesiánské středisko mládeže – dům dětí a mládeže Brno-Líšeň, Kotlanova 2660/13",
+   "typ": "SVČ / DDM",
+   "deti": 236,
+   "aktivit": 489,
+   "kredity": 575144,
+   "podil": 0.0098
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 15,
+   "organizace": "Klub plaveckých sportů policie Kometa Brno z.s., Sportovní 486/4",
+   "typ": "Spolky a kluby",
+   "deti": 134,
+   "aktivit": 196,
+   "kredity": 558743,
+   "podil": 0.0095
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 16,
+   "organizace": "IN MOTION Academy s.r.o.",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 132,
+   "aktivit": 219,
+   "kredity": 550734,
+   "podil": 0.0094
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 17,
+   "organizace": "Plavecká škola Praha a Brno s.r.o.",
+   "typ": "Firmy (s.r.o., a.s.)",
+   "deti": 142,
+   "aktivit": 254,
+   "kredity": 516381,
+   "podil": 0.0088
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 18,
+   "organizace": "TJ TESLA BRNO z.s.",
+   "typ": "Spolky a kluby",
+   "deti": 100,
+   "aktivit": 174,
+   "kredity": 501829,
+   "podil": 0.0086
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 19,
+   "organizace": "Zoo Brno a stanice zájmových činností, příspěvková organizace",
+   "typ": "Kulturní a veřejné instituce",
+   "deti": 187,
+   "aktivit": 300,
+   "kredity": 471793,
+   "podil": 0.0081
+  },
+  {
+   "rocnik": "celkem",
+   "poradi": 20,
+   "organizace": "SK Artis Brno Líšeň-Žabovřesky - fotbal, z.s.",
+   "typ": "Spolky a kluby",
+   "deti": 72,
+   "aktivit": 125,
+   "kredity": 380036,
+   "podil": 0.0065
   }
  ],
  "t7_typy": [
   {
-   "rocnik": 2024,
    "typ": "Firmy (s.r.o., a.s.)",
    "organizaci": 24,
    "kredity": 852970,
+   "rocnik": "2024",
    "podil_kreditu": 0.0681
   },
   {
-   "rocnik": 2024,
    "typ": "Kulturní a veřejné instituce",
    "organizaci": 7,
    "kredity": 219716,
+   "rocnik": "2024",
    "podil_kreditu": 0.0175
   },
   {
-   "rocnik": 2024,
    "typ": "Ostatní (OSVČ aj.)",
    "organizaci": 22,
    "kredity": 326244,
+   "rocnik": "2024",
    "podil_kreditu": 0.026
   },
   {
-   "rocnik": 2024,
    "typ": "SVČ / DDM",
    "organizaci": 5,
    "kredity": 2833350,
+   "rocnik": "2024",
    "podil_kreditu": 0.2261
   },
   {
-   "rocnik": 2024,
    "typ": "Spolky a kluby",
    "organizaci": 215,
    "kredity": 6255877,
+   "rocnik": "2024",
    "podil_kreditu": 0.4993
   },
   {
-   "rocnik": 2024,
    "typ": "ZUŠ",
    "organizaci": 12,
    "kredity": 530199,
+   "rocnik": "2024",
    "podil_kreditu": 0.0423
   },
   {
-   "rocnik": 2024,
    "typ": "Ústavy, o.p.s.",
    "organizaci": 6,
    "kredity": 174066,
+   "rocnik": "2024",
    "podil_kreditu": 0.0139
   },
   {
-   "rocnik": 2024,
    "typ": "Školy (MŠ/ZŠ/SŠ)",
    "organizaci": 50,
    "kredity": 1336779,
+   "rocnik": "2024",
    "podil_kreditu": 0.1067
   },
   {
-   "rocnik": 2025,
    "typ": "Firmy (s.r.o., a.s.)",
    "organizaci": 35,
    "kredity": 2694444,
+   "rocnik": "2025",
    "podil_kreditu": 0.1247
   },
   {
-   "rocnik": 2025,
    "typ": "Kulturní a veřejné instituce",
    "organizaci": 8,
    "kredity": 341486,
+   "rocnik": "2025",
    "podil_kreditu": 0.0158
   },
   {
-   "rocnik": 2025,
    "typ": "Ostatní (OSVČ aj.)",
    "organizaci": 42,
    "kredity": 829769,
+   "rocnik": "2025",
    "podil_kreditu": 0.0384
   },
   {
-   "rocnik": 2025,
    "typ": "SVČ / DDM",
    "organizaci": 5,
    "kredity": 4631718,
+   "rocnik": "2025",
    "podil_kreditu": 0.2143
   },
   {
-   "rocnik": 2025,
    "typ": "Spolky a kluby",
    "organizaci": 241,
    "kredity": 9450728,
+   "rocnik": "2025",
    "podil_kreditu": 0.4373
   },
   {
-   "rocnik": 2025,
    "typ": "ZUŠ",
    "organizaci": 14,
    "kredity": 1119611,
+   "rocnik": "2025",
    "podil_kreditu": 0.0518
   },
   {
-   "rocnik": 2025,
    "typ": "Ústavy, o.p.s.",
    "organizaci": 6,
    "kredity": 224804,
+   "rocnik": "2025",
    "podil_kreditu": 0.0104
   },
   {
-   "rocnik": 2025,
    "typ": "Školy (MŠ/ZŠ/SŠ)",
    "organizaci": 65,
    "kredity": 2317289,
+   "rocnik": "2025",
    "podil_kreditu": 0.1072
   },
   {
-   "rocnik": 2026,
    "typ": "Firmy (s.r.o., a.s.)",
    "organizaci": 46,
    "kredity": 3409056,
+   "rocnik": "2026",
    "podil_kreditu": 0.1395
   },
   {
-   "rocnik": 2026,
    "typ": "Kulturní a veřejné instituce",
    "organizaci": 11,
    "kredity": 301327,
+   "rocnik": "2026",
    "podil_kreditu": 0.0123
   },
   {
-   "rocnik": 2026,
    "typ": "Ostatní (OSVČ aj.)",
    "organizaci": 40,
    "kredity": 911612,
+   "rocnik": "2026",
    "podil_kreditu": 0.0373
   },
   {
-   "rocnik": 2026,
    "typ": "SVČ / DDM",
    "organizaci": 5,
    "kredity": 5042121,
+   "rocnik": "2026",
    "podil_kreditu": 0.2063
   },
   {
-   "rocnik": 2026,
    "typ": "Spolky a kluby",
    "organizaci": 254,
    "kredity": 10962897,
+   "rocnik": "2026",
    "podil_kreditu": 0.4485
   },
   {
-   "rocnik": 2026,
    "typ": "ZUŠ",
    "organizaci": 16,
    "kredity": 1228577,
+   "rocnik": "2026",
    "podil_kreditu": 0.0503
   },
   {
-   "rocnik": 2026,
    "typ": "Ústavy, o.p.s.",
    "organizaci": 10,
    "kredity": 264314,
+   "rocnik": "2026",
    "podil_kreditu": 0.0108
   },
   {
-   "rocnik": 2026,
    "typ": "Školy (MŠ/ZŠ/SŠ)",
    "organizaci": 68,
    "kredity": 2326097,
+   "rocnik": "2026",
    "podil_kreditu": 0.0952
+  },
+  {
+   "typ": "Firmy (s.r.o., a.s.)",
+   "organizaci": 52,
+   "kredity": 6956470,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.1187
+  },
+  {
+   "typ": "Kulturní a veřejné instituce",
+   "organizaci": 11,
+   "kredity": 862529,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.0147
+  },
+  {
+   "typ": "Ostatní (OSVČ aj.)",
+   "organizaci": 49,
+   "kredity": 2067625,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.0353
+  },
+  {
+   "typ": "SVČ / DDM",
+   "organizaci": 5,
+   "kredity": 12507189,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.2135
+  },
+  {
+   "typ": "Spolky a kluby",
+   "organizaci": 276,
+   "kredity": 26669502,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.4552
+  },
+  {
+   "typ": "ZUŠ",
+   "organizaci": 16,
+   "kredity": 2878387,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.0491
+  },
+  {
+   "typ": "Ústavy, o.p.s.",
+   "organizaci": 10,
+   "kredity": 663184,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.0113
+  },
+  {
+   "typ": "Školy (MŠ/ZŠ/SŠ)",
+   "organizaci": 74,
+   "kredity": 5980165,
+   "rocnik": "celkem",
+   "podil_kreditu": 0.1021
   }
  ],
  "t7_organizace": {
@@ -2749,6 +4868,6 @@
  },
  "meta": {
   "stav_dat": "7. 12. 2026",
-  "vytvoreno": "14. 12. 2026"
+  "vytvoreno": "17. 12. 2026"
  }
 }
