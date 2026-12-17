@@ -203,3 +203,23 @@ for k_ in ['t1_rocniky', 't2_rocniky', 't3_bez_cerpani', 't4', 't5_celkem', 't5_
     print('##', k_); print(pd.DataFrame(D[k_] if isinstance(D[k_], list) else [D[k_]]).to_string())
 print(pd.DataFrame(D['t7_sporty']).query('rocnik=="2026"').sort_values('kredity', ascending=False).to_string())
 print(pd.DataFrame(D['t3_mesic_zadosti']).to_string())
+
+# ===== Organizace zapojené v roce 2026 (podklad pro mapy v kapitole 7)
+# Seznam organizací je veřejný (brnoid.cz/cs/rv-info). Kontaktní e-maily se neukládají,
+# jen doména (pokud nejde o obecnou freemailovou službu), která slouží k dohledání webu.
+FREEMAIL = {'gmail.com', 'seznam.cz', 'email.cz', 'centrum.cz', 'volny.cz', 'post.cz', 'atlas.cz', 'outlook.com', 'hotmail.com',
+            'icloud.com', 'yahoo.com', 'tiscali.cz', 'outlook.cz', 'live.com', 'me.com', 'quick.cz', 'gmail.cz', 'protonmail.com', 'proton.me',
+            'azet.sk', 'tiscali.com', 'mail.com', 'googlemail.com', 'hotmail.cz', 'msn.com', 'live.cz', 'email.com', 'post.sk', 'zoznam.sk'}
+oz = org.copy()
+oz['ico'] = oz.ico.astype('Int64').astype(str).str.zfill(8)
+oz['domena'] = oz.email.astype(str).str.strip().str.lower().str.split('@').str[-1].str.strip(' >.')
+oz.loc[oz.domena.isin(FREEMAIL) | ~oz.domena.str.contains(r'\.', na=False), 'domena'] = ''
+st = u[u.season == 2026].copy(); st['ico'] = st.ico.astype('Int64').astype(str).str.zfill(8)
+st = st.groupby('ico').agg(deti_2026=('id_customer', 'nunique'), aktivit_2026=('id', 'size'), kredity_2026=('kr', 'sum')).reset_index()
+oz = oz.merge(st, on='ico', how='left').fillna({'deti_2026': 0, 'aktivit_2026': 0, 'kredity_2026': 0})
+oz['typ'] = oz.nazev.map(orgtype)
+oz['spoluucast'] = (oz.spoluucast * 100).round().astype(int)
+for c_ in ['deti_2026', 'aktivit_2026', 'kredity_2026']: oz[c_] = oz[c_].astype(int)
+oz[['ico', 'nazev', 'typ', 'sidlo', 'spoluucast', 'domena', 'deti_2026', 'aktivit_2026', 'kredity_2026']].sort_values('nazev') \
+    .to_csv(os.path.join(OUT, 'data', 'organizace_2026.csv'), index=False, encoding='utf-8')
+print('organizace_2026:', len(oz), 's čerpáním:', int((oz.kredity_2026 > 0).sum()), 's doménou:', int((oz.domena != '').sum()))

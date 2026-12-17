@@ -24,6 +24,10 @@ vmax = max(vs.values(), key=lambda r: r['podil_vyuzilo']); vmin = min(vs.values(
 uz = [r for r in D['t1_uzemi'] if r['rocnik'] == '2026' and not r['katastralni_uzemi'].startswith('(') and r['vouchery'] >= 100]
 uz_lo = min(uz, key=lambda r: r['podil_vyuzilo']); uz_hi = max(uz, key=lambda r: r['podil_vyuzilo'])
 geo = json.load(open(ROOT / 'data' / 'katastralni_uzemi.geojson', encoding='utf-8'))
+def nacti(name):  # výstupy workflow .github/workflows/organizace.yml; dokud neproběhne, mapy čekají
+    f = ROOT / 'data' / name
+    return json.load(open(f, encoding='utf-8')) if f.exists() else None
+org_sidla, org_pobocky, pob_stav = nacti('organizace_sidla.geojson'), nacti('organizace_pobocky.geojson'), nacti('pobocky_stav.json')
 nab = lambda y, v: one('t3_nabidky', rocnik=y, vysledek=v)
 kat26 = sorted(by('t7_kategorie', rocnik='2026'), key=lambda r: -r['kredity'])
 kat = {r['kategorie']: r for r in kat26}
@@ -55,6 +59,8 @@ HTML = f'''<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rodičovské vouchery Brno – vyhodnocení 2024–2026</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <style>
 :root {{ --red: #da2128; --red-soft: #f3b5b8; --grey: #bdbdbd; --grey-d: #595959; --line: #e3e3e3; }}
 * {{ box-sizing: border-box; }}
@@ -105,6 +111,20 @@ nav.toc ol {{ margin: 6px 0 0; padding-left: 20px; columns: 2; column-gap: 32px;
 .legend-col {{ flex-direction: column; gap: 6px; }}
 .chart text.lab {{ font-size: 10px; }}
 .map text {{ font-size: 9px; fill: #000; paint-order: stroke; stroke: #fff; stroke-width: 2.5px; stroke-linejoin: round; pointer-events: none; }}
+.lmap {{ height: 580px; border: 1px solid var(--line); background: #f6f6f6; }}
+@media (max-width: 700px) {{ .lmap {{ height: 440px; }} }}
+.lmap-empty {{ display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px; color: var(--grey-d); height: 160px; }}
+.leaflet-container {{ font-family: Arial, Helvetica, sans-serif; font-size: 12px; }}
+.leaflet-tooltip.ltip {{ border: 1px solid #000; border-radius: 0; box-shadow: none; }}
+.note {{ border-left: 4px solid var(--red); padding: 6px 12px; margin: 8px 0 12px; }}
+.search {{ position: relative; flex: 1 1 260px; max-width: 440px; }}
+.search input {{ width: 100%; font: inherit; padding: 6px 8px; border: 1px solid #000; border-radius: 0; }}
+.search ul {{ position: absolute; z-index: 1001; left: 0; right: 0; margin: 0; padding: 0; list-style: none; background: #fff; border: 1px solid #000; border-top: 0; max-height: 280px; overflow: auto; }}
+.search li {{ padding: 6px 8px; cursor: pointer; }} .search li span {{ color: var(--grey-d); font-size: 12px; }}
+.search li.act, .search li:hover {{ background: #fbe0e1; }} .search li.none {{ cursor: default; color: var(--grey-d); }}
+.btn {{ font: inherit; font-size: 13px; padding: 5px 10px; background: #fff; color: var(--red); border: 1px solid var(--red); cursor: pointer; }}
+#ms-legend {{ display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; font-size: 12px; margin: 4px 0 8px; }}
+#ms-legend span {{ display: inline-flex; align-items: center; gap: 6px; }}
 .scale i {{ display: inline-block; width: 16px; height: 11px; margin-right: 4px; vertical-align: -1px; }}
 .tw {{ overflow: auto; }}
 .tw.tall {{ max-height: 460px; }}
@@ -238,6 +258,20 @@ footer {{ margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--line)
 </div>
 <div class="card"><h3>20 organizací s nejvíce využitými kredity</h3><div class="ctl"><div class="seg" role="group" aria-label="Ročník" data-for="top" data-default="2026"><button data-v="2024">2024</button><button data-v="2025">2025</button><button data-v="2026">2026</button><button data-v="celkem">Celkem</button></div></div><div id="top"></div>
 <p class="muted">Celkem = součet využitých kreditů za ročníky 2024–2026.</p></div>
+<div class="card" id="mapa-sidla"><h3>Mapa sídel organizací zapojených v roce 2026</h3>
+<p class="note"><b>Upozornění:</b> body ukazují oficiální sídlo organizace podle seznamu zapojených organizací. Sídlo nemusí být místem, kde aktivity probíhají, a organizace může mít více poboček nebo míst konání. Ta ukazuje doplňková mapa níže.</p>
+<p class="muted">Velikost červeného bodu odpovídá výši kreditů využitých u organizace v roce 2026; bílé body s tmavým okrajem jsou zapojené organizace, u kterých v roce 2026 nikdo kredity nevyužil. Po najetí myší se zobrazí podrobnosti, mapu lze posouvat a přibližovat (kolečko myši funguje po kliknutí do mapy).</p>
+<div class="ctl"><div class="search" id="ms-search"><input type="search" placeholder="Hledat organizaci podle názvu nebo IČO" aria-label="Hledat organizaci podle názvu nebo IČO" autocomplete="off"><ul hidden></ul></div>
+<div class="seg" role="group" aria-label="Zobrazit" data-for="ms" data-key="filtr" data-default="vse"><button data-v="vse">Všechny</button><button data-v="cerp">S čerpáním</button><button data-v="bez">Bez čerpání</button></div></div>
+<div id="ms-legend" aria-label="Legenda: využité kredity v roce 2026"></div>
+<div class="lmap" id="ms-map"></div>
+<p class="muted" id="ms-info"></p></div>
+<div class="card" id="mapa-pobocky"><h3>Doplňková mapa: pobočky a místa konání dohledaná na webech organizací</h3>
+<p class="muted">Adresy byly automaticky vyhledány na webech organizací (adresa webu odvozená z domény kontaktního e-mailu) a ponechány jen ty, které odpovídají existujícímu adresnímu místu v Brně. Mapa proto nemusí být úplná: organizace bez vlastního webu, s webem na obecné doméně nebo s adresami jen v obrázcích či dokumentech na ní chybí, a naopak se může objevit adresa, která na webu uvedená je, ale pobočkou není. Kliknutím na bod otevřete odkaz na zdrojovou stránku.</p>
+<div class="ctl"><div class="search" id="mp-search"><input type="search" placeholder="Hledat organizaci podle názvu nebo IČO" aria-label="Hledat organizaci podle názvu nebo IČO na mapě poboček" autocomplete="off"><ul hidden></ul></div>
+<button class="btn" id="mp-reset" hidden>Zobrazit všechny</button></div>
+<div class="lmap" id="mp-map"></div>
+<p class="muted" id="mp-info"></p></div>
 </section>
 
 <section id="metodika">
@@ -247,6 +281,7 @@ footer {{ margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--line)
 <li>Využité kredity = proplacené (REIMBURSED) a přijaté nabídky čekající na proplacení (IN_FORCE, ACCEPTED_*). Přidělené = DONATED po odečtení zrušených voucherů.</li>
 <li>Dítě = účet dítěte; údaje o adrese a datu narození jsou aktuální, ne z doby čerpání. Sloučené účty mohou způsobit drobné nesrovnalosti.</li>
 <li>Hranice katastrálních území pro kartogram: data.brno.cz (katastrální území), zjednodušené pro web.</li>
+<li>Mapy organizací: sídla ze seznamu organizací zapojených v roce 2026 (brnoid.cz), souřadnice z adresních míst RÚIAN (data.brno.cz), mimo Brno z OpenStreetMap (Nominatim). Pobočky automaticky vyhledané na webech organizací. Podkladová mapa © OpenStreetMap, © CARTO.</li>
 <li>Druhy aktivit, sporty a typy organizací jsou odvozené z textu pomocí klíčových slov a jsou orientační.</li>
 <li>Témata 4 a 5 počítají s náhradními ukazateli, protože data neobsahují docházku ani informaci o aktivitách placených bez voucheru.</li>
 <li>Všechna čísla na stránce jsou souhrnná; soubory v adresáři <code>data/</code> neobsahují údaje o jednotlivých dětech.</li>
@@ -255,8 +290,12 @@ footer {{ margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--line)
 <footer>Vytvořeno {D['meta']['vytvoreno']} z dat Brno iD. Zdrojová data a výpočty: <code>data/</code>, <code>analysis/</code>.</footer>
 </div>
 <script>window.DATA = {json.dumps(D, ensure_ascii=False)};
-window.GEO = {json.dumps(geo, ensure_ascii=False, separators=(',', ':'))};</script>
+window.GEO = {json.dumps(geo, ensure_ascii=False, separators=(',', ':'))};
+window.ORG_SIDLA = {json.dumps(org_sidla, ensure_ascii=False, separators=(',', ':'))};
+window.ORG_POBOCKY = {json.dumps(org_pobocky, ensure_ascii=False, separators=(',', ':'))};
+window.POB_STAV = {json.dumps(pob_stav, ensure_ascii=False)};</script>
 <script src="charts.js"></script>
+<script src="mapy.js"></script>
 </body>
 </html>
 '''

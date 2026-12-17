@@ -20,6 +20,9 @@ Stránku tvoří `index.html` a `charts.js`. Nepotřebuje server ani žádné ex
 | `data.json`, `data/*.csv` | Souhrnné tabulky, ze kterých stránka vychází (bez údajů o jednotlivých dětech) |
 | `data/katastralni_uzemi.geojson` | Zjednodušené hranice katastrálních území pro kartogram (zdroj: data.brno.cz) |
 | `analysis/` | Skripty v Pythonu, které tabulky a stránku vytvářejí |
+| `mapy.js` | Mapy organizací v kapitole 7 (knihovna Leaflet) |
+| `data/organizace_2026.csv` | Organizace zapojené v roce 2026 a jejich čerpání (bez kontaktních e-mailů) |
+| `data/organizace_sidla.geojson`, `data/organizace_pobocky.geojson` | Souřadnice sídel a pobočky dohledané na webech organizací (vytváří GitHub Actions) |
 
 ## Aktualizace dat
 
@@ -33,6 +36,10 @@ python analysis/sestav_web.py    # vytvoří index.html
 ```
 
 Hranice katastrálních území se mění jen výjimečně. Při jejich aktualizaci uložte do `vstup/katastralni_uzemi.geojson` vrstvu katastrálních území z data.brno.cz (stejný soubor stahuje repozitář `opendatabrno/ubytovaci-kapacity` do `data/zdroje/`) a spusťte `python analysis/priprav_mapu.py`.
+
+## Mapy organizací (GitHub Actions)
+
+Workflow `.github/workflows/organizace.yml` se spustí po každé změně `data/organizace_2026.csv` nebo skriptů pro mapy (případně ručně na kartě Actions → *Mapy organizací* → *Run workflow*). Doplní souřadnice sídel (adresní místa RÚIAN z data.brno.cz, mimo Brno OpenStreetMap/Nominatim), projde weby organizací s vlastní doménou a hledá na nich brněnské adresy (respektuje robots.txt, nejvýše 11 stránek na web) a znovu sestaví `index.html`.
 
 ## Zveřejnění přes GitHub Pages
 

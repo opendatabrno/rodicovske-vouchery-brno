@@ -1,0 +1,40 @@
+name: Mapy organizací (sídla a pobočky)
+
+# Geokóduje sídla organizací (RÚIAN adresní místa Brna z data.brno.cz, mimo Brno OpenStreetMap/Nominatim),
+# dohledá pobočky na webech organizací a znovu sestaví index.html. Výsledky uloží do repozitáře.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['data/organizace_2026.csv', 'analysis/adresy.py', 'analysis/organizace_sidla.py',
+            'analysis/organizace_pobocky.py', '.github/workflows/organizace.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: organizace
+  cancel-in-progress: false
+
+jobs:
+  mapy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Souřadnice sídel
+        run: python analysis/organizace_sidla.py
+      - name: Pobočky z webů organizací
+        run: python analysis/organizace_pobocky.py
+      - name: Sestavení stránky
+        run: python analysis/sestav_web.py
+      - name: Uložení výsledků
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add data/organizace_sidla.geojson data/organizace_pobocky.geojson data/pobocky_stav.json index.html
+          if git diff --cached --quiet; then echo "Beze změny."; else git commit -m "Mapy organizací: aktualizace $(date -u +%Y-%m-%d)" && git push; fi

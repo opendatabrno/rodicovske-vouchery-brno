@@ -2,3 +2,4 @@
 vstup/
 *.pkl
 __pycache__/
+cache/
