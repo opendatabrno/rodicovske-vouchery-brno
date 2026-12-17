@@ -293,7 +293,8 @@ footer {{ margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--line)
 window.GEO = {json.dumps(geo, ensure_ascii=False, separators=(',', ':'))};
 window.ORG_SIDLA = {json.dumps(org_sidla, ensure_ascii=False, separators=(',', ':'))};
 window.ORG_POBOCKY = {json.dumps(org_pobocky, ensure_ascii=False, separators=(',', ':'))};
-window.POB_STAV = {json.dumps(pob_stav, ensure_ascii=False)};</script>
+window.POB_STAV = {json.dumps(pob_stav, ensure_ascii=False)};
+window.ORG_POCET = {sum(1 for _ in open(ROOT / 'data' / 'organizace_2026.csv', encoding='utf-8')) - 1};</script>
 <script src="charts.js"></script>
 <script src="mapy.js"></script>
 </body>

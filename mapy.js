@@ -68,7 +68,7 @@
       var lines = [p.nazev, 'Typ: ' + p.typ, 'IČO: ' + p.ico, 'Sídlo: ' + p.sidlo,
         k > 0 ? 'Děti: ' + grp(p.deti_2026) + ' · aktivit: ' + grp(p.aktivit_2026) : 'V roce 2026 bez čerpání kreditů',
         k > 0 ? 'Využité kredity 2026: ' + grp(k) + NB + 'Kč' : ''];
-      if (p.presnost && p.presnost !== 'adresní místo RÚIAN' && p.presnost !== 'adresa (OpenStreetMap)') lines.push('Poloha je jen přibližná (' + p.presnost + ').');
+      if (p.presnost === 'střed obce' || p.presnost === 'část obce') lines.push('Poloha je jen přibližná (' + p.presnost + ').');
       c.bindTooltip(card(lines.filter(Boolean)), {direction: 'top', opacity: 1, className: 'ltip'});
       (k > 0 ? sCerp : sBez).addLayer(c); mk[p.ico] = {c: c, ll: ll, k: k};
     });
@@ -94,9 +94,9 @@
     });
     var n = feats.length, cerp = feats.filter(function (f) { return f.properties.kredity_2026 > 0; }).length;
     var mimo = feats.filter(function (f) { return !f.properties.v_brne; }).length;
-    var pribl = feats.filter(function (f) { return f.properties.presnost === 'střed obce'; }).length;
+    var pribl = feats.filter(function (f) { return f.properties.presnost === 'střed obce' || f.properties.presnost === 'část obce'; }).length, chybi = (window.ORG_POCET || n) - n;
     q('ms-info').textContent = 'Na mapě je ' + grp(n) + ' organizací: ' + grp(cerp) + ' s čerpáním v roce 2026 a ' + grp(n - cerp) + ' bez čerpání. ' +
-      grp(mimo) + ' z nich sídlí mimo Brno – zobrazíte je oddálením mapy nebo vyhledáním.' + (pribl ? ' U ' + grp(pribl) + ' organizací se podařilo určit jen obec, bod je proto ve středu obce.' : '');
+      grp(mimo) + ' z nich sídlí mimo Brno – zobrazíte je oddálením mapy nebo vyhledáním.' + (pribl ? ' U ' + grp(pribl) + ' organizací se podařilo určit jen obec nebo její část, bod je proto jen přibližný.' : '') + (chybi > 0 ? ' Sídlo ' + grp(chybi) + ' organizací se nepodařilo dohledat.' : '');
   })();
 
   /* ---------- Mapa poboček: jednoduchá bodová mapa ---------- */

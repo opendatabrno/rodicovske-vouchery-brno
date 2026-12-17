@@ -9,6 +9,8 @@ CACHE = os.path.join(ROOT, 'cache'); os.makedirs(CACHE, exist_ok=True)
 UA = {'User-Agent': 'rodicovske-vouchery-brno/1.0 (+https://github.com/opendatabrno/rodicovske-vouchery-brno)'}
 AP_URL = 'https://services6.arcgis.com/fUWVlHWZNxUvTUh8/arcgis/rest/services/adresni_mista/FeatureServer/0/query'
 NOMINATIM = 'https://nominatim.openstreetmap.org/search'
+# Vyhledávací služba ČÚZK nad daty RÚIAN (GeocodeSOE, operace find), celostátní
+CUZK = 'https://ags.cuzk.gov.cz/arcgis/rest/services/RUIAN/Vyhledavaci_sluzba_nad_daty_RUIAN/MapServer/exts/GeocodeSOE/find'
 
 
 def strip(s):
@@ -105,3 +107,26 @@ def nominatim(q):
     except Exception as e:  # noqa
         print('  nominatim selhal:', q, e, file=sys.stderr); _nom[q] = None
     return _nom[q]
+
+
+_cuzk = {}
+def cuzk(q):
+    """Geokódování přes vyhledávací službu ČÚZK nad RÚIAN; vrací (lat, lon) prvního nálezu."""
+    if q in _cuzk:
+        return _cuzk[q]
+    _cuzk[q] = None
+    for i in range(3):
+        try:
+            r = requests.get(CUZK, params={'text': q, 'outSR': 4326, 'maxLocations': 1, 'f': 'json'}, headers=UA, timeout=30)
+            d = r.json()
+            locs = d.get('locations') or []
+            if locs:
+                g = (locs[0].get('feature') or {}).get('geometry') or {}
+                if 'x' in g and 'y' in g:
+                    _cuzk[q] = (float(g['y']), float(g['x']))
+                elif locs[0].get('extent'):
+                    e = locs[0]['extent']; _cuzk[q] = ((e['ymin'] + e['ymax']) / 2, (e['xmin'] + e['xmax']) / 2)
+            break
+        except Exception as e:  # noqa
+            print('  ČÚZK selhal:', q, str(e)[:120], file=sys.stderr); time.sleep(3)
+    return _cuzk[q]
